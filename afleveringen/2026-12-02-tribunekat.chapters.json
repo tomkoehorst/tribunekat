@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 16.27,
+      "title": "FC Twente: review"
+    },
+    {
+      "startTime": 74.12,
+      "title": "FC Twente: blessures en analyse"
+    },
+    {
+      "startTime": 115.09,
+      "title": "FC Twente: preview"
+    },
+    {
+      "startTime": 145.89,
+      "title": "Buffalo Bills: review"
+    },
+    {
+      "startTime": 206.55,
+      "title": "Buffalo Bills: blessures"
+    },
+    {
+      "startTime": 220.72,
+      "title": "Buffalo Bills: preview"
+    },
+    {
+      "startTime": 272.53,
+      "title": "Speler en cijfer van de week"
+    },
+    {
+      "startTime": 300.43,
+      "title": "Afsluiter"
+    }
+  ]
+}

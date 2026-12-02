@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>De Tribunekat</title>
     <link>https://tomkoehorst.github.io/tribunekat/</link>
@@ -14,12 +14,21 @@
     <itunes:block>Yes</itunes:block>
     <item>
       <title>Aflevering 1 – Twente klimt naar plek twee, Bills winnen nipt van de Chiefs</title>
-      <description>FC Twente staat na de zege bij NEC tweede, twee punten achter PSV. De Bills (10-1) winnen met 13-10 van Kansas City door een field goal van 57 yards. Plus blessures en het programma.</description>
+      <description>FC Twente staat na de zege bij NEC tweede, twee punten achter PSV. De Bills (10-1) winnen met 13-10 van Kansas City door een field goal van 57 yards. Plus blessures, het programma en de speler en het cijfer van de week.
+
+Bronnen:
+- FCUpdate – FC Twente profiteert van misstap Ajax en klimt naar tweede plaats: https://www.fcupdate.nl/voetbalnieuws/2026/11/fc-twente-profiteert-van-misstap-ajax-en-klimt-naar-tweede-plaats
+- Eredivisie.nl – Terugblik speelronde 11: https://eredivisie.nl/nieuws/terugblik-speelronde-11/
+- Twente Insite – FC Twente mist vijf spelers in uitduel met NEC: https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-cruciaal-uitduel-met-nec
+- fctwente.nl – Vooruitblik beker: Iedereen kent onze ambities: https://fctwente.nl/nieuws/iedereen-kent-onze-ambities-in-de-beker
+- NBC Sports – Bills vs. Patriots prediction: https://www.nbcsports.com/nfl/news/bills-vs-patriots-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats
+- Yahoo Sports – Bills vs. Patriots injury update: https://sports.yahoo.com/nfl/articles/bills-vs-patriots-injury-buffalo-161751293.html</description>
       <pubDate>Wed, 02 Dec 2026 22:00:00 +0100</pubDate>
       <guid isPermaLink="false">2026-12-02-tribunekat.mp3</guid>
-      <enclosure url="https://tomkoehorst.github.io/tribunekat/afleveringen/2026-12-02-tribunekat.mp3" length="3267117" type="audio/mpeg"/>
-      <itunes:duration>4:32</itunes:duration>
+      <enclosure url="https://tomkoehorst.github.io/tribunekat/afleveringen/2026-12-02-tribunekat.mp3" length="3809107" type="audio/mpeg"/>
+      <itunes:duration>5:16</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://tomkoehorst.github.io/tribunekat/afleveringen/2026-12-02-tribunekat.chapters.json" type="application/json+chapters"/>
     </item>
   </channel>
 </rss>
