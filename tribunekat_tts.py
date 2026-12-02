@@ -10,12 +10,12 @@ from piper import PiperVoice
 
 V = PiperVoice.load("/tmp/voice/nl-rdh-medium.onnx")
 NL_ESPEAK = V.config.espeak_voice
-KNOWN = set(V.config.phoneme_id_map.keys())
+ID_MAP = set(V.config.phoneme_id_map.keys())
+# klanken waar de Nederlandse stem echt op getraind is
+KNOWN = set(" !,.:?abdefhijklmnoprstuvwxyzøŋœɑɔəɛɣɪɵʃʊʋʌʒʲˈˌː\u0303") & ID_MAP
 RATE = V.config.sample_rate
 # Engelse klanken die de NL-stem niet kent -> dichtstbijzijnde klank
-MAP = {"ɹ": "r", "ɾ": "t", "ɐ": "ə", "ɚ": "ər", "ɝ": "ər", "ᵻ": "ɪ", "ʌ": "ɑ",
-       "æ": "ɛ", "ɒ": "ɔ", "ɜ": "ø", "θ": "t", "ð": "d", "ɫ": "l", "ʊ": "u",
-       "ʒ": "ʒ", "dʒ": "dʒ", "w": "ʋ", "ɑ": "ɑ"}
+MAP = {"æ": "ɛ", "ð": "d", "ɐ": "ə", "ɚ": "ər", "ɝ": "ər", "ɜ": "ø", "ɡ": "ɣ", "ɹ": "r", "ɾ": "d", "θ": "t", "ᵻ": "ɪ", "ɒ": "ɔ", "ɫ": "l", "ʔ": ""}
 
 
 def phon(text, english):
