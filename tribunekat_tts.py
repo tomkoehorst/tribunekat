@@ -31,7 +31,23 @@ def phon(text, english):
                 out.append(ph)
             elif ph in MAP:
                 out.extend(c for c in MAP[ph] if c in KNOWN)
+    if english:
+        out = slow_down(out)
     return out
+
+
+VOWELS = set("aeiouyɑɔəɛɪʊʌøœɵ")
+
+
+def slow_down(phs):
+    """Engelse woorden iets trager: rek klinkers op (ː) waar dat nog niet zo is."""
+    res = []
+    for i, ph in enumerate(phs):
+        res.append(ph)
+        nxt = phs[i + 1] if i + 1 < len(phs) else ""
+        if ph in VOWELS and nxt not in VOWELS and nxt != "ː":
+            res.append("ː")
+    return res
 
 
 def sentence_audio(sent):
