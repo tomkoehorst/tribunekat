@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400">
+  <rect width="1400" height="1400" fill="#FBF8F4"/>
+  <!-- zachte tribune-rijen -->
+  <g opacity="0.9">
+    <rect x="0" y="1010" width="1400" height="70" fill="#C4DCEF"/>
+    <rect x="0" y="1080" width="1400" height="70" fill="#CFC6EA"/>
+    <rect x="0" y="1150" width="1400" height="70" fill="#F6D2BE"/>
+    <rect x="0" y="1220" width="1400" height="180" fill="#B8D8C8"/>
+  </g>
+  <!-- stoeltjes -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <rect x="70" y="1030" width="90" height="30" rx="12"/><rect x="230" y="1030" width="90" height="30" rx="12"/><rect x="1080" y="1030" width="90" height="30" rx="12"/><rect x="1240" y="1030" width="90" height="30" rx="12"/>
+    <rect x="150" y="1100" width="90" height="30" rx="12"/><rect x="1160" y="1100" width="90" height="30" rx="12"/>
+  </g>
+
+  <!-- badge -->
+  <circle cx="700" cy="640" r="390" fill="#FFFFFF" stroke="#CFC6EA" stroke-width="18"/>
+  <circle cx="700" cy="640" r="350" fill="#F4E6B0" opacity="0.55"/>
+
+  <!-- kat -->
+  <g transform="translate(700,700)">
+    <!-- oren -->
+    <path d="M-210,-120 L-180,-320 L-40,-200 Z" fill="#F6D2BE" stroke="#3D3A44" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M210,-120 L180,-320 L40,-200 Z" fill="#F6D2BE" stroke="#3D3A44" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M-175,-150 L-165,-260 L-90,-195 Z" fill="#E9A9A0" opacity="0.7"/>
+    <path d="M175,-150 L165,-260 L90,-195 Z" fill="#E9A9A0" opacity="0.7"/>
+    <!-- kop -->
+    <ellipse cx="0" cy="0" rx="250" ry="215" fill="#F6D2BE" stroke="#3D3A44" stroke-width="14"/>
+    <!-- koptelefoon -->
+    <path d="M-262,-10 C-262,-330 262,-330 262,-10" fill="none" stroke="#3D3A44" stroke-width="26" stroke-linecap="round"/>
+    <rect x="-300" y="-60" width="80" height="130" rx="34" fill="#C4DCEF" stroke="#3D3A44" stroke-width="14"/>
+    <rect x="220" y="-60" width="80" height="130" rx="34" fill="#C4DCEF" stroke="#3D3A44" stroke-width="14"/>
+    <!-- ogen (blij, dichtgeknepen) -->
+    <path d="M-120,-10 Q-90,-50 -60,-10" fill="none" stroke="#3D3A44" stroke-width="14" stroke-linecap="round"/>
+    <path d="M60,-10 Q90,-50 120,-10" fill="none" stroke="#3D3A44" stroke-width="14" stroke-linecap="round"/>
+    <!-- wangen -->
+    <ellipse cx="-140" cy="50" rx="38" ry="24" fill="#E9A9A0" opacity="0.6"/>
+    <ellipse cx="140" cy="50" rx="38" ry="24" fill="#E9A9A0" opacity="0.6"/>
+    <!-- neus en mond -->
+    <path d="M-18,30 L18,30 L0,50 Z" fill="#E9A9A0" stroke="#3D3A44" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M0,50 Q-25,85 -50,65 M0,50 Q25,85 50,65" fill="none" stroke="#3D3A44" stroke-width="10" stroke-linecap="round"/>
+    <!-- snorharen -->
+    <g stroke="#3D3A44" stroke-width="7" stroke-linecap="round">
+      <line x1="-90" y1="55" x2="-200" y2="40"/><line x1="-90" y1="70" x2="-195" y2="85"/>
+      <line x1="90" y1="55" x2="200" y2="40"/><line x1="90" y1="70" x2="195" y2="85"/>
+    </g>
+    <!-- microfoontje -->
+    <path d="M262,40 Q250,160 120,160" fill="none" stroke="#3D3A44" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="110" cy="160" r="22" fill="#B8D8C8" stroke="#3D3A44" stroke-width="8"/>
+  </g>
+
+  <!-- titel -->
+  <text x="700" y="205" text-anchor="middle" font-family="Nunito ExtraLight" font-weight="800" font-size="132" fill="#3D3A44">De Tribunekat</text>
+  <!-- ondertitel-label -->
+  <rect x="370" y="1110" width="660" height="110" rx="55" fill="#FFFFFF"/>
+  <text x="700" y="1183" text-anchor="middle" font-family="Nunito ExtraLight" font-weight="700" font-size="54" fill="#3D3A44">FC Twente · Buffalo Bills</text>
+</svg>

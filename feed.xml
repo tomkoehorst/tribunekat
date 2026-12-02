@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>De Tribunekat</title>
+    <link>https://tomkoehorst.github.io/tribunekat/</link>
+    <atom:link href="https://tomkoehorst.github.io/tribunekat/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>nl</language>
+    <description>Persoonlijk sportjournaal over FC Twente en de Buffalo Bills: reviews, previews, nieuws en blessures. Twee keer per week.</description>
+    <itunes:author>De Tribunekat</itunes:author>
+    <itunes:image href="https://tomkoehorst.github.io/tribunekat/cover.jpg"/>
+    <image><url>https://tomkoehorst.github.io/tribunekat/cover.jpg</url><title>De Tribunekat</title><link>https://tomkoehorst.github.io/tribunekat/</link></image>
+    <itunes:category text="Sports"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Aflevering 1 – Twente klimt naar plek twee, Bills winnen nipt van de Chiefs</title>
+      <description>FC Twente staat na de zege bij NEC tweede, twee punten achter PSV. De Bills (10-1) winnen met 13-10 van Kansas City door een field goal van 57 yards. Plus blessures en het programma.</description>
+      <pubDate>Wed, 02 Dec 2026 22:00:00 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-02-tribunekat.mp3</guid>
+      <enclosure url="https://tomkoehorst.github.io/tribunekat/afleveringen/2026-12-02-tribunekat.mp3" length="3267117" type="audio/mpeg"/>
+      <itunes:duration>4:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
