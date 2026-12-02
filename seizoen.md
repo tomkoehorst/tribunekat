@@ -1,0 +1,78 @@
+# Seizoensgeheugen De Tribunekat – seizoen 2026/27
+
+Dit bestand is het geheugen van de podcast. Elke aflevering leest het vooraf en werkt het achteraf bij.
+- Lopende thema's: verhaallijnen die over weken spelen. Per thema een korte status en gedateerde datapunten (nieuwste onderaan).
+- Uitslagenlogboek: één regel per wedstrijd.
+- Afgesloten thema's: verhaallijnen die klaar zijn, met de afloop in één zin.
+Houd het compact: maximaal ongeveer 8 lopende thema's per team en maximaal 6 datapunten per thema (vat oudere samen in één regel).
+
+## FC Twente – lopende thema's
+
+### Titelstrijd met PSV
+Status: Twente staat 2e, 2 punten achter koploper PSV (na speelronde 14).
+- 2026-11-01: recordzege 0-9 bij Excelsior, grootste competitiezege uit de clubhistorie.
+- 2026-11-08: 2-2 tegen Ajax, gelijkmaker in blessuretijd.
+- 2026-11-29: 0-1 bij NEC; door puntverlies van Ajax en Feyenoord naar plek 2 met 30 punten.
+
+### Weghorst als spits in vorm
+Status: deelde na speelronde 11 de koppositie van de topscorerslijst (8 competitiegoals).
+- 2026-11-01: scoorde in de 0-9 bij Excelsior; stond daarna op 8 goals.
+- 2026-11-29: betrokken bij de winnende goal van Ørjasæter bij NEC.
+
+### Blessuregolf tot de winterstop
+Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski. Trainer verwacht niemand terug voor de winterstop.
+- 2026-11-29: geen nieuwe blessures gemeld na Freiburg.
+
+### Europese campagne (Conference League)
+Status: competitiefase; nog uit bij Aarhus (10 dec) en thuis tegen Kairat Almaty (17 dec).
+- 2026-11-05: 3-1 tegen Pafos.
+- 2026-11-26: 2-1 verlies bij SC Freiburg.
+
+### Clubkoers onder Ten Hag (technisch directeur) en Van den Brom (trainer)
+Status: Ten Hag sinds begin 2026 technisch directeur; Van den Brom trainer met contract tot medio 2027. Mats Rots in de zomer voor een clubrecord verkocht aan Hoffenheim.
+
+## Buffalo Bills – lopende thema's
+
+### De defense draait steeds beter
+Status: na een lekke start is de defense de motor van de reeks.
+- Eerste 6 duels: gemiddeld ruim 28 tegenpunten (31, 31, 16, 29, 34, 30).
+- Laatste 5 duels: gemiddeld ruim 9 tegenpunten (10 tegen BAL, 6 tegen MIN, 12 tegen NYJ, 9 tegen MIA, 10 tegen KC).
+- 2026-11-26: hield Mahomes op 174 passing yards en 0 touchdown passes.
+
+### Strijd om de nummer 1 van de AFC
+Status: 10-1, nummer 1 van de AFC en ruim eerste in de AFC East (Patriots 6-5).
+- 2026-12-02: ongeslagen in uitwedstrijden (5-0).
+
+### Het loopspel van James Cook
+Status: Cook is het werkpaard van de aanval.
+- 2026-11-26: 32 carries, 117 yards en de enige touchdown tegen KC.
+
+### Josh Allen en het passing game
+Status: wisselend; tegen KC een zeldzaam slechte avond.
+- 2026-11-26: 10 van 21, 81 yards, 2 interceptions tegen KC.
+
+### Tyler Bass in de clutch
+Status: beslissende kicks.
+- 2026-11-26: field goals van 54 en 57 yards, de laatste met 4 seconden op de klok.
+
+### Blessures
+Status: bijna volledig fit; CB Christian Benford (lies) miste twee duels, twijfelachtig voor NE.
+
+## Uitslagenlogboek
+
+### FC Twente
+- 2026-10-25 AZ – Twente 0-2 (Eredivisie)
+- 2026-11-01 Excelsior – Twente 0-9 (Eredivisie)
+- 2026-11-05 Twente – Pafos 3-1 (Conference League)
+- 2026-11-08 Twente – Ajax 2-2 (Eredivisie)
+- 2026-11-22 Twente – Willem II 2-1 (Eredivisie)
+- 2026-11-26 SC Freiburg – Twente 2-1 (Conference League)
+- 2026-11-29 NEC – Twente 0-1 (Eredivisie)
+- 2026-12-02 Fortuna Sittard – Twente ? (KNVB Beker, 2e ronde) – uitslag nog invullen
+
+### Buffalo Bills (stand 10-1)
+- Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W
+- vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving)
+
+## Afgesloten thema's
+- (nog geen)
