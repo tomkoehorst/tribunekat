@@ -28,13 +28,18 @@ Status: competitiefase; nog uit bij Aarhus (10 dec) en thuis tegen Kairat Almaty
 - 2026-11-05: 3-1 tegen Pafos.
 - 2026-11-26: 2-1 verlies bij SC Freiburg.
 
+### Reactie na de bekerexit
+Status: Twente had volgens Tubantia de ambitie om voor het eerst sinds 2011 de beker te winnen, maar ligt er na één duel uit. Spel tegen Fortuna: veel balbezit, te laag tempo, weinig kansen tegen een laag blok.
+- 2026-12-02: 1-0 verlies bij Fortuna Sittard; aanvoerder Pröpper zwaar teleurgesteld.
+- Volgende test: Go Ahead Eagles uit (6 dec).
+
 ### Clubkoers onder Ten Hag (technisch directeur) en Van den Brom (trainer)
 Status: Ten Hag sinds begin 2026 technisch directeur; Van den Brom trainer met contract tot medio 2027. Mats Rots in de zomer voor een clubrecord verkocht aan Hoffenheim.
 
 ## Buffalo Bills – lopende thema's
 
 ### De defense draait steeds beter
-Status: na een lekke start is de defense de motor van de reeks.
+Status: na een lekke start is de defense de motor van de reeks. Test op 6 dec tegen de Patriots, die in week 4 nog 29 punten scoorden.
 - Eerste 6 duels: gemiddeld ruim 28 tegenpunten (31, 31, 16, 29, 34, 30).
 - Laatste 5 duels: gemiddeld ruim 9 tegenpunten (10 tegen BAL, 6 tegen MIN, 12 tegen NYJ, 9 tegen MIA, 10 tegen KC).
 - 2026-11-26: hield Mahomes op 174 passing yards en 0 touchdown passes.
@@ -56,7 +61,8 @@ Status: beslissende kicks.
 - 2026-11-26: field goals van 54 en 57 yards, de laatste met 4 seconden op de klok.
 
 ### Blessures
-Status: bijna volledig fit; CB Christian Benford (lies) miste twee duels, twijfelachtig voor NE.
+Status: volledig fit richting december.
+- 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
 
 ## Uitslagenlogboek
 
@@ -68,11 +74,11 @@ Status: bijna volledig fit; CB Christian Benford (lies) miste twee duels, twijfe
 - 2026-11-22 Twente – Willem II 2-1 (Eredivisie)
 - 2026-11-26 SC Freiburg – Twente 2-1 (Conference League)
 - 2026-11-29 NEC – Twente 0-1 (Eredivisie)
-- 2026-12-02 Fortuna Sittard – Twente ? (KNVB Beker, 2e ronde) – uitslag nog invullen
+- 2026-12-02 Fortuna Sittard – Twente 1-0 (KNVB Beker, 2e ronde; Descotte 68') – uitgeschakeld
 
 ### Buffalo Bills (stand 10-1)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W
 - vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving)
 
 ## Afgesloten thema's
-- (nog geen)
+- KNVB Beker 2026/27: Twente in de 2e ronde uitgeschakeld door Fortuna Sittard (1-0, 2 dec).

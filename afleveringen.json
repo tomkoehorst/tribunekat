@@ -1,16 +1,70 @@
 [
   {
+    "bestand": "2026-12-03-tribunekat.mp3",
+    "titel": "Aflevering 2 – Twente vliegt uit de beker, Bills fit naar New England",
+    "omschrijving": "FC Twente verliest in de beker met 1-0 bij Fortuna Sittard en moet zondag in de derby bij Go Ahead Eagles revanche nemen. De Bills zijn volledig fit voor de rematch bij de Patriots; plus het seizoensthema over de sterk verbeterde Bills-defense.",
+    "datum": "2026-12-03T07:55:00+01:00",
+    "links": [
+      {
+        "titel": "Voetbal Primeur via Headliner – Gehavend Fortuna kegelt teleurstellend FC Twente uit KNVB Beker",
+        "url": "https://voetbal.headliner.nl/item/gehavend-fortuna-kegelt-teleurstellend-fc-twente-uit-knvb-beker-voetbalprimeur-720578"
+      },
+      {
+        "titel": "L1 via Headliner – Bekerverrassing: Fortuna Sittard schakelt FC Twente uit",
+        "url": "https://limburg.headliner.nl/item/bekerverrassing-fortuna-sittard-schakelt-fc-twente-uit-en-bereikt-achtste-finales-l1nieuws-14929"
+      },
+      {
+        "titel": "Headtopics – Pröpper: uitschakeling zwaar teleurstellend",
+        "url": "https://nl.headtopics.com/news/fortuna-sittard-verslaat-twente-na-rode-kaart-tegenstander-90396223"
+      },
+      {
+        "titel": "Archyde (o.b.v. Tubantia) – Twente knocked out of KNVB Beker",
+        "url": "https://www.archyde.com/fc-twente-knocked-out-of-knvb-beker-by-fortuna-sittard-injury-woes-mount/"
+      },
+      {
+        "titel": "Pouletips – Go Ahead Eagles - FC Twente: opstellingen en voorspelling",
+        "url": "https://pouletips.nl/eredivisie/wedstrijd/go-ahead-eagles-fc-twente/"
+      },
+      {
+        "titel": "Yahoo Sports – Bills getting healthy while Patriots have plenty of injury concerns",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-getting-healthy-while-patriots-224352910.html"
+      },
+      {
+        "titel": "WHEC – Bills travel to New England for AFC East rematch",
+        "url": "https://www.whec.com/sports-news/bills-travel-to-new-england-for-afc-east-rematch-with-patriots/"
+      }
+    ]
+  },
+  {
     "bestand": "2026-12-02-tribunekat.mp3",
     "titel": "Aflevering 1 – Twente klimt naar plek twee, Bills winnen nipt van de Chiefs",
     "omschrijving": "FC Twente staat na de zege bij NEC tweede, twee punten achter PSV. De Bills (10-1) winnen met 13-10 van Kansas City door een field goal van 57 yards. Plus blessures, het programma en de speler en het cijfer van de week.",
     "datum": "2026-12-02T22:00:00+01:00",
     "links": [
-      {"titel": "FCUpdate – FC Twente profiteert van misstap Ajax en klimt naar tweede plaats", "url": "https://www.fcupdate.nl/voetbalnieuws/2026/11/fc-twente-profiteert-van-misstap-ajax-en-klimt-naar-tweede-plaats"},
-      {"titel": "Eredivisie.nl – Terugblik speelronde 11", "url": "https://eredivisie.nl/nieuws/terugblik-speelronde-11/"},
-      {"titel": "Twente Insite – FC Twente mist vijf spelers in uitduel met NEC", "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-cruciaal-uitduel-met-nec"},
-      {"titel": "fctwente.nl – Vooruitblik beker: Iedereen kent onze ambities", "url": "https://fctwente.nl/nieuws/iedereen-kent-onze-ambities-in-de-beker"},
-      {"titel": "NBC Sports – Bills vs. Patriots prediction", "url": "https://www.nbcsports.com/nfl/news/bills-vs-patriots-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats"},
-      {"titel": "Yahoo Sports – Bills vs. Patriots injury update", "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-injury-buffalo-161751293.html"}
+      {
+        "titel": "FCUpdate – FC Twente profiteert van misstap Ajax en klimt naar tweede plaats",
+        "url": "https://www.fcupdate.nl/voetbalnieuws/2026/11/fc-twente-profiteert-van-misstap-ajax-en-klimt-naar-tweede-plaats"
+      },
+      {
+        "titel": "Eredivisie.nl – Terugblik speelronde 11",
+        "url": "https://eredivisie.nl/nieuws/terugblik-speelronde-11/"
+      },
+      {
+        "titel": "Twente Insite – FC Twente mist vijf spelers in uitduel met NEC",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-cruciaal-uitduel-met-nec"
+      },
+      {
+        "titel": "fctwente.nl – Vooruitblik beker: Iedereen kent onze ambities",
+        "url": "https://fctwente.nl/nieuws/iedereen-kent-onze-ambities-in-de-beker"
+      },
+      {
+        "titel": "NBC Sports – Bills vs. Patriots prediction",
+        "url": "https://www.nbcsports.com/nfl/news/bills-vs-patriots-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats"
+      },
+      {
+        "titel": "Yahoo Sports – Bills vs. Patriots injury update",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-injury-buffalo-161751293.html"
+      }
     ]
   }
 ]
