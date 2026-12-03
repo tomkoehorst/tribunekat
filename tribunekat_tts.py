@@ -8,17 +8,17 @@ omgeving in de header X-Goog-Api-Key; lokaal kan ook GOOGLE_TTS_API_KEY.
 Stem kiezen: TRIBUNEKAT_STEM (standaard nl-NL-Chirp3-HD-Charon).
 Twee sprekers (gesprek): begin een regel met "A: " of "B: ". A is de hoofdstem
 (TRIBUNEKAT_STEM), B de tweede stem (TRIBUNEKAT_STEM_B, standaard
-nl-NL-Chirp3-HD-Sulafat). Regels zonder A:/B: spreekt de vorige spreker uit
+nl-NL-Chirp3-HD-Gacrux). Regels zonder A:/B: spreekt de vorige spreker uit
 (aan het begin A). Bij de Piper-terugval spreekt één stem alles uit.
 Lukt Google niet, of is TRIBUNEKAT_TTS=piper, dan valt hij terug op de lokale
 Piper-stem (/tmp/voice/nl-rdh-medium.onnx).
 """
-import re, sys, wave, os, json, io, base64
+import re, sys, wave, os, json, io, base64, random
 import numpy as np
 
 GOOGLE_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 GOOGLE_VOICE = os.environ.get("TRIBUNEKAT_STEM", "nl-NL-Chirp3-HD-Charon")
-GOOGLE_VOICE_B = os.environ.get("TRIBUNEKAT_STEM_B", "nl-NL-Chirp3-HD-Sulafat")
+GOOGLE_VOICE_B = os.environ.get("TRIBUNEKAT_STEM_B", "nl-NL-Chirp3-HD-Gacrux")
 GOOGLE_RATE = 24000
 
 
@@ -145,6 +145,19 @@ def kies_stem():
 sentence_audio, RATE = None, 22050
 
 
+def beurten(line, maxb=4000):
+    """Google accepteert max. 5000 bytes per aanroep: knip lange beurten op zinsgrenzen."""
+    stukken, cur = [], ""
+    for z in re.split(r"(?<=[.!?])\s+", line):
+        if cur and len((cur + " " + z).encode()) > maxb:
+            stukken.append(cur); cur = z
+        else:
+            cur = (cur + " " + z).strip()
+    if cur:
+        stukken.append(cur)
+    return stukken
+
+
 ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 JINGLE_LEVEL = 0.45  # jingles zachter dan de stem
 
@@ -179,6 +192,7 @@ def main(src, dst):
     add(intro, False); add(sil(0.4), False)
     first = True
     spreker = "A"
+    rng = random.Random(src)  # wisselende, maar herhaalbare pauzes
     for line in [l.strip() for l in text.split("\n") if l.strip()]:
         if line.startswith("## "):
             start = 0.0 if first else pos + 0.3
@@ -189,14 +203,20 @@ def main(src, dst):
             first = False
             continue
         m = re.match(r"^([AB]):\s*", line)
+        wissel = False
         if m:
-            if spreker != m.group(1):
-                add(sil(0.2), False)  # korte adempauze bij een wissel
+            wissel = spreker != m.group(1)
             spreker, line = m.group(1), line[m.end():]
-        for sent in re.split(r"(?<=[.!?])\s+", line):
-            add(sentence_audio(sent, spreker), True)
-            add(sil(0.35), False)
-        add(sil(0.25), False)
+        if sentence_audio is google_audio:
+            # hele beurt in één keer: de stem houdt zelf de zinsmelodie en pauzes vast
+            add(sil(rng.uniform(0.12, 0.3) if wissel else rng.uniform(0.35, 0.55)), False)
+            for stuk in beurten(line):
+                add(sentence_audio(stuk, spreker), True)
+        else:
+            for sent in re.split(r"(?<=[.!?])\s+", line):
+                add(sentence_audio(sent, spreker), True)
+                add(sil(0.35), False)
+            add(sil(0.25), False)
     add(sil(0.3), False); add(outro, False); add(sil(0.3), False)
 
     # stem normaliseren, jingles op vast niveau
