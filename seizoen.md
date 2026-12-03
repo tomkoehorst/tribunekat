@@ -4,7 +4,7 @@ Dit bestand is het geheugen van de podcast. Elke aflevering leest het vooraf en 
 - Lopende thema's: verhaallijnen die over weken spelen. Per thema een korte status en gedateerde datapunten (nieuwste onderaan).
 - Uitslagenlogboek: één regel per wedstrijd.
 - Afgesloten thema's: verhaallijnen die klaar zijn, met de afloop in één zin.
-Houd het compact: maximaal ongeveer 8 lopende thema's per team en maximaal 6 datapunten per thema (vat oudere samen in één regel).
+Houd het compact: maximaal ongeveer 8 lopende thema's per team of sport en maximaal 6 datapunten per thema (vat oudere samen in één regel).
 
 ## FC Twente – lopende thema's
 
@@ -64,6 +64,25 @@ Status: beslissende kicks.
 Status: volledig fit richting december.
 - 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
 
+## Atletiek – lopende thema's
+Volgt: Femke Bol, Lieke Klaver en Andreas Almgren. Winterstop tot het indoorseizoen (jan–mrt); buitenseizoen vanaf mei.
+
+### Andreas Almgren als marathonloper
+Status: won bij zijn marathondebuut de New York City Marathon; volgende marathon nog onbekend.
+- 2026-11-01: wint New York in 2:06:01; volgens Sporza eerste Europese winnaar daar sinds 1996 en eerste Zweed ooit.
+
+### Femke Bol
+Status: nog te vullen bij de eerste aflevering met atletieknieuws (plannen en programma voor 2027).
+
+### Lieke Klaver
+Status: nog te vullen bij de eerste aflevering met atletieknieuws (plannen en programma voor 2027).
+
+## Wielrennen – lopende thema's
+Volgt: transfers, groot en breaking nieuws, en vanaf de start van het seizoen de koersen. Extra aandacht voor FDJ en INEOS.
+
+### Transfers en ploegen voor 2027
+Status: nog te vullen bij de eerste aflevering met wielernieuws (aanwinsten en vertrekkers bij FDJ en INEOS voorop).
+
 ## Uitslagenlogboek
 
 ### FC Twente
@@ -79,6 +98,12 @@ Status: volledig fit richting december.
 ### Buffalo Bills (stand 10-1)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W
 - vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving)
+
+### Atletiek
+- 2026-11-01 New York City Marathon: 1. Andreas Almgren (2:06:01, debuut)
+
+### Wielrennen
+(nog leeg; grote uitslagen vanaf de start van het seizoen)
 
 ## Afgesloten thema's
 - KNVB Beker 2026/27: Twente in de 2e ronde uitgeschakeld door Fortuna Sittard (1-0, 2 dec).
