@@ -68,7 +68,7 @@ Status: volledig fit richting december.
 Volgt: Femke Bol, Lieke Klaver en Andreas Almgren. Winterstop tot het indoorseizoen (jan–mrt); buitenseizoen vanaf mei.
 
 ### Andreas Almgren als marathonloper
-Status: won bij zijn marathondebuut de New York City Marathon; volgende marathon nog onbekend.
+Status: won bij zijn marathondebuut de New York City Marathon. 2027: nadruk op de baan met het WK in Peking (10–19 sept) als doel, slaat het indoorseizoen over; daarna mogelijk een nieuwe marathon (nog geen race gekozen; bron: TV4, Hurbra).
 - 2026-11-01: wint New York in 2:06:01; volgens Sporza eerste Europese winnaar daar sinds 1996 en eerste Zweed ooit.
 
 ### Femke Bol
@@ -81,7 +81,8 @@ Status: nog te vullen bij de eerste aflevering met atletieknieuws (plannen en pr
 Volgt: transfers, groot en breaking nieuws, en vanaf de start van het seizoen de koersen. Extra aandacht voor FDJ en INEOS.
 
 ### Transfers en ploegen voor 2027
-Status: nog te vullen bij de eerste aflevering met wielernieuws (aanwinsten en vertrekkers bij FDJ en INEOS voorop).
+Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverzicht: in Markel Beloki, Clément Champoussin, Harold Tejada, Michael Valgren; uit Filippo Ganna (naar Lidl-Trek). FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madouas (Cofidis), Guillaume Martin (Lotto-Intermarché).
+- 2026-12-03: transfers behandeld in aflevering 2.
 
 ## Uitslagenlogboek
 
