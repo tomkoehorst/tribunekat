@@ -5,7 +5,11 @@ Engelse stukken staan tussen {accolades}.
 Stem: standaard Google Cloud Text-to-Speech (Nederlandse stem; Engelse stukken
 via SSML <lang xml:lang="en-US">). De API-sleutel zet de netwerkproxy van de
 omgeving in de header X-Goog-Api-Key; lokaal kan ook GOOGLE_TTS_API_KEY.
-Stem kiezen: TRIBUNEKAT_STEM (standaard nl-NL-Wavenet-B).
+Stem kiezen: TRIBUNEKAT_STEM (standaard nl-NL-Chirp3-HD-Charon).
+Twee sprekers (gesprek): begin een regel met "A: " of "B: ". A is de hoofdstem
+(TRIBUNEKAT_STEM), B de tweede stem (TRIBUNEKAT_STEM_B, standaard
+nl-NL-Chirp3-HD-Sulafat). Regels zonder A:/B: spreekt de vorige spreker uit
+(aan het begin A). Bij de Piper-terugval spreekt één stem alles uit.
 Lukt Google niet, of is TRIBUNEKAT_TTS=piper, dan valt hij terug op de lokale
 Piper-stem (/tmp/voice/nl-rdh-medium.onnx).
 """
@@ -13,7 +17,8 @@ import re, sys, wave, os, json, io, base64
 import numpy as np
 
 GOOGLE_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
-GOOGLE_VOICE = os.environ.get("TRIBUNEKAT_STEM", "nl-NL-Wavenet-B")
+GOOGLE_VOICE = os.environ.get("TRIBUNEKAT_STEM", "nl-NL-Chirp3-HD-Charon")
+GOOGLE_VOICE_B = os.environ.get("TRIBUNEKAT_STEM_B", "nl-NL-Chirp3-HD-Sulafat")
 GOOGLE_RATE = 24000
 
 
@@ -21,7 +26,7 @@ def _xml(t):
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def google_audio(sent):
+def google_audio(sent, spreker="A"):
     """Eén zin via Google TTS; Engelse stukken in <lang>."""
     import requests
     ssml = "<speak>"
@@ -37,7 +42,7 @@ def google_audio(sent):
     if os.environ.get("GOOGLE_TTS_API_KEY"):
         headers["X-Goog-Api-Key"] = os.environ["GOOGLE_TTS_API_KEY"]
     body = {"input": {"ssml": ssml},
-            "voice": {"languageCode": "nl-NL", "name": GOOGLE_VOICE},
+            "voice": {"languageCode": "nl-NL", "name": GOOGLE_VOICE_B if spreker == "B" else GOOGLE_VOICE},
             "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": GOOGLE_RATE}}
     for poging in range(3):
         r = requests.post(GOOGLE_URL, json=body, headers=headers, timeout=60)
@@ -101,7 +106,7 @@ def slow_down(phs):
     return res
 
 
-def piper_audio(sent):
+def piper_audio(sent, spreker="A"):
     phs = []
     for p in re.split(r"(\{[^}]*\})", sent):
         if not p.strip():
@@ -173,6 +178,7 @@ def main(src, dst):
 
     add(intro, False); add(sil(0.4), False)
     first = True
+    spreker = "A"
     for line in [l.strip() for l in text.split("\n") if l.strip()]:
         if line.startswith("## "):
             start = 0.0 if first else pos + 0.3
@@ -182,8 +188,13 @@ def main(src, dst):
                              "title": line[3:].strip().replace("{", "").replace("}", "")})
             first = False
             continue
+        m = re.match(r"^([AB]):\s*", line)
+        if m:
+            if spreker != m.group(1):
+                add(sil(0.2), False)  # korte adempauze bij een wissel
+            spreker, line = m.group(1), line[m.end():]
         for sent in re.split(r"(?<=[.!?])\s+", line):
-            add(sentence_audio(sent), True)
+            add(sentence_audio(sent, spreker), True)
             add(sil(0.35), False)
         add(sil(0.25), False)
     add(sil(0.3), False); add(outro, False); add(sil(0.3), False)
