@@ -77,7 +77,7 @@ Status: volledig fit richting december.
 
 ## Schaatsen – lopende thema's
 Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (langebaan, en shorttrack waar het om Schulting of Daleman gaat). Te volgen schaatsers, op volgorde:
-1. {Davide Ghiotto} (Italië, lange afstanden: 5000 en 10.000 meter) – nummer 1, altijd melden
+1. Davide Ghiotto (Italië, lange afstanden: 5000 en 10.000 meter) – nummer 1, altijd melden
 2. Suzanne Schulting (langebaan en shorttrack)
 3. Angel Daleman (Team Essent; langebaan, ook shorttrack)
 4. Beau Snellink (lange afstanden)
