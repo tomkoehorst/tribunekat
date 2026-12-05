@@ -14,7 +14,8 @@ Houd het compact: maximaal ongeveer 8 lopende thema's per team of sport en maxim
 5. Manchester United (eerste elftal mannen)
 6. Atletiek (Femke Bol, Lieke Klaver, Andreas Almgren)
 Gebruik deze volgorde voor de volgorde en de lengte van onderwerpen in een aflevering, en bij twijfel of iets groot genoeg is voor een flits (hoger op de lijst = sneller de moeite waard).
-Previewshows: Bills en Twente. Manchester United (sinds 2026-12-05 toegevoegd) krijgt nieuws, uitslagen en grote wedstrijden in flits en reviewshow; een eigen previewshow alleen als Tom dat later aangeeft.
+Previewshows: Bills en Twente uitgebreid. Manchester United (sinds 2026-12-05) krijgt ook een previewshow als United morgen een officiële wedstrijd speelt, maar KORT: circa 2 tot 3 minuten (250–400 woorden), met aftraptijd in Nederlandse tijd, waar te zien (alleen als zeker), wat er op het spel staat, wie er ontbreken en drie aandachtspunten. Hoofdstuk: "## Manchester United tegen <tegenstander>". Valt het samen met Bills en/of Twente: één previewshow, United als laatste team.
+Reviewshow Manchester United: juist uitgebreid, want Tom kijkt de wedstrijden NIET. Vertel het verloop van de wedstrijd (doelpunten met minuut en hoe ze vielen, kansen, rode kaarten, wissels die iets deden), de uitblinkers en zwakke plekken, trainersquotes en het oordeel van de pers (BBC Sport, The Athletic, Manchester Evening News, ESPN), en wat het betekent voor de stand.
 
 ## FC Twente – lopende thema's
 
@@ -75,7 +76,12 @@ Status: volledig fit richting december.
 - 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
 
 ## Schaatsen – lopende thema's
-Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (langebaan; welke schaatsers extra aandacht krijgen: nog door Tom aan te geven).
+Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (langebaan, en shorttrack waar het om Schulting of Daleman gaat). Te volgen schaatsers, op volgorde:
+1. {Davide Ghiotto} (Italië, lange afstanden: 5000 en 10.000 meter) – nummer 1, altijd melden
+2. Suzanne Schulting (langebaan en shorttrack)
+3. Angel Daleman (Team Essent; langebaan, ook shorttrack)
+4. Beau Snellink (lange afstanden)
+Een race van een van hen in een World Cup, EK, WK of NK vandaag of morgen telt als iets te melden; een opvallend resultaat, record, blessure of grote aankondiging ook.
 
 ### Seizoen 2026/27
 Status: nog te vullen bij de eerste aflevering met schaatsnieuws.
