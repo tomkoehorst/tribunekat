@@ -91,7 +91,7 @@ def main():
     <link>{BASE}/</link>
     <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
     <language>nl</language>
-    <description>Persoonlijk sportjournaal over FC Twente en de Buffalo Bills: reviews, previews, nieuws en blessures. Twee keer per week.</description>
+    <description>Persoonlijk sportjournaal over de Buffalo Bills, wielrennen, schaatsen, FC Twente, Manchester United en atletiek: reviews, previews en nieuws.</description>
     <itunes:author>De Tribunekat</itunes:author>
     <itunes:image href="{BASE}/cover.jpg"/>
     <image><url>{BASE}/cover.jpg</url><title>De Tribunekat</title><link>{BASE}/</link></image>

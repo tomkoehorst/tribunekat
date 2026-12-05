@@ -6,6 +6,16 @@ Dit bestand is het geheugen van de podcast. Elke aflevering leest het vooraf en 
 - Afgesloten thema's: verhaallijnen die klaar zijn, met de afloop in één zin.
 Houd het compact: maximaal ongeveer 8 lopende thema's per team of sport en maximaal 6 datapunten per thema (vat oudere samen in één regel).
 
+## Wat Tom volgt, op volgorde van belang
+1. Buffalo Bills
+2. Wielrennen (extra aandacht voor FDJ en INEOS)
+3. Schaatsen
+4. FC Twente (eerste elftal mannen)
+5. Manchester United (eerste elftal mannen)
+6. Atletiek (Femke Bol, Lieke Klaver, Andreas Almgren)
+Gebruik deze volgorde voor de volgorde en de lengte van onderwerpen in een aflevering, en bij twijfel of iets groot genoeg is voor een flits (hoger op de lijst = sneller de moeite waard).
+Previewshows: Bills en Twente. Manchester United (sinds 2026-12-05 toegevoegd) krijgt nieuws, uitslagen en grote wedstrijden in flits en reviewshow; een eigen previewshow alleen als Tom dat later aangeeft.
+
 ## FC Twente – lopende thema's
 
 ### Titelstrijd met PSV
@@ -64,6 +74,18 @@ Status: beslissende kicks.
 Status: volledig fit richting december.
 - 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
 
+## Schaatsen – lopende thema's
+Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (langebaan; welke schaatsers extra aandacht krijgen: nog door Tom aan te geven).
+
+### Seizoen 2026/27
+Status: nog te vullen bij de eerste aflevering met schaatsnieuws.
+
+## Manchester United – lopende thema's
+Volgt sinds 2026-12-05: eerste elftal mannen (Premier League, bekers, eventueel Europa).
+
+### Seizoen 2026/27
+Status: nog te vullen bij de eerste aflevering met United-nieuws (stand, trainer, vorm, blessures).
+
 ## Atletiek – lopende thema's
 Volgt: Femke Bol, Lieke Klaver en Andreas Almgren. Winterstop tot het indoorseizoen (jan–mrt); buitenseizoen vanaf mei.
 
@@ -99,6 +121,12 @@ Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverz
 ### Buffalo Bills (stand 10-1)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W
 - vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving)
+
+### Manchester United
+(nog leeg)
+
+### Schaatsen
+(nog leeg)
 
 ### Atletiek
 - 2026-11-01 New York City Marathon: 1. Andreas Almgren (2:06:01, debuut)
