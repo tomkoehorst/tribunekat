@@ -13,8 +13,9 @@ nl-NL-Chirp3-HD-Gacrux). Regels zonder A:/B: spreekt de vorige spreker uit
 Live-fragmenten (commentatorstijl): begin een regel met "LIVE: " (Nederlands,
 hoofdstem) of "LIVE-US: " (Engels, Amerikaanse stem TRIBUNEKAT_STEM_LIVE,
 standaard en-US-Chirp3-HD-Fenrir; alleen voor de Bills). Een uitroepteken na
-LIVE ("LIVE!: " / "LIVE-US!: ") markeert het scoremoment: hoger en harder, en
-het publiek barst los. Opeenvolgende LIVE-regels vormen één fragment, met een synthetisch
+LIVE ("LIVE!: " / "LIVE-US!: ") markeert het scoremoment: 15 dB harder, en het
+publiek barst los. Twee uitroeptekens ("LIVE-US!!: TOUCHDOWN BUFFALO!") is de
+top ervan: 20 dB harder. Zet de top in een eigen korte regel. Opeenvolgende LIVE-regels vormen één fragment, met een synthetisch
 stadionpubliek eronder dat aanzwelt en weer wegzakt.
 Lukt Google niet, of is TRIBUNEKAT_TTS=piper, dan valt hij terug op de lokale
 Piper-stem (/tmp/voice/nl-rdh-medium.onnx).
@@ -218,15 +219,18 @@ def crowd(n, rng):
 
 
 # scoremoment: toonhoogte in halve tonen en extra volume in dB (instelbaar)
-JUICH_TOON = 2 ** (float(os.environ.get("TRIBUNEKAT_JUICH_HALVE_TONEN", "1")) / 12)
-JUICH_GAIN = 10 ** (float(os.environ.get("TRIBUNEKAT_JUICH_DB", "15")) / 20)
+JUICH_TOON = 2 ** (float(os.environ.get("TRIBUNEKAT_JUICH_HALVE_TONEN", "0")) / 12)
+JUICH_DB = {1: float(os.environ.get("TRIBUNEKAT_JUICH_DB", "15")),       # LIVE!:  scoremoment
+            2: float(os.environ.get("TRIBUNEKAT_JUICH_TOP_DB", "20"))}  # LIVE!!: de top ervan
 stem_piek = [1.0]  # hoogste piek van gewone spraak (zonder juichmomenten)
 
 
-def juichen(a):
+def juichen(a, niveau=1):
     """Maak een scoremoment uitbundiger: hogere toon (formanten behouden) en harder."""
     import subprocess
     stem_piek[0] = max(stem_piek[0], float(np.abs(a).max()) if len(a) else 0)
+    if abs(JUICH_TOON - 1) < 1e-3:
+        return a * 10 ** (JUICH_DB[niveau] / 20)
     try:
         out = subprocess.run(
             ["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-",
@@ -235,7 +239,7 @@ def juichen(a):
         a = np.frombuffer(out, dtype=np.float32) * 32767
     except Exception as e:
         print(f"toonhoogte niet aangepast ({e})", file=sys.stderr)
-    return a * JUICH_GAIN
+    return a * 10 ** (JUICH_DB[niveau] / 20)
 
 
 def sil(sec):
@@ -273,7 +277,7 @@ def main(src, dst):
             for stuk in beurten(l):
                 a = sentence_audio(stuk, "LIVE" if us else "A", LIVE_TEMPO)
                 if hard:
-                    a = juichen(a)
+                    a = juichen(a, hard)
                     juich.append((n, n + len(a)))
                 else:
                     stem_piek[0] = max(stem_piek[0], float(np.abs(a).max()) if len(a) else 0)
@@ -291,9 +295,9 @@ def main(src, dst):
         live.clear()
 
     for line in [l.strip() for l in text.split("\n") if l.strip()]:
-        m = re.match(r"^LIVE(-US)?(!)?:\s*", line)
+        m = re.match(r"^LIVE(-US)?(!{0,2}):\s*", line)
         if m:
-            live.append((bool(m.group(1)), bool(m.group(2)), line[m.end():]))
+            live.append((bool(m.group(1)), len(m.group(2)), line[m.end():]))
             continue
         flush_live()
         if line.startswith("## "):
