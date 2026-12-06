@@ -217,13 +217,16 @@ def crowd(n, rng):
     return (out / (np.abs(out).max() + 1e-9)).astype(np.float32)
 
 
-JUICH_TOON = 2 ** (3 / 12)  # scoremoment drie halve tonen hoger
-JUICH_GAIN = 1.8             # en flink harder (ongeveer +5 dB)
+# scoremoment: toonhoogte in halve tonen en extra volume in dB (instelbaar)
+JUICH_TOON = 2 ** (float(os.environ.get("TRIBUNEKAT_JUICH_HALVE_TONEN", "1")) / 12)
+JUICH_GAIN = 10 ** (float(os.environ.get("TRIBUNEKAT_JUICH_DB", "15")) / 20)
+stem_piek = [1.0]  # hoogste piek van gewone spraak (zonder juichmomenten)
 
 
 def juichen(a):
     """Maak een scoremoment uitbundiger: hogere toon (formanten behouden) en harder."""
     import subprocess
+    stem_piek[0] = max(stem_piek[0], float(np.abs(a).max()) if len(a) else 0)
     try:
         out = subprocess.run(
             ["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-",
@@ -272,6 +275,8 @@ def main(src, dst):
                 if hard:
                     a = juichen(a)
                     juich.append((n, n + len(a)))
+                else:
+                    stem_piek[0] = max(stem_piek[0], float(np.abs(a).max()) if len(a) else 0)
                 stem.append(a); n += len(a)
         stem = np.concatenate(stem)
         voor, na = int(RATE * 0.7), int(RATE * 1.4)
@@ -281,7 +286,7 @@ def main(src, dst):
             b += voor; e += voor
             env[b:] = np.maximum(env[b:], 1 + 1.6 * np.exp(-np.arange(len(mix) - b) / (RATE * 3.0)))
             env[max(0, b - int(RATE * 0.4)):b] = np.maximum(env[max(0, b - int(RATE * 0.4)):b], np.linspace(1, 2.2, b - max(0, b - int(RATE * 0.4))))
-        mix += crowd(len(mix), rng) * env * CROWD_LEVEL * max(np.abs(stem).max(), 1) / 1.5
+        mix += crowd(len(mix), rng) * env * CROWD_LEVEL * stem_piek[0]
         add(sil(0.4), False); add(mix, True); add(sil(0.3), False)
         live.clear()
 
@@ -308,7 +313,9 @@ def main(src, dst):
             # hele beurt in één keer: de stem houdt zelf de zinsmelodie en pauzes vast
             add(sil(rng.uniform(0.12, 0.3) if wissel else rng.uniform(0.35, 0.55)), False)
             for stuk in beurten(line):
-                add(sentence_audio(stuk, spreker), True)
+                a = sentence_audio(stuk, spreker)
+                stem_piek[0] = max(stem_piek[0], float(np.abs(a).max()) if len(a) else 0)
+                add(a, True)
         else:
             for sent in re.split(r"(?<=[.!?])\s+", line):
                 add(sentence_audio(sent, spreker), True)
@@ -318,8 +325,13 @@ def main(src, dst):
     add(sil(0.3), False); add(outro, False); add(sil(0.3), False)
 
     # stem normaliseren, jingles op vast niveau
+    # gewone spraak bepaalt het niveau; juichmomenten mogen er hoorbaar boven uitkomen
     peak = max((np.abs(a).max() for a, s in speech if s and len(a)), default=1)
-    parts = [(a / peak * 0.92) if s else a for a, s in speech]
+    if stem_piek[0] <= 1.0:  # (Piper-terugval: geen juichadministratie)
+        stem_piek[0] = peak
+    luidst = peak / stem_piek[0]  # hoeveel de juichmomenten boven de gewone spraak uitsteken
+    schaal = 0.92 / max(luidst, 1.0)
+    parts = [(a / stem_piek[0] * schaal) if s else a * min(1.0, schaal / 0.92 * 1.0) for a, s in speech]
     a = np.clip(np.concatenate(parts) * 32767, -32768, 32767).astype(np.int16)
     with wave.open(dst, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
