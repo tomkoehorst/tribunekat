@@ -10,8 +10,9 @@ Twee sprekers (gesprek): begin een regel met "A: " of "B: ". A is de hoofdstem
 (TRIBUNEKAT_STEM), B de tweede stem (TRIBUNEKAT_STEM_B, standaard
 nl-NL-Chirp3-HD-Gacrux). Regels zonder A:/B: spreekt de vorige spreker uit
 (aan het begin A). Bij de Piper-terugval spreekt één stem alles uit.
-Live-fragmenten (commentatorstijl): begin een regel met "LIVE: ". Opeenvolgende
-LIVE-regels vormen één fragment: sneller uitgesproken, met een synthetisch
+Live-fragmenten (Amerikaanse commentatorstijl, in het Engels): begin een regel
+met "LIVE: ". Opeenvolgende LIVE-regels vormen één fragment, uitgesproken door
+een Amerikaanse stem (TRIBUNEKAT_STEM_LIVE, standaard en-US-Chirp3-HD-Fenrir), met een synthetisch
 stadionpubliek eronder dat aanzwelt en weer wegzakt.
 Lukt Google niet, of is TRIBUNEKAT_TTS=piper, dan valt hij terug op de lokale
 Piper-stem (/tmp/voice/nl-rdh-medium.onnx).
@@ -22,6 +23,7 @@ import numpy as np
 GOOGLE_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 GOOGLE_VOICE = os.environ.get("TRIBUNEKAT_STEM", "nl-NL-Chirp3-HD-Charon")
 GOOGLE_VOICE_B = os.environ.get("TRIBUNEKAT_STEM_B", "nl-NL-Chirp3-HD-Gacrux")
+GOOGLE_VOICE_LIVE = os.environ.get("TRIBUNEKAT_STEM_LIVE", "en-US-Chirp3-HD-Fenrir")
 GOOGLE_RATE = 24000
 
 
@@ -30,8 +32,11 @@ def _xml(t):
 
 
 def google_audio(sent, spreker="A", tempo=1.0):
-    """Eén zin via Google TTS; Engelse stukken in <lang>."""
+    """Eén zin via Google TTS; Engelse stukken in <lang>.
+    spreker "LIVE": Amerikaanse commentatorstem, hele tekst in het Engels."""
     import requests
+    if spreker == "LIVE":
+        sent = sent.replace("{", "").replace("}", "")
     ssml = "<speak>"
     for p in re.split(r"(\{[^}]*\})", sent):
         if not p:
@@ -45,7 +50,8 @@ def google_audio(sent, spreker="A", tempo=1.0):
     if os.environ.get("GOOGLE_TTS_API_KEY"):
         headers["X-Goog-Api-Key"] = os.environ["GOOGLE_TTS_API_KEY"]
     body = {"input": {"ssml": ssml},
-            "voice": {"languageCode": "nl-NL", "name": GOOGLE_VOICE_B if spreker == "B" else GOOGLE_VOICE},
+            "voice": {"languageCode": "en-US", "name": GOOGLE_VOICE_LIVE} if spreker == "LIVE" else
+                     {"languageCode": "nl-NL", "name": GOOGLE_VOICE_B if spreker == "B" else GOOGLE_VOICE},
             "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": GOOGLE_RATE}}
     if tempo != 1.0:
         body["audioConfig"]["speakingRate"] = tempo
@@ -241,7 +247,7 @@ def main(src, dst):
             if i:
                 stem.append(sil(rng.uniform(0.1, 0.22)))
             for stuk in beurten(l):
-                stem.append(sentence_audio(stuk, "A", LIVE_TEMPO))
+                stem.append(sentence_audio(stuk, "LIVE", LIVE_TEMPO))
         stem = np.concatenate(stem)
         voor, na = int(RATE * 0.7), int(RATE * 1.0)
         mix = np.concatenate([np.zeros(voor, np.float32), stem, np.zeros(na, np.float32)])
