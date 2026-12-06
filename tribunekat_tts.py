@@ -12,7 +12,7 @@ nl-NL-Chirp3-HD-Gacrux). Regels zonder A:/B: spreekt de vorige spreker uit
 (aan het begin A). Bij de Piper-terugval spreekt één stem alles uit.
 Live-fragmenten (commentatorstijl): begin een regel met "LIVE: " (Nederlands,
 hoofdstem) of "LIVE-US: " (Engels, Amerikaanse stem TRIBUNEKAT_STEM_LIVE,
-standaard en-US-Chirp3-HD-Fenrir; alleen voor de Bills). Een uitroepteken na
+standaard en-US-Chirp3-HD-Sadachbia; alleen voor de Bills). Een uitroepteken na
 LIVE ("LIVE!: " / "LIVE-US!: ") markeert het scoremoment: 15 dB harder, en het
 publiek barst los. Twee uitroeptekens ("LIVE-US!!: TOUCHDOWN BUFFALO!") is de
 top ervan: 20 dB harder. Zet de top in een eigen korte regel. Opeenvolgende LIVE-regels vormen één fragment, met een synthetisch
@@ -26,7 +26,7 @@ import numpy as np
 GOOGLE_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 GOOGLE_VOICE = os.environ.get("TRIBUNEKAT_STEM", "nl-NL-Chirp3-HD-Charon")
 GOOGLE_VOICE_B = os.environ.get("TRIBUNEKAT_STEM_B", "nl-NL-Chirp3-HD-Gacrux")
-GOOGLE_VOICE_LIVE = os.environ.get("TRIBUNEKAT_STEM_LIVE", "en-US-Chirp3-HD-Fenrir")
+GOOGLE_VOICE_LIVE = os.environ.get("TRIBUNEKAT_STEM_LIVE", "en-US-Chirp3-HD-Sadachbia")
 GOOGLE_RATE = 24000
 
 
