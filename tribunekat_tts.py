@@ -10,9 +10,11 @@ Twee sprekers (gesprek): begin een regel met "A: " of "B: ". A is de hoofdstem
 (TRIBUNEKAT_STEM), B de tweede stem (TRIBUNEKAT_STEM_B, standaard
 nl-NL-Chirp3-HD-Gacrux). Regels zonder A:/B: spreekt de vorige spreker uit
 (aan het begin A). Bij de Piper-terugval spreekt één stem alles uit.
-Live-fragmenten (Amerikaanse commentatorstijl, in het Engels): begin een regel
-met "LIVE: ". Opeenvolgende LIVE-regels vormen één fragment, uitgesproken door
-een Amerikaanse stem (TRIBUNEKAT_STEM_LIVE, standaard en-US-Chirp3-HD-Fenrir), met een synthetisch
+Live-fragmenten (commentatorstijl): begin een regel met "LIVE: " (Nederlands,
+hoofdstem) of "LIVE-US: " (Engels, Amerikaanse stem TRIBUNEKAT_STEM_LIVE,
+standaard en-US-Chirp3-HD-Fenrir; alleen voor de Bills). Een uitroepteken na
+LIVE ("LIVE!: " / "LIVE-US!: ") markeert het scoremoment: hoger en harder, en
+het publiek barst los. Opeenvolgende LIVE-regels vormen één fragment, met een synthetisch
 stadionpubliek eronder dat aanzwelt en weer wegzakt.
 Lukt Google niet, of is TRIBUNEKAT_TTS=piper, dan valt hij terug op de lokale
 Piper-stem (/tmp/voice/nl-rdh-medium.onnx).
@@ -215,6 +217,24 @@ def crowd(n, rng):
     return (out / (np.abs(out).max() + 1e-9)).astype(np.float32)
 
 
+JUICH_TOON = 2 ** (3 / 12)  # scoremoment drie halve tonen hoger
+JUICH_GAIN = 1.8             # en flink harder (ongeveer +5 dB)
+
+
+def juichen(a):
+    """Maak een scoremoment uitbundiger: hogere toon (formanten behouden) en harder."""
+    import subprocess
+    try:
+        out = subprocess.run(
+            ["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-",
+             "-af", f"rubberband=pitch={JUICH_TOON:.4f}:formant=preserved", "-f", "f32le", "-"],
+            input=(a / 32767).astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+        a = np.frombuffer(out, dtype=np.float32) * 32767
+    except Exception as e:
+        print(f"toonhoogte niet aangepast ({e})", file=sys.stderr)
+    return a * JUICH_GAIN
+
+
 def sil(sec):
     return np.zeros(int(RATE * sec), dtype=np.float32)
 
@@ -237,27 +257,38 @@ def main(src, dst):
     first = True
     spreker = "A"
     rng = random.Random(src)  # wisselende, maar herhaalbare pauzes
-    live = []  # LIVE-regels die samen één fragment vormen
+    live = []  # (taal, juich, tekst) van regels die samen één fragment vormen
 
     def flush_live():
         if not live:
             return
-        stem = []
-        for i, l in enumerate(live):
+        stem, juich = [], []  # juich: (begin, eind) in samples van scoremomenten
+        n = 0
+        for i, (us, hard, l) in enumerate(live):
             if i:
-                stem.append(sil(rng.uniform(0.1, 0.22)))
+                stem.append(sil(rng.uniform(0.1, 0.22))); n += len(stem[-1])
             for stuk in beurten(l):
-                stem.append(sentence_audio(stuk, "LIVE", LIVE_TEMPO))
+                a = sentence_audio(stuk, "LIVE" if us else "A", LIVE_TEMPO)
+                if hard:
+                    a = juichen(a)
+                    juich.append((n, n + len(a)))
+                stem.append(a); n += len(a)
         stem = np.concatenate(stem)
-        voor, na = int(RATE * 0.7), int(RATE * 1.0)
+        voor, na = int(RATE * 0.7), int(RATE * 1.4)
         mix = np.concatenate([np.zeros(voor, np.float32), stem, np.zeros(na, np.float32)])
-        mix += crowd(len(mix), rng) * CROWD_LEVEL * max(np.abs(stem).max(), 1)
+        env = np.ones(len(mix), np.float32)
+        for b, e in juich:  # publiek barst los bij de score en ebt daarna weg
+            b += voor; e += voor
+            env[b:] = np.maximum(env[b:], 1 + 1.6 * np.exp(-np.arange(len(mix) - b) / (RATE * 3.0)))
+            env[max(0, b - int(RATE * 0.4)):b] = np.maximum(env[max(0, b - int(RATE * 0.4)):b], np.linspace(1, 2.2, b - max(0, b - int(RATE * 0.4))))
+        mix += crowd(len(mix), rng) * env * CROWD_LEVEL * max(np.abs(stem).max(), 1) / 1.5
         add(sil(0.4), False); add(mix, True); add(sil(0.3), False)
         live.clear()
 
     for line in [l.strip() for l in text.split("\n") if l.strip()]:
-        if line.startswith("LIVE:"):
-            live.append(line[5:].strip())
+        m = re.match(r"^LIVE(-US)?(!)?:\s*", line)
+        if m:
+            live.append((bool(m.group(1)), bool(m.group(2)), line[m.end():]))
             continue
         flush_live()
         if line.startswith("## "):
