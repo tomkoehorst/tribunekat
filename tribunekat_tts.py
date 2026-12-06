@@ -10,6 +10,9 @@ Twee sprekers (gesprek): begin een regel met "A: " of "B: ". A is de hoofdstem
 (TRIBUNEKAT_STEM), B de tweede stem (TRIBUNEKAT_STEM_B, standaard
 nl-NL-Chirp3-HD-Gacrux). Regels zonder A:/B: spreekt de vorige spreker uit
 (aan het begin A). Bij de Piper-terugval spreekt één stem alles uit.
+Live-fragmenten (commentatorstijl): begin een regel met "LIVE: ". Opeenvolgende
+LIVE-regels vormen één fragment: sneller uitgesproken, met een synthetisch
+stadionpubliek eronder dat aanzwelt en weer wegzakt.
 Lukt Google niet, of is TRIBUNEKAT_TTS=piper, dan valt hij terug op de lokale
 Piper-stem (/tmp/voice/nl-rdh-medium.onnx).
 """
@@ -26,7 +29,7 @@ def _xml(t):
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def google_audio(sent, spreker="A"):
+def google_audio(sent, spreker="A", tempo=1.0):
     """Eén zin via Google TTS; Engelse stukken in <lang>."""
     import requests
     ssml = "<speak>"
@@ -44,6 +47,8 @@ def google_audio(sent, spreker="A"):
     body = {"input": {"ssml": ssml},
             "voice": {"languageCode": "nl-NL", "name": GOOGLE_VOICE_B if spreker == "B" else GOOGLE_VOICE},
             "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": GOOGLE_RATE}}
+    if tempo != 1.0:
+        body["audioConfig"]["speakingRate"] = tempo
     for poging in range(3):
         r = requests.post(GOOGLE_URL, json=body, headers=headers, timeout=60)
         if r.status_code == 200:
@@ -106,7 +111,7 @@ def slow_down(phs):
     return res
 
 
-def piper_audio(sent, spreker="A"):
+def piper_audio(sent, spreker="A", tempo=1.0):
     phs = []
     for p in re.split(r"(\{[^}]*\})", sent):
         if not p.strip():
@@ -171,6 +176,39 @@ def jingle(name):
     return a / max(np.abs(a).max(), 1e-6) * JINGLE_LEVEL
 
 
+LIVE_TEMPO = 1.13   # commentator praat sneller
+CROWD_LEVEL = 0.16  # publiek t.o.v. de piek van de stem
+
+
+def _band(x, lo, hi):
+    f = np.fft.rfftfreq(len(x), 1 / RATE)
+    X = np.fft.rfft(x)
+    X[(f < lo) | (f > hi)] = 0
+    return np.fft.irfft(X, len(x))
+
+
+def crowd(n, rng):
+    """Synthetisch stadionpubliek: geroezemoes van veel stemmen, met een juichpiek
+    aan het begin die naar een rumoerig niveau wegzakt."""
+    if n <= 0:
+        return np.zeros(0, dtype=np.float32)
+    nr = np.random.default_rng(rng.randrange(1 << 30))
+    t = np.arange(n) / RATE
+    bed = np.zeros(n)
+    for _ in range(24):  # losse 'stemmen' met eigen klankkleur en lettergreepritme
+        mid = nr.uniform(300, 1800)
+        v = _band(nr.standard_normal(n), mid * 0.7, mid * 1.4)
+        am = 0.55 + 0.45 * np.sin(2 * np.pi * nr.uniform(2.5, 6) * t + nr.uniform(0, 6.3))
+        bed += v * am
+    roar = _band(nr.standard_normal(n), 400, 3500)  # brede juichklank
+    bed = bed / (np.abs(bed).max() + 1e-9) + 0.8 * roar / (np.abs(roar).max() + 1e-9)
+    env = 0.45 + 0.55 * np.exp(-t / 2.5)          # juichpiek -> rumoer
+    fade_in = np.clip(t / 0.5, 0, 1)
+    fade_out = np.clip((t[-1] - t) / 1.2, 0, 1)
+    out = bed * env * fade_in * fade_out
+    return (out / (np.abs(out).max() + 1e-9)).astype(np.float32)
+
+
 def sil(sec):
     return np.zeros(int(RATE * sec), dtype=np.float32)
 
@@ -193,7 +231,29 @@ def main(src, dst):
     first = True
     spreker = "A"
     rng = random.Random(src)  # wisselende, maar herhaalbare pauzes
+    live = []  # LIVE-regels die samen één fragment vormen
+
+    def flush_live():
+        if not live:
+            return
+        stem = []
+        for i, l in enumerate(live):
+            if i:
+                stem.append(sil(rng.uniform(0.1, 0.22)))
+            for stuk in beurten(l):
+                stem.append(sentence_audio(stuk, "A", LIVE_TEMPO))
+        stem = np.concatenate(stem)
+        voor, na = int(RATE * 0.7), int(RATE * 1.0)
+        mix = np.concatenate([np.zeros(voor, np.float32), stem, np.zeros(na, np.float32)])
+        mix += crowd(len(mix), rng) * CROWD_LEVEL * max(np.abs(stem).max(), 1)
+        add(sil(0.4), False); add(mix, True); add(sil(0.3), False)
+        live.clear()
+
     for line in [l.strip() for l in text.split("\n") if l.strip()]:
+        if line.startswith("LIVE:"):
+            live.append(line[5:].strip())
+            continue
+        flush_live()
         if line.startswith("## "):
             start = 0.0 if first else pos + 0.3
             if not first:
@@ -217,6 +277,7 @@ def main(src, dst):
                 add(sentence_audio(sent, spreker), True)
                 add(sil(0.35), False)
             add(sil(0.25), False)
+    flush_live()
     add(sil(0.3), False); add(outro, False); add(sil(0.3), False)
 
     # stem normaliseren, jingles op vast niveau
