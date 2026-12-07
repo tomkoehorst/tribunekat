@@ -20,19 +20,22 @@ Reviewshow Manchester United: juist uitgebreid, want Tom kijkt de wedstrijden NI
 ## FC Twente – lopende thema's
 
 ### Titelstrijd met PSV
-Status: Twente staat 2e, 2 punten achter koploper PSV (na speelronde 14).
+Status: Twente zakte na speelronde 15 naar plek 3 met 30 punten (Ajax 2e na 4-0 tegen Utrecht). Gat met PSV onzeker (uitslag AZ-PSV van 5 dec niet bevestigd; bij PSV-zege 5 punten).
 - 2026-11-01: recordzege 0-9 bij Excelsior, grootste competitiezege uit de clubhistorie.
 - 2026-11-08: 2-2 tegen Ajax, gelijkmaker in blessuretijd.
 - 2026-11-29: 0-1 bij NEC; door puntverlies van Ajax en Feyenoord naar plek 2 met 30 punten.
+- 2026-12-06: 3-2 verlies bij Go Ahead Eagles; Twente naar plek 3. Thuisduel met Sparta (12 dec) verplaatst naar 6/7 feb; volgende competitieduel 20 dec uit bij Feyenoord.
 
 ### Weghorst als spits in vorm
-Status: deelde na speelronde 11 de koppositie van de topscorerslijst (8 competitiegoals).
+Status: 9 competitiegoals volgens de meeste bronnen (één bron: 10); wie de topscorerslijst leidt is onduidelijk.
 - 2026-11-01: scoorde in de 0-9 bij Excelsior; stond daarna op 8 goals.
 - 2026-11-29: betrokken bij de winnende goal van Ørjasæter bij NEC.
+- 2026-12-06: miste twee vroege kansen bij Go Ahead; VI-cijfer 5,5.
 
 ### Blessuregolf tot de winterstop
-Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski. Trainer verwacht niemand terug voor de winterstop.
+Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski, plus Nijstad (knie, terug in het voorjaar volgens de club; De Telegraaf: binnenband, 2-3 maanden). Drommel keept. Trainer verwacht niemand terug voor de winterstop.
 - 2026-11-29: geen nieuwe blessures gemeld na Freiburg.
+- 2026-12-06: Van Rooij viel geblesseerd uit bij Go Ahead (aard en duur onbekend); Zerrouki klaagt over gebrek aan breedte.
 
 ### Europese campagne (Conference League)
 Status: competitiefase; nog uit bij Aarhus (10 dec) en thuis tegen Kairat Almaty (17 dec).
@@ -42,7 +45,7 @@ Status: competitiefase; nog uit bij Aarhus (10 dec) en thuis tegen Kairat Almaty
 ### Reactie na de bekerexit
 Status: Twente had volgens Tubantia de ambitie om voor het eerst sinds 2011 de beker te winnen, maar ligt er na één duel uit. Spel tegen Fortuna: veel balbezit, te laag tempo, weinig kansen tegen een laag blok.
 - 2026-12-02: 1-0 verlies bij Fortuna Sittard; aanvoerder Pröpper zwaar teleurgesteld.
-- Volgende test: Go Ahead Eagles uit (6 dec).
+- 2026-12-06: 3-2 verlies bij Go Ahead ondanks meer kansen (VI: xG 1,9 tegen 1,0; 18 tegen 13 schoten). Weer een tegengoal in de slotfase (Weijenberg 85'). Van den Brom: "ik kook van woede"; Zerrouki: verdedigen "onacceptabel".
 
 ### Clubkoers onder Ten Hag (technisch directeur) en Van den Brom (trainer)
 Status: Ten Hag sinds begin 2026 technisch directeur; Van den Brom trainer met contract tot medio 2027. Mats Rots in de zomer voor een clubrecord verkocht aan Hoffenheim.
@@ -50,30 +53,39 @@ Status: Ten Hag sinds begin 2026 technisch directeur; Van den Brom trainer met c
 ## Buffalo Bills – lopende thema's
 
 ### De defense draait steeds beter
-Status: na een lekke start is de defense de motor van de reeks. Test op 6 dec tegen de Patriots, die in week 4 nog 29 punten scoorden.
+Status: de pass rush is beter (6 sacks bij NE), maar de zone-dekking bleek kwetsbaar tegen invaller DeVito (19/25, 265 yards). NFL.com: defense "leaves with more questions".
 - Eerste 6 duels: gemiddeld ruim 28 tegenpunten (31, 31, 16, 29, 34, 30).
 - Laatste 5 duels: gemiddeld ruim 9 tegenpunten (10 tegen BAL, 6 tegen MIN, 12 tegen NYJ, 9 tegen MIA, 10 tegen KC).
 - 2026-11-26: hield Mahomes op 174 passing yards en 0 touchdown passes.
+- 2026-12-06: 26 tegenpunten bij NE; wel 6 sacks en in de red zone 1 TD uit 4 bezoeken; vlaggen (roughing, PI) hielpen NE aan een TD.
 
 ### Strijd om de nummer 1 van de AFC
-Status: 10-1, nummer 1 van de AFC en ruim eerste in de AFC East (Patriots 6-5).
+Status: 10-2, nog nummer 1 van de AFC (Denver en KC 9-3), 3 wedstrijden voor NE (7-5) in de AFC East. NGS: kans op #1 seed van 74% naar 60%, divisie 99%.
 - 2026-12-02: ongeslagen in uitwedstrijden (5-0).
+- 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (13 dec, 02:20 NL-tijd).
 
 ### Het loopspel van James Cook
 Status: Cook is het werkpaard van de aanval.
 - 2026-11-26: 32 carries, 117 yards en de enige touchdown tegen KC.
+- 2026-12-06: 15 carries, 53 yards, 1 TD bij NE; rush success rate RB's 29,4% (op één na laagste van het seizoen, NGS); Buffalo Rumblings: aanval "voorspelbaar".
 
 ### Josh Allen en het passing game
 Status: wisselend; tegen KC een zeldzaam slechte avond.
 - 2026-11-26: 10 van 21, 81 yards, 2 interceptions tegen KC.
+- 2026-12-06: 18/31, 217 yards, 2 TD, 1 INT, plus 70 rushing yards; INT in zes duels op rij. Gestopt op 4th-and-goal van de 1 (tush push) met 2:00 te gaan; was daarvoor 5/5 in zijn carrière (Bleacher Report). Coach Joe Brady: "I'd call the same play again."
 
 ### Tyler Bass in de clutch
 Status: beslissende kicks.
 - 2026-11-26: field goals van 54 en 57 yards, de laatste met 4 seconden op de klok.
+- 2026-12-06: 1/1 (49 yards) bij NE.
 
 ### Blessures
 Status: volledig fit richting december.
 - 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
+- 2026-12-06: Rousseau knieprobleem (zelf: klein; questionable wk 14); Bernard en Anderson vielen uit maar keerden terug. Keon Coleman inactief om disciplinaire redenen, speelt volgens Buffalo News weer in Green Bay.
+
+### Coaching
+Status: Joe Brady is sinds 27 jan 2026 head coach (opvolger van McDermott), Pete Carmichael Jr. OC. Onder vuur na de 4th-and-goal-keuze bij NE (NBC Sports Boston: "incredibly stupid"; Yahoo-analytics: verdedigbaar).
 
 ## Schaatsen – lopende thema's
 Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (langebaan, en shorttrack waar het om Schulting of Daleman gaat). Te volgen schaatsers, op volgorde:
@@ -84,13 +96,17 @@ Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (lang
 Een race van een van hen in een World Cup, EK, WK of NK vandaag of morgen telt als iets te melden; een opvallend resultaat, record, blessure of grote aankondiging ook.
 
 ### Seizoen 2026/27
-Status: nog te vullen bij de eerste aflevering met schaatsnieuws.
+Status: wereldbeker loopt; volgende WC4 Stavanger 11–13 dec.
+- 2026-12-05: WC3 Thialf: Jílek (CZE) wereldrecord 10.000 m 12:23.47, Ghiotto's record (12:25.69) kwijt; Ghiotto 3e (21e WC-podium).
+- 2026-12-04/06: Daleman 2e op 1000 m (achter Grevelt, eerste nederlaag op die afstand dit seizoen) en 2e op 500 m (achter Kok); Schulting 3e op 500 m (seizoensbeste 37.36). Snellink: geen uitslag gevonden.
 
 ## Manchester United – lopende thema's
 Volgt sinds 2026-12-05: eerste elftal mannen (Premier League, bekers, eventueel Europa).
 
 ### Seizoen 2026/27
-Status: nog te vullen bij de eerste aflevering met United-nieuws (stand, trainer, vorm, blessures).
+Status: trainer Mauricio Pochettino; volgens de PL-site 19e met 11 punten uit 14 duels (andere tabellen wijken af). Fanprotesten tegen de club. Volgende: @ Crystal Palace (20e), zo 13 dec 20:00 NL-tijd.
+- 2026-12-02: 2-1 verlies bij Newcastle.
+- 2026-12-05: 3-1 tegen Coventry: eerste zege Pochettino na 11 duels zonder winst; aftrap ~1,5 uur later door bus-blokkade; Fernandes 1 goal + 2 assists, Cunha 2 goals; Yoro na 4' geblesseerd.
 
 ## Atletiek – lopende thema's
 Volgt: Femke Bol, Lieke Klaver en Andreas Almgren. Winterstop tot het indoorseizoen (jan–mrt); buitenseizoen vanaf mei.
@@ -123,16 +139,18 @@ Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverz
 - 2026-11-26 SC Freiburg – Twente 2-1 (Conference League)
 - 2026-11-29 NEC – Twente 0-1 (Eredivisie)
 - 2026-12-02 Fortuna Sittard – Twente 1-0 (KNVB Beker, 2e ronde; Descotte 68') – uitgeschakeld
+- 2026-12-06 Go Ahead Eagles – Twente 3-2 (Eredivisie; Edvardsen 37', Zerrouki ~62', Suray 64', Pjaca 67', Weijenberg 85'; staking door vuurwerk)
 
-### Buffalo Bills (stand 10-1)
+### Buffalo Bills (stand 10-2)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W
-- vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving)
+- vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving) · @ NE 24-26 L
 
 ### Manchester United
-(nog leeg)
+- 2026-12-02 Newcastle – Man Utd 2-1 (PL)
+- 2026-12-05 Man Utd – Coventry 3-1 (PL; Cunha 8' 10', Fernandes 30'; Rudoni 53' pen)
 
 ### Schaatsen
-(nog leeg)
+- 2026-12-04/06 WC3 Thialf: 10.000 m 1. Jílek (WR 12:23.47), 3. Ghiotto; 1000 m vrouwen 2. Daleman; 500 m vrouwen 1. Kok, 2. Daleman, 3. Schulting
 
 ### Atletiek
 - 2026-11-01 New York City Marathon: 1. Andreas Almgren (2:06:01, debuut)

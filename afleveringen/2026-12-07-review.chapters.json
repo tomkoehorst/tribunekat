@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 50.1,
+      "title": "Buffalo Bills: in Foxborough"
+    },
+    {
+      "startTime": 358.24,
+      "title": "Buffalo Bills: de analyse"
+    },
+    {
+      "startTime": 536.96,
+      "title": "Buffalo Bills: wat betekent dit"
+    },
+    {
+      "startTime": 605.89,
+      "title": "FC Twente: in Deventer"
+    },
+    {
+      "startTime": 768.8,
+      "title": "FC Twente: de analyse"
+    },
+    {
+      "startTime": 907.07,
+      "title": "FC Twente: wat betekent dit"
+    },
+    {
+      "startTime": 979.71,
+      "title": "Manchester United: tegen Coventry"
+    },
+    {
+      "startTime": 1119.78,
+      "title": "Ook nog nieuws"
+    },
+    {
+      "startTime": 1173.06,
+      "title": "Seizoensthema"
+    },
+    {
+      "startTime": 1230.86,
+      "title": "Speler en cijfer van de week"
+    },
+    {
+      "startTime": 1273.2,
+      "title": "Afsluiter"
+    }
+  ]
+}
