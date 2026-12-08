@@ -17,6 +17,8 @@ Gebruik deze volgorde voor de volgorde en de lengte van onderwerpen in een aflev
 Previewshows: Bills en Twente uitgebreid. Manchester United (sinds 2026-12-05) krijgt ook een previewshow als United morgen een officiële wedstrijd speelt, maar KORT: circa 2 tot 3 minuten (250–400 woorden), met aftraptijd in Nederlandse tijd, waar te zien (alleen als zeker), wat er op het spel staat, wie er ontbreken en drie aandachtspunten. Hoofdstuk: "## Manchester United tegen <tegenstander>". Valt het samen met Bills en/of Twente: één previewshow, United als laatste team.
 Reviewshow Manchester United: juist uitgebreid, want Tom kijkt de wedstrijden NIET. Vertel het verloop van de wedstrijd (doelpunten met minuut en hoe ze vielen, kansen, rode kaarten, wissels die iets deden), de uitblinkers en zwakke plekken, trainersquotes en het oordeel van de pers (BBC Sport, The Athletic, Manchester Evening News, ESPN), en wat het betekent voor de stand.
 
+Nieuws dat een flits waard is (sinds 2026-12-08, op verzoek van Tom): ook nieuws dat niet groot genoeg is voor de breaking-check van 18:17 hoort in de eerstvolgende ochtendaflevering, met diepgang. Voorbeelden: een officiële blessure-update van de club over sleutelspelers (wie, wat, hoe lang, wat betekent het voor opstelling en resultaten), een dopingzaak bij een gevolgde ploeg of renner of een renner die naar FDJ/INEOS zou komen (wat is er precies, wat zegt de renner, wat doet de ploeg), een transfer of contract. Komt er die ochtend een reviewshow, dan krijgt dit nieuws daarin een eigen hoofdstuk "## Nieuws: <korte kop>" van circa 1 à 2 minuten per item (niet weggestopt in "Ook nog nieuws"); anders een flits (de 3-per-week-rem geldt, maar dit soort nieuws gaat voor op kleinere items).
+
 ## FC Twente – lopende thema's
 
 ### Titelstrijd met PSV
@@ -36,6 +38,7 @@ Status: 9 competitiegoals volgens de meeste bronnen (één bron: 10); wie de top
 Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski, plus Nijstad (knie, terug in het voorjaar volgens de club; De Telegraaf: binnenband, 2-3 maanden). Drommel keept. Trainer verwacht niemand terug voor de winterstop.
 - 2026-11-29: geen nieuwe blessures gemeld na Freiburg.
 - 2026-12-06: Van Rooij viel geblesseerd uit bij Go Ahead (aard en duur onbekend); Zerrouki klaagt over gebrek aan breedte.
+- 2026-12-08: volgens Tom meldde de club vandaag officieel dat Weghorst, Van Rooij en Adelgaard tot de winterstop geblesseerd zijn (verifieer bij fctwente.nl/Tubantia en vul aard van de blessures aan). Nog niet behandeld in een aflevering.
 
 ### Europese campagne (Conference League)
 Status: competitiefase; nog uit bij Aarhus (10 dec) en thuis tegen Kairat Almaty (17 dec).
@@ -125,8 +128,10 @@ Status: nog te vullen bij de eerste aflevering met atletieknieuws (plannen en pr
 Volgt: transfers, groot en breaking nieuws, en vanaf de start van het seizoen de koersen. Extra aandacht voor FDJ en INEOS.
 
 ### Transfers en ploegen voor 2027
-Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverzicht: in Markel Beloki, Clément Champoussin, Harold Tejada, Michael Valgren; uit Filippo Ganna (naar Lidl-Trek). FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madouas (Cofidis), Guillaume Martin (Lotto-Intermarché).
+Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverzicht: in Markel Beloki, Clément Champoussin, Michael Valgren (Harold Tejada niet meer: zie hieronder); uit Filippo Ganna (naar Lidl-Trek).
+FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madouas (Cofidis), Guillaume Martin (Lotto-Intermarché).
 - 2026-12-03: transfers behandeld in aflevering 2.
+- 2026-12 (begin december): Harold Tejada (XDS Astana) voorlopig geschorst door de ITA wegens onverklaarde afwijkingen in zijn biologisch paspoort; hij ontkent. Netcompany INEOS en Tejada ontbonden het contract voor 2027 nog voor 1 januari. Nog niet behandeld in een aflevering (stand 2026-12-08).
 
 ## Uitslagenlogboek
 
