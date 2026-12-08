@@ -19,6 +19,11 @@ Review Manchester United: korter dan Twente en de Bills, circa 3 tot 5 minuten (
 
 DAGUPDATE (sinds 2026-12-08, idee van Tom; vervangt de losse flitsen): elke ochtend een korte ronde langs het nieuws over alles wat Tom volgt. Alleen onderwerpen die meerdere gezaghebbende media melden (niet elke poep en scheet; één bericht op één site is niet genoeg), zoals een officiële blessure-update van de club, een dopingzaak bij een gevolgde ploeg of renner, een transfer of contract, een trainerswissel. Per onderwerp circa 30 tot 60 seconden: wat er is, waarom het ertoe doet, en de bron. Kort en vlot; de diepte komt later in aparte diepgaande afleveringen. Sinds 2026-12-08 komt er elke ochtend hooguit één aflevering, de ochtendshow: reviews, dagupdate en previews als hoofdstukken in één aflevering, met een duidelijke spoilervrije titel. Niets te melden: geen dagupdate.
 
+STEM EN SCHRIJFSTIJL (sinds 2026-12-08, getest en goedgekeurd door Tom; geldt voor alle gewone tekst, niet voor de LIVE-regels):
+- Schrijf voor het oor: retorische vragen ("Herinner je dat nog?"), korte zinnen voor een klap ("Nul. Niks. Nada."), gedachtestreepjes en beletseltekens voor spanning, spreektaal ("nou", "eerlijk is eerlijk", "kijk"), uitroepen met gevoel ("Wauw.", "Ik liever niet.", "En ik heb er zin in!"). Geen lange zinnen met bijzinnen.
+- Emotie per alinea: begin een alinea waar het past met "BLIJ: " (goed nieuws, ommekeer), "SPANNING: " (een vraag, aanloop naar een clou), "ZACHT: " (teleurstelling, ernstig nieuws) of "STELLIG: " (een harde conclusie, een sterk cijfer). Alleen het tempo verandert; de tekst moet de emotie dragen. Gewone alinea's zonder markering. Gebruik het waar het voelt, niet bij elke alinea.
+- Pauzes: geen [pauze]-tags, behalve hooguit een enkele [pauze kort] vóór een echte clou.
+
 ## FC Twente – lopende thema's
 
 ### Titelstrijd met PSV

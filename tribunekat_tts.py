@@ -18,7 +18,7 @@ publiek barst los. Twee uitroeptekens ("LIVE-US!!: TOUCHDOWN BUFFALO!") is de
 top ervan: 20 dB harder. Zet de top in een eigen korte regel. Opeenvolgende LIVE-regels vormen één fragment, met een synthetisch
 stadionpubliek eronder dat aanzwelt en weer wegzakt.
 Emotie per regel: begin een regel met "BLIJ: ", "SPANNING: ", "ZACHT: " of
-"STELLIG: " (tempo en volume veranderen mee; de tekst zelf moet de emotie dragen).
+"STELLIG: " (alleen het tempo verandert mee; de tekst zelf moet de emotie dragen).
 Pauzes: [pauze kort], [pauze] of [pauze lang] in de tekst. Tempo: een regel
 "TEMPO: 0.95" geldt tot het volgende hoofdstuk (## ). Na het samenvoegen krijgt
 de WAV een lichte radio-afwerking (EQ, compressie, subtiele ruimte).
@@ -199,7 +199,7 @@ def jingle(name):
 
 
 # emotie per regel (Chirp kent geen emotie-instelling): (tempofactor, dB)
-EMOTIE = {"BLIJ": (1.07, 2.5), "SPANNING": (0.93, -1.0), "ZACHT": (0.95, -3.5), "STELLIG": (1.0, 1.5)}
+EMOTIE = {"BLIJ": (1.07, 0.0), "SPANNING": (0.93, 0.0), "ZACHT": (0.95, 0.0), "STELLIG": (1.0, 0.0)}  # volume bewust gelijk (Tom: harder/zachter klonk onnatuurlijk)
 LIVE_TEMPO = 1.13   # commentator praat sneller
 CROWD_LEVEL = 0.16  # publiek t.o.v. de piek van de stem
 
