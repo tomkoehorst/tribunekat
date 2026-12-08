@@ -37,7 +37,7 @@ def _xml(t):
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-PAUZES = {"[pauze lang]": 1100, "[pauze kort]": 350, "[pauze]": 650}
+PAUZES = {"[pauze lang]": 700, "[pauze kort]": 180, "[pauze]": 380}
 
 
 def google_audio(sent, spreker="A", tempo=1.0):
