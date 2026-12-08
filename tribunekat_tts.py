@@ -17,6 +17,8 @@ LIVE ("LIVE!: " / "LIVE-US!: ") markeert het scoremoment: 15 dB harder, en het
 publiek barst los. Twee uitroeptekens ("LIVE-US!!: TOUCHDOWN BUFFALO!") is de
 top ervan: 20 dB harder. Zet de top in een eigen korte regel. Opeenvolgende LIVE-regels vormen één fragment, met een synthetisch
 stadionpubliek eronder dat aanzwelt en weer wegzakt.
+Emotie per regel: begin een regel met "BLIJ: ", "SPANNING: ", "ZACHT: " of
+"STELLIG: " (tempo en volume veranderen mee; de tekst zelf moet de emotie dragen).
 Pauzes: [pauze kort], [pauze] of [pauze lang] in de tekst. Tempo: een regel
 "TEMPO: 0.95" geldt tot het volgende hoofdstuk (## ). Na het samenvoegen krijgt
 de WAV een lichte radio-afwerking (EQ, compressie, subtiele ruimte).
@@ -196,6 +198,8 @@ def jingle(name):
     return a / max(np.abs(a).max(), 1e-6) * JINGLE_LEVEL
 
 
+# emotie per regel (Chirp kent geen emotie-instelling): (tempofactor, dB)
+EMOTIE = {"BLIJ": (1.07, 2.5), "SPANNING": (0.93, -1.0), "ZACHT": (0.95, -3.5), "STELLIG": (1.0, 1.5)}
 LIVE_TEMPO = 1.13   # commentator praat sneller
 CROWD_LEVEL = 0.16  # publiek t.o.v. de piek van de stem
 
@@ -348,6 +352,10 @@ def main(src, dst):
                              "title": line[3:].strip().replace("{", "").replace("}", "")})
             first = False
             continue
+        me = re.match(r"^(BLIJ|SPANNING|ZACHT|STELLIG):\s*", line)
+        emotie = None
+        if me:
+            emotie, line = me.group(1), line[me.end():]
         m = re.match(r"^([AB]):\s*", line)
         wissel = False
         if m:
@@ -355,9 +363,10 @@ def main(src, dst):
             spreker, line = m.group(1), line[m.end():]
         if sentence_audio is google_audio:
             # hele beurt in één keer: de stem houdt zelf de zinsmelodie en pauzes vast
-            add(sil(rng.uniform(0.12, 0.3) if wissel else rng.uniform(0.35, 0.55)), False)
+            add(sil(rng.uniform(0.12, 0.3) if wissel else rng.uniform(0.2, 0.34)), False)
             for stuk in beurten(line):
-                a = sentence_audio(stuk, spreker, tempo)
+                t_emo, g_emo = EMOTIE.get(emotie, (1.0, 0.0))
+                a = sentence_audio(stuk, spreker, round(tempo * t_emo, 3)) * 10 ** (g_emo / 20)
                 stem_piek[0] = max(stem_piek[0], float(np.abs(a).max()) if len(a) else 0)
                 add(a, True)
         else:
