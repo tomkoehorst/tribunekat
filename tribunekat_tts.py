@@ -17,6 +17,9 @@ LIVE ("LIVE!: " / "LIVE-US!: ") markeert het scoremoment: 15 dB harder, en het
 publiek barst los. Twee uitroeptekens ("LIVE-US!!: TOUCHDOWN BUFFALO!") is de
 top ervan: 20 dB harder. Zet de top in een eigen korte regel. Opeenvolgende LIVE-regels vormen één fragment, met een synthetisch
 stadionpubliek eronder dat aanzwelt en weer wegzakt.
+Pauzes: [pauze kort], [pauze] of [pauze lang] in de tekst. Tempo: een regel
+"TEMPO: 0.95" geldt tot het volgende hoofdstuk (## ). Na het samenvoegen krijgt
+de WAV een lichte radio-afwerking (EQ, compressie, subtiele ruimte).
 Lukt Google niet, of is TRIBUNEKAT_TTS=piper, dan valt hij terug op de lokale
 Piper-stem (/tmp/voice/nl-rdh-medium.onnx).
 """
@@ -34,6 +37,9 @@ def _xml(t):
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+PAUZES = {"[pauze lang]": 1100, "[pauze kort]": 350, "[pauze]": 650}
+
+
 def google_audio(sent, spreker="A", tempo=1.0):
     """Eén zin via Google TTS; Engelse stukken in <lang>.
     spreker "LIVE": Amerikaanse commentatorstem, hele tekst in het Engels."""
@@ -47,7 +53,10 @@ def google_audio(sent, spreker="A", tempo=1.0):
         if p.startswith("{"):
             ssml += '<lang xml:lang="en-US">' + _xml(p[1:-1]) + "</lang>"
         else:
-            ssml += _xml(p)
+            t = _xml(p)
+            for tag, ms in PAUZES.items():
+                t = t.replace(tag, f'<break time="{ms}ms"/>')
+            ssml += t
     ssml += "</speak>"
     headers = {"Content-Type": "application/json"}
     if os.environ.get("GOOGLE_TTS_API_KEY"):
@@ -121,6 +130,8 @@ def slow_down(phs):
 
 
 def piper_audio(sent, spreker="A", tempo=1.0):
+    for tag in PAUZES:
+        sent = sent.replace(tag, ",")
     phs = []
     for p in re.split(r"(\{[^}]*\})", sent):
         if not p.strip():
@@ -246,6 +257,29 @@ def sil(sec):
     return np.zeros(int(RATE * sec), dtype=np.float32)
 
 
+# radio-afwerking: warmer, voller en iets minder droog (TRIBUNEKAT_AFWERKING=0 om uit te zetten)
+AFWERKING = ("highpass=f=70,"
+             "equalizer=f=140:t=q:w=1:g=2,"      # warmte
+             "equalizer=f=350:t=q:w=1.2:g=-1.5,"  # minder 'doos'
+             "equalizer=f=3200:t=q:w=1.5:g=1.5,"  # aanwezigheid/verstaanbaarheid
+             "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2,"
+             "aecho=0.9:0.9:23|41:0.07|0.04")      # heel subtiele ruimte
+
+
+def afwerken(pad):
+    if os.environ.get("TRIBUNEKAT_AFWERKING", "1") == "0":
+        return
+    import subprocess, shutil
+    if not shutil.which("ffmpeg"):
+        return
+    tmp = pad + ".tmp.wav"
+    try:
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", pad, "-af", AFWERKING, tmp], check=True)
+        os.replace(tmp, pad)
+    except Exception as e:
+        print(f"afwerking overgeslagen ({e})", file=sys.stderr)
+
+
 def main(src, dst):
     """Regels die beginnen met '## ' zijn hoofdstukken: die worden niet uitgesproken,
     krijgen een korte 8-bit overgang en komen in <dst>.chapters.json."""
@@ -264,6 +298,7 @@ def main(src, dst):
     first = True
     spreker = "A"
     rng = random.Random(src)  # wisselende, maar herhaalbare pauzes
+    tempo = 1.0
     live = []  # (taal, juich, tekst) van regels die samen één fragment vormen
 
     def flush_live():
@@ -300,7 +335,12 @@ def main(src, dst):
             live.append((bool(m.group(1)), len(m.group(2)), line[m.end():]))
             continue
         flush_live()
+        mt = re.match(r"^TEMPO:\s*([0-9.,]+)\s*$", line)
+        if mt:
+            tempo = float(mt.group(1).replace(",", "."))
+            continue
         if line.startswith("## "):
+            tempo = 1.0
             start = 0.0 if first else pos + 0.3
             if not first:
                 add(sil(0.3), False); add(over, False); add(sil(0.35), False)
@@ -317,7 +357,7 @@ def main(src, dst):
             # hele beurt in één keer: de stem houdt zelf de zinsmelodie en pauzes vast
             add(sil(rng.uniform(0.12, 0.3) if wissel else rng.uniform(0.35, 0.55)), False)
             for stuk in beurten(line):
-                a = sentence_audio(stuk, spreker)
+                a = sentence_audio(stuk, spreker, tempo)
                 stem_piek[0] = max(stem_piek[0], float(np.abs(a).max()) if len(a) else 0)
                 add(a, True)
         else:
@@ -340,6 +380,7 @@ def main(src, dst):
     with wave.open(dst, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
         w.writeframes(a.tobytes())
+    afwerken(dst)
     if chapters:
         base = re.sub(r"\.wav$", "", dst)
         json.dump({"version": "1.2.0", "chapters": chapters},
