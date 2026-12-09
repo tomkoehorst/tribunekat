@@ -27,7 +27,7 @@ STEM EN SCHRIJFSTIJL (sinds 2026-12-08, getest en goedgekeurd door Tom; geldt vo
 ## FC Twente – lopende thema's
 
 ### Titelstrijd met PSV
-Status: Twente zakte na speelronde 15 naar plek 3 met 30 punten (Ajax 2e na 4-0 tegen Utrecht). Gat met PSV onzeker (uitslag AZ-PSV van 5 dec niet bevestigd; bij PSV-zege 5 punten).
+Status: Twente na speelronde 15 op plek 3 met 30 punten (Ajax 2e na 4-0 tegen Utrecht). PSV won 5 dec met 1-2 bij AZ (winnende goal 98', Obispo) en staat op 35: gat 5 punten, Twente heeft een duel minder (Sparta verplaatst).
 - 2026-11-01: recordzege 0-9 bij Excelsior, grootste competitiezege uit de clubhistorie.
 - 2026-11-08: 2-2 tegen Ajax, gelijkmaker in blessuretijd.
 - 2026-11-29: 0-1 bij NEC; door puntverlies van Ajax en Feyenoord naar plek 2 met 30 punten.
@@ -43,12 +43,14 @@ Status: 9 competitiegoals volgens de meeste bronnen (één bron: 10); wie de top
 Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski, plus Nijstad (knie, terug in het voorjaar volgens de club; De Telegraaf: binnenband, 2-3 maanden). Drommel keept. Trainer verwacht niemand terug voor de winterstop.
 - 2026-11-29: geen nieuwe blessures gemeld na Freiburg.
 - 2026-12-06: Van Rooij viel geblesseerd uit bij Go Ahead (aard en duur onbekend); Zerrouki klaagt over gebrek aan breedte.
-- 2026-12-08: volgens Tom meldde de club vandaag officieel dat Weghorst, Van Rooij en Adelgaard tot de winterstop geblesseerd zijn (verifieer bij fctwente.nl/Tubantia en vul aard van de blessures aan). Nog niet behandeld in een aflevering.
+- 2026-12-08: club meldt officieel (NOS, VI): Weghorst, Van Rooij en Adelgaard tot de winterstop geblesseerd; aard niet gemeld (Van Rooij vermoedelijk lies), terugkeer na nader onderzoek. Daarmee 8 spelers weg. VI: Twente haalt deze winter geen extra spits. Behandeld in de dagupdate van 2026-12-09.
 
 ### Europese campagne (Conference League)
-Status: competitiefase; nog uit bij Aarhus (10 dec) en thuis tegen Kairat Almaty (17 dec).
+Status: competitiefase, 7e met 9 punten uit 4 duels (doelsaldo 9-4; plek 4 t/m 9 allemaal 9 punten; top 8 direct naar de achtste finales). Nog uit bij AGF (10 dec, 21:00, Cepheus Park Randers) en thuis tegen Kairat Almaty (17 dec). Europees topscorer Weidmann (2 goals, 2 assists, ESPN).
+- 2026-10-15/22: 1-0 tegen Thun, 1-4 bij Lincoln Red Imps.
 - 2026-11-05: 3-1 tegen Pafos.
 - 2026-11-26: 2-1 verlies bij SC Freiburg.
+- 2026-12-09: preview AGF: AGF 17e in de CL-fase (5 pt: 0-1 Gent, 1-1 Egnatia, 0-0 Braga, 1-4 Brann), 7e in Denemarken (22 pt uit 17), trainer Jakob Poulsen, mist topscorer Janni Serra (knie) en Tingager; gevaarlijkste man Kristian Arnstad. Verwacht bij Twente: Vennegoor of Hesselink in de spits, Rosiak rechtsback. Bookmakers: Twente lichte favoriet.
 
 ### Reactie na de bekerexit
 Status: Twente had volgens Tubantia de ambitie om voor het eerst sinds 2011 de beker te winnen, maar ligt er na één duel uit. Spel tegen Fortuna: veel balbezit, te laag tempo, weinig kansen tegen een laag blok.
@@ -81,6 +83,7 @@ Status: Cook is het werkpaard van de aanval.
 Status: wisselend; tegen KC een zeldzaam slechte avond.
 - 2026-11-26: 10 van 21, 81 yards, 2 interceptions tegen KC.
 - 2026-12-06: 18/31, 217 yards, 2 TD, 1 INT, plus 70 rushing yards; INT in zes duels op rij. Gestopt op 4th-and-goal van de 1 (tush push) met 2:00 te gaan; was daarvoor 5/5 in zijn carrière (Bleacher Report). Coach Joe Brady: "I'd call the same play again."
+- 2026-12-08: ESPN: "What's going on with Josh Allen?"; Orlovsky (ESPN): "not been good for five weeks"; Neil Reynolds (Sky Sports): Allen niet het probleem, krijgt te weinig hulp. Behandeld in dagupdate 2026-12-09.
 
 ### Tyler Bass in de clutch
 Status: beslissende kicks.
@@ -91,6 +94,7 @@ Status: beslissende kicks.
 Status: volledig fit richting december.
 - 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
 - 2026-12-06: Rousseau knieprobleem (zelf: klein; questionable wk 14); Bernard en Anderson vielen uit maar keerden terug. Keon Coleman inactief om disciplinaire redenen, speelt volgens Buffalo News weer in Green Bay.
+- 2026-12-08: Torrence (RG) in walking boot (enkel, sinds november; status Green Bay onbekend); Rousseau (12 sacks, 2e in de NFL) knie nog onderzocht; Brady bevestigt dat Coleman tegen Green Bay speelt.
 
 ### Coaching
 Status: Joe Brady is sinds 27 jan 2026 head coach (opvolger van McDermott), Pete Carmichael Jr. OC. Onder vuur na de 4th-and-goal-keuze bij NE (NBC Sports Boston: "incredibly stupid"; Yahoo-analytics: verdedigbaar).
@@ -104,9 +108,10 @@ Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (lang
 Een race van een van hen in een World Cup, EK, WK of NK vandaag of morgen telt als iets te melden; een opvallend resultaat, record, blessure of grote aankondiging ook.
 
 ### Seizoen 2026/27
-Status: wereldbeker loopt; volgende WC4 Stavanger 11–13 dec.
+Status: wereldbeker loopt; volgende WC4 Stavanger 11–13 dec (preview op do 10 dec).
 - 2026-12-05: WC3 Thialf: Jílek (CZE) wereldrecord 10.000 m 12:23.47, Ghiotto's record (12:25.69) kwijt; Ghiotto 3e (21e WC-podium).
 - 2026-12-04/06: Daleman 2e op 1000 m (achter Grevelt, eerste nederlaag op die afstand dit seizoen) en 2e op 500 m (achter Kok); Schulting 3e op 500 m (seizoensbeste 37.36). Snellink: geen uitslag gevonden.
+- 2026-12-08: selectie WC4 Stavanger: Daleman en Schulting op de 500 m (met Kok, Duizendstraal, Hoekstra), Daleman ook 1000 m, Schulting in de teamsprint; Tim Prins afgemeld, Tijmen Snel op de 1000 m; Snellink niet in de selectie gezien. Behandeld in dagupdate 2026-12-09.
 
 ## Manchester United – lopende thema's
 Volgt sinds 2026-12-05: eerste elftal mannen (Premier League, bekers, eventueel Europa).
@@ -115,6 +120,7 @@ Volgt sinds 2026-12-05: eerste elftal mannen (Premier League, bekers, eventueel 
 Status: trainer Mauricio Pochettino; volgens de PL-site 19e met 11 punten uit 14 duels (andere tabellen wijken af). Fanprotesten tegen de club. Volgende: @ Crystal Palace (20e), zo 13 dec 20:00 NL-tijd.
 - 2026-12-02: 2-1 verlies bij Newcastle.
 - 2026-12-05: 3-1 tegen Coventry: eerste zege Pochettino na 11 duels zonder winst; aftrap ~1,5 uur later door bus-blokkade; Fernandes 1 goal + 2 assists, Cunha 2 goals; Yoro na 4' geblesseerd.
+- 2026-12-08: Yoro (hamstring) minstens 6 weken weg (Sky Sports); Pochettino geeft de PL de schuld (gehaaste warming-up na de vertraging): "Players are human, not machines" (ESPN, Goal). Bij Palace ook Sesko en Baleba weg.
 
 ## Atletiek – lopende thema's
 Volgt: Femke Bol, Lieke Klaver en Andreas Almgren. Winterstop tot het indoorseizoen (jan–mrt); buitenseizoen vanaf mei.
@@ -136,7 +142,7 @@ Volgt: transfers, groot en breaking nieuws, en vanaf de start van het seizoen de
 Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverzicht: in Markel Beloki, Clément Champoussin, Michael Valgren (Harold Tejada niet meer: zie hieronder); uit Filippo Ganna (naar Lidl-Trek).
 FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madouas (Cofidis), Guillaume Martin (Lotto-Intermarché).
 - 2026-12-03: transfers behandeld in aflevering 2.
-- 2026-12 (begin december): Harold Tejada (XDS Astana) voorlopig geschorst door de ITA wegens onverklaarde afwijkingen in zijn biologisch paspoort; hij ontkent. Netcompany INEOS en Tejada ontbonden het contract voor 2027 nog voor 1 januari. Nog niet behandeld in een aflevering (stand 2026-12-08).
+- 2026-11-27: Harold Tejada (XDS Astana) voorlopig geschorst door de ITA wegens onverklaarde afwijkingen in zijn biologisch paspoort; hij ontkent het in zijn verklaring niet en zwijgt verder tijdens het onderzoek. Netcompany INEOS en Tejada ontbonden het contract voor 2027. Nog geen straf. Behandeld in dagupdate 2026-12-09.
 
 ## Uitslagenlogboek
 
