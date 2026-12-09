@@ -15,6 +15,7 @@ Houd het compact: maximaal ongeveer 8 lopende thema's per team of sport en maxim
 6. Atletiek (Femke Bol, Lieke Klaver, Andreas Almgren)
 Gebruik deze volgorde voor de volgorde en de lengte van onderwerpen in een aflevering, en bij twijfel of iets groot genoeg is voor een flits (hoger op de lijst = sneller de moeite waard).
 Previewshows: Bills en Twente uitgebreid. Manchester United (sinds 2026-12-05) krijgt ook een previewshow als United morgen een officiële wedstrijd speelt, maar KORT: circa 2 tot 3 minuten (250–400 woorden), met aftraptijd in Nederlandse tijd, waar te zien (alleen als zeker), wat er op het spel staat, wie er ontbreken en drie aandachtspunten. Hoofdstuk: "## Manchester United tegen <tegenstander>". Valt het samen met Bills en/of Twente: één previewshow, United als laatste team.
+Manchester United speelt ook Champions League (doordeweeks, meestal dinsdag of woensdag). Controleer elke ochtend het echte wedstrijdschema (ESPN-resultatenpagina of manutd.com), niet alleen het logboek hieronder: op 2026-12-09 werd United – Leipzig gemist.
 Review Manchester United: korter dan Twente en de Bills, circa 3 tot 5 minuten (Tom, 2026-12-08), maar wel met het hele verloop, want Tom kijkt de wedstrijden NIET. Vertel het verloop van de wedstrijd (doelpunten met minuut en hoe ze vielen, kansen, rode kaarten, wissels die iets deden), de uitblinkers en zwakke plekken, trainersquotes en het oordeel van de pers (BBC Sport, The Athletic, Manchester Evening News, ESPN), en wat het betekent voor de stand.
 
 DAGUPDATE (sinds 2026-12-08, idee van Tom; vervangt de losse flitsen): elke ochtend een korte ronde langs het nieuws over alles wat Tom volgt. Alleen onderwerpen die meerdere gezaghebbende media melden (niet elke poep en scheet; één bericht op één site is niet genoeg), zoals een officiële blessure-update van de club, een dopingzaak bij een gevolgde ploeg of renner, een transfer of contract, een trainerswissel. Per onderwerp circa 30 tot 60 seconden: wat er is, waarom het ertoe doet, en de bron. Kort en vlot; de diepte komt later in aparte diepgaande afleveringen. Sinds 2026-12-08 komt er elke ochtend hooguit één aflevering, de ochtendshow: reviews, dagupdate en previews als hoofdstukken in één aflevering, met een duidelijke spoilervrije titel. Niets te melden: geen dagupdate.
@@ -164,6 +165,7 @@ FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madoua
 ### Manchester United
 - 2026-12-02 Newcastle – Man Utd 2-1 (PL)
 - 2026-12-05 Man Utd – Coventry 3-1 (PL; Cunha 8' 10', Fernandes 30'; Rudoni 53' pen)
+- 2026-12-08 Man Utd – RB Leipzig 1-1 (CL speeldag 6; Mount 33'; Baku 63'). Schoten 7-27. United 17e met 8 punten. Gemist door de ochtendshow, als extra review nagezonden.
 
 ### Schaatsen
 - 2026-12-04/06 WC3 Thialf: 10.000 m 1. Jílek (WR 12:23.47), 3. Ghiotto; 1000 m vrouwen 2. Daleman; 500 m vrouwen 1. Kok, 2. Daleman, 3. Schulting
