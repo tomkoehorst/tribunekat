@@ -1,5 +1,101 @@
 [
   {
+    "bestand": "2026-12-10-ochtend.mp3",
+    "titel": "Do 10 dec – Dagupdate: Rousseau, Schachmann, Twente-ziekenboeg, United · Preview: World Cup schaatsen Stavanger",
+    "omschrijving": "Hoe staat het met de knie van Rousseau, en landt Schachmann bij INEOS? Daarna de vooruitblik op de wereldbeker in Stavanger: Daleman tegen Kok, Ghiotto tegen Jílek en de eerste teamsprint.",
+    "datum": "2026-12-10T05:58:00+01:00",
+    "links": [
+      {
+        "titel": "Yahoo Sports – Bills-Packers injury report: all eyes on Greg Rousseau",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-packers-injury-report-eyes-224706745.html"
+      },
+      {
+        "titel": "Buffalo Rumblings – Greg Rousseau headlines Bills-Packers injury report",
+        "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147317/greg-rousseau-headlines-bills-packers-injury-report"
+      },
+      {
+        "titel": "Yahoo Sports – Packers-Bills Wednesday injury report",
+        "url": "https://sports.yahoo.com/nfl/articles/packers-bills-wednesday-injury-report-234134129.html"
+      },
+      {
+        "titel": "Packers.com – Packers-Bills injury report",
+        "url": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026"
+      },
+      {
+        "titel": "Eurosport.de – Schachmann vor Unterschrift bei Netcompany-Ineos",
+        "url": "https://www.eurosport.de/radsport/maximilian-schachmann-vor-unterschrift-bei-netcompany-ineos-schnelle-trainingslager-abreise-bei-franzoesischem-team_sto23362732/story.shtml"
+      },
+      {
+        "titel": "CyclingFlash – Schachmann leaves XEFI Group after two days",
+        "url": "https://cyclingflash.com/news/plot-twist-maximilian-schachmann-leaves-xefi-group"
+      },
+      {
+        "titel": "Cycling Up To Date – Netcompany INEOS nears late 2027 roster fix",
+        "url": "https://cyclinguptodate.com/cycling/netcompany-ineos-nears-late-2027-roster-fix-two-time-paris-nice-winner-reportedly-backs-out-of-xefi-deal"
+      },
+      {
+        "titel": "Voetbalzone – Van den Brom: 'Dit heb ik nog nooit meegemaakt'",
+        "url": "https://www.voetbalzone.nl/nieuws/john-van-den-brom-vol-ongeloof-op-persconferentie-fc-twente-dit-heb-ik-nog-nooit-meegemaakt/blt4f3509e8eca4b7dd"
+      },
+      {
+        "titel": "Twente Insite – UEFA-regels zorgen voor onbegrip rond persconferentie",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/uefa-regels-zorgen-voor-onbegrip-rond-persconferentie-fc-twente-er-is-geen-hond-hier"
+      },
+      {
+        "titel": "World Soccer Talk – Manchester United news, December 9",
+        "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-9-2026/"
+      },
+      {
+        "titel": "Dave.sport – De Ligt backs Pochettino: 'not a magician'",
+        "url": "https://dave.sport/news/matthijs-de-ligt-mauricio-pochettino-man-utd-leipzig/"
+      },
+      {
+        "titel": "Eurosport – Wereldbeker Stavanger: jacht op WK-tickets, volledig programma",
+        "url": "https://www.eurosport.nl/schaatsen/stavanger/2026-2027/wereldbeker-stavanger-2026-nederlandse-schaatstoppers-jagen-in-stavanger-op-wk-tickets-in-cruciaal-weekend-volledig-programma_sto23362974/story.shtml"
+      },
+      {
+        "titel": "Schaatsen.nl – Tim Prins ontbreekt in selectie Stavanger",
+        "url": "https://www.schaatsen.nl/nieuws/tim-prins-ontbreekt-in-selectie-stavanger/"
+      },
+      {
+        "titel": "Mee met Oranje – Wijzigingen voor World Cup Stavanger",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/tim-prins-afmelding-wereldbeker-schaatsen-stavanger/"
+      },
+      {
+        "titel": "Sport2u – Coppa del Mondo a Stavanger: quattordici azzurri, il programma",
+        "url": "https://sport2u.tv/speed-skating-coppa-del-mondo-a-stavanger-dall11-al-13-dicembre-quattordici-azzurri-in-pista-con-davide-ghiotto-daniele-di-stefano-e-linda-rossi-il-programma-completo"
+      },
+      {
+        "titel": "OA Sport – I convocati dell'Italia per Stavanger",
+        "url": "https://www.oasport.it/2026/12/speed-skating-i-convocati-dellitalia-per-la-tappa-di-coppa-del-mondo-a-stavanger/"
+      },
+      {
+        "titel": "Radio Prague – Jílek wins second consecutive World Cup 5000m",
+        "url": "https://english.radio.cz/czech-speed-skater-jilek-wins-second-consecutive-world-cup-5000m-race-8903128"
+      },
+      {
+        "titel": "NOS – Jílek verbetert in Thialf wereldrecord 10.000 meter",
+        "url": "https://nos.nl/artikel/2642415-tsjechisch-schaatstalent-jilek-verbetert-in-thialf-wereldrecord-10-000-meter"
+      },
+      {
+        "titel": "NOS – Nederlandse mannen vallen in Thialf opnieuw uit de toon",
+        "url": "https://nos.nl/artikel/2642684-nederlandse-mannen-vallen-in-thialf-opnieuw-uit-de-toon-wat-is-er-aan-de-hand"
+      },
+      {
+        "titel": "NOS – Bevrijdende zege voor Kok op 500 meter in Thialf",
+        "url": "https://nos.nl/artikel/2642567-bevrijdende-zege-voor-kok-op-500-meter-in-thialf-weer-nederlands-podium"
+      },
+      {
+        "titel": "Omroep West – Daleman wint na de 1000 meter ook de 500 meter",
+        "url": "https://www.omroepwest.nl/sport/5169255/angel-daleman-wint-na-de-1000-meter-ook-de-500-meter"
+      },
+      {
+        "titel": "TVGids – NOS Sport schaatsen wereldbeker Stavanger",
+        "url": "https://www.tvgids.nl/sport/nos-sport-schaatsen-wereldbeker-stavanger"
+      }
+    ]
+  },
+  {
     "bestand": "2026-12-09-united.mp3",
     "titel": "Wo 9 dec – Extra: Review United tegen Leipzig (Champions League)",
     "omschrijving": "De Champions League-avond van United op Old Trafford, die in de ochtendshow ontbrak. Hoe hield United het hoofd boven water tegen Leipzig, en wat betekent het voor de tabel?",

@@ -32,7 +32,7 @@ Status: Twente na speelronde 15 op plek 3 met 30 punten (Ajax 2e na 4-0 tegen Ut
 - 2026-11-01: recordzege 0-9 bij Excelsior, grootste competitiezege uit de clubhistorie.
 - 2026-11-08: 2-2 tegen Ajax, gelijkmaker in blessuretijd.
 - 2026-11-29: 0-1 bij NEC; door puntverlies van Ajax en Feyenoord naar plek 2 met 30 punten.
-- 2026-12-06: 3-2 verlies bij Go Ahead Eagles; Twente naar plek 3. Thuisduel met Sparta (12 dec) verplaatst naar 6/7 feb; volgende competitieduel 20 dec uit bij Feyenoord.
+- 2026-12-06: 3-2 verlies bij Go Ahead Eagles; Twente naar plek 3. Thuisduel met Sparta (12 dec) verplaatst naar 6/7 feb; volgende competitieduel zo 20 dec uit bij Feyenoord (14:30 NL-tijd volgens ESPN).
 
 ### Weghorst als spits in vorm
 Status: 9 competitiegoals volgens de meeste bronnen (één bron: 10); wie de topscorerslijst leidt is onduidelijk.
@@ -52,6 +52,7 @@ Status: competitiefase, 7e met 9 punten uit 4 duels (doelsaldo 9-4; plek 4 t/m 9
 - 2026-11-05: 3-1 tegen Pafos.
 - 2026-11-26: 2-1 verlies bij SC Freiburg.
 - 2026-12-09: preview AGF: AGF 17e in de CL-fase (5 pt: 0-1 Gent, 1-1 Egnatia, 0-0 Braga, 1-4 Brann), 7e in Denemarken (22 pt uit 17), trainer Jakob Poulsen, mist topscorer Janni Serra (knie) en Tingager; gevaarlijkste man Kristian Arnstad. Verwacht bij Twente: Vennegoor of Hesselink in de spits, Rosiak rechtsback. Bookmakers: Twente lichte favoriet.
+- 2026-12-09: persconferentie Randers: Van den Brom "nog nooit vier blessures in één week meegemaakt"; Twente mist negen spelers, ook Ünüvar (Voetbalzone, Twente Insite). Behandeld in dagupdate 2026-12-10.
 
 ### Reactie na de bekerexit
 Status: Twente had volgens Tubantia de ambitie om voor het eerst sinds 2011 de beker te winnen, maar ligt er na één duel uit. Spel tegen Fortuna: veel balbezit, te laag tempo, weinig kansen tegen een laag blok.
@@ -73,7 +74,7 @@ Status: de pass rush is beter (6 sacks bij NE), maar de zone-dekking bleek kwets
 ### Strijd om de nummer 1 van de AFC
 Status: 10-2, nog nummer 1 van de AFC (Denver en KC 9-3), 3 wedstrijden voor NE (7-5) in de AFC East. NGS: kans op #1 seed van 74% naar 60%, divisie 99%.
 - 2026-12-02: ongeslagen in uitwedstrijden (5-0).
-- 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (13 dec, 02:20 NL-tijd).
+- 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (Sunday Night Football 13 dec ET = ma 14 dec 02:20 NL-tijd; preview op za 12 dec).
 
 ### Het loopspel van James Cook
 Status: Cook is het werkpaard van de aanval.
@@ -96,6 +97,7 @@ Status: volledig fit richting december.
 - 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
 - 2026-12-06: Rousseau knieprobleem (zelf: klein; questionable wk 14); Bernard en Anderson vielen uit maar keerden terug. Keon Coleman inactief om disciplinaire redenen, speelt volgens Buffalo News weer in Green Bay.
 - 2026-12-08: Torrence (RG) in walking boot (enkel, sinds november; status Green Bay onbekend); Rousseau (12 sacks, 2e in de NFL) knie nog onderzocht; Brady bevestigt dat Coleman tegen Green Bay speelt.
+- 2026-12-09: injury report woensdag: Rousseau DNP (knie); Brady: "made it through fine", "maintenance", dag tot dag (Yahoo, Buffalo Rumblings). Dawkins DNP (persoonlijk), T.J. Sanders volledig. Torrence: geen status gevonden. GB: Micah Parsons limited (terug van gescheurde kruisband; GB-statussen geschat na walkthrough). Behandeld in dagupdate 2026-12-10.
 
 ### Coaching
 Status: Joe Brady is sinds 27 jan 2026 head coach (opvolger van McDermott), Pete Carmichael Jr. OC. Onder vuur na de 4th-and-goal-keuze bij NE (NBC Sports Boston: "incredibly stupid"; Yahoo-analytics: verdedigbaar).
@@ -109,16 +111,17 @@ Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (lang
 Een race van een van hen in een World Cup, EK, WK of NK vandaag of morgen telt als iets te melden; een opvallend resultaat, record, blessure of grote aankondiging ook.
 
 ### Seizoen 2026/27
-Status: wereldbeker loopt; volgende WC4 Stavanger 11–13 dec (preview op do 10 dec).
+Status: wereldbeker loopt; WC4 Stavanger 11–13 dec (Vår Energi Arena Sørmarka; vr A-groep vanaf ~17:00, za/zo vanaf 14:00; za 1000 m, 3000 m V, 5000 m M; eerste teamsprint van het seizoen). Gepreviewd op 2026-12-10. Daarna NK allround en sprint eind december. Ghiotto-rivaal: Jílek (CZE, 20) won beide 5000 m's (Peking 6.04,77, Ghiotto 3e 6.10,61; Obihiro 6.00,27 baanrecord, Ghiotto niet op podium). WK-ticketregel: top 3 WC-klassement + WC-zege + hoogste Nederlander (Conijn heeft 5000 m-ticket). Nederlandse mannen: zeven WC's op rij geen zege op klassieke afstanden (NOS, Tuitert: "we missen ergens de boot").
 - 2026-12-05: WC3 Thialf: Jílek (CZE) wereldrecord 10.000 m 12:23.47, Ghiotto's record (12:25.69) kwijt; Ghiotto 3e (21e WC-podium).
 - 2026-12-04/06: Daleman 2e op 1000 m (achter Grevelt, eerste nederlaag op die afstand dit seizoen) en 2e op 500 m (achter Kok); Schulting 3e op 500 m (seizoensbeste 37.36). Snellink: geen uitslag gevonden.
-- 2026-12-08: selectie WC4 Stavanger: Daleman en Schulting op de 500 m (met Kok, Duizendstraal, Hoekstra), Daleman ook 1000 m, Schulting in de teamsprint; Tim Prins afgemeld, Tijmen Snel op de 1000 m; Snellink niet in de selectie gezien. Behandeld in dagupdate 2026-12-09.
+- Eerder dit seizoen: Daleman won 1000 m Peking (1.14,07) en 500 m Obihiro (37,45); 6 WC-zeges op rij op de 1000 m tot Thialf. WC-stand 500 m: Daleman 294, Kok 270 (mogelijk zonder Thialf-zondag).
+- 2026-12-08: selectie WC4 Stavanger: Daleman en Schulting op de 500 m (met Kok, Duizendstraal, Hoekstra), Daleman ook 1000 m, Schulting in de teamsprint; Tim Prins afgemeld, Tijmen Snel op de 1000 m; Snellink niet in de selectie (5000 m: Bosker, Krommenhoek, Slendebroek, Bergsma, Slotegraaf). Teamsprint V: Kok, Schulting, Daleman (+Fledderus). Ghiotto (met broer Manuel) in Italiaanse ploeg van 14. Behandeld in dagupdate 2026-12-09 en preview 2026-12-10.
 
 ## Manchester United – lopende thema's
 Volgt sinds 2026-12-05: eerste elftal mannen (Premier League, bekers, eventueel Europa).
 
 ### Seizoen 2026/27
-Status: trainer Mauricio Pochettino; volgens de PL-site 19e met 11 punten uit 14 duels (andere tabellen wijken af). Fanprotesten tegen de club. Volgende: @ Crystal Palace (20e), zo 13 dec 20:00 NL-tijd.
+Status: trainer Mauricio Pochettino; volgens de PL-site 19e met 11 punten uit 14 duels (andere tabellen wijken af). Fanprotesten tegen de club. Volgende: @ Crystal Palace (20e, 3 punten achter United), zo 13 dec 20:00 NL-tijd; ook Martínez, Yoro en Sesko weg. Daarna @ Arsenal (20 dec).
 - 2026-12-02: 2-1 verlies bij Newcastle.
 - 2026-12-05: 3-1 tegen Coventry: eerste zege Pochettino na 11 duels zonder winst; aftrap ~1,5 uur later door bus-blokkade; Fernandes 1 goal + 2 assists, Cunha 2 goals; Yoro na 4' geblesseerd.
 - 2026-12-08: Yoro (hamstring) minstens 6 weken weg (Sky Sports); Pochettino geeft de PL de schuld (gehaaste warming-up na de vertraging): "Players are human, not machines" (ESPN, Goal). Bij Palace ook Sesko en Baleba weg.
@@ -143,6 +146,7 @@ Volgt: transfers, groot en breaking nieuws, en vanaf de start van het seizoen de
 Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverzicht: in Markel Beloki, Clément Champoussin, Michael Valgren (Harold Tejada niet meer: zie hieronder); uit Filippo Ganna (naar Lidl-Trek).
 FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madouas (Cofidis), Guillaume Martin (Lotto-Intermarché).
 - 2026-12-03: transfers behandeld in aflevering 2.
+- 2026-12-08/09: Maximilian Schachmann verliet na twee dagen het trainingskamp van XEFI zonder getekend contract; volgens WielerFlits (via Eurosport.de, CyclingFlash) op weg naar Netcompany INEOS als vervanger van Tejada; nog niet officieel. Behandeld in dagupdate 2026-12-10.
 - 2026-11-27: Harold Tejada (XDS Astana) voorlopig geschorst door de ITA wegens onverklaarde afwijkingen in zijn biologisch paspoort; hij ontkent het in zijn verklaring niet en zwijgt verder tijdens het onderzoek. Netcompany INEOS en Tejada ontbonden het contract voor 2027. Nog geen straf. Behandeld in dagupdate 2026-12-09.
 
 ## Uitslagenlogboek
