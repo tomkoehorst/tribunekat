@@ -43,23 +43,25 @@ Status: 9 competitiegoals volgens de meeste bronnen (één bron: 10); wie de top
 - 2026-12-06: miste twee vroege kansen bij Go Ahead; VI-cijfer 5,5.
 
 ### Blessuregolf tot de winterstop
-Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski, plus Nijstad (knie, terug in het voorjaar volgens de club; De Telegraaf: binnenband, 2-3 maanden). Drommel keept. Trainer verwacht niemand terug voor de winterstop.
+Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski (let op: Kurowski stond volgens ESPN wél in de basis bij AGF, 10 dec), plus Nijstad (knie, terug in het voorjaar volgens de club; De Telegraaf: binnenband, 2-3 maanden). Drommel keept. Trainer verwacht niemand terug voor de winterstop.
 - 2026-11-29: geen nieuwe blessures gemeld na Freiburg.
 - 2026-12-06: Van Rooij viel geblesseerd uit bij Go Ahead (aard en duur onbekend); Zerrouki klaagt over gebrek aan breedte.
 - 2026-12-08: club meldt officieel (NOS, VI): Weghorst, Van Rooij en Adelgaard tot de winterstop geblesseerd; aard niet gemeld (Van Rooij vermoedelijk lies), terugkeer na nader onderzoek. Daarmee 8 spelers weg. VI: Twente haalt deze winter geen extra spits. Behandeld in de dagupdate van 2026-12-09.
+- 2026-12-10: bij AGF ontbraken o.a. Weghorst, Van Rooij, Adelgaard, Nijstad (negen in totaal); Rots kort behandeld (14') maar speelde door; geen nieuwe blessure gemeld.
 
 ### Europese campagne (Conference League)
-Status: competitiefase, 7e met 9 punten uit 4 duels (doelsaldo 9-4; plek 4 t/m 9 allemaal 9 punten; top 8 direct naar de achtste finales). Nog uit bij AGF (10 dec, 21:00, Cepheus Park Randers) en thuis tegen Kairat Almaty (17 dec). Europees topscorer Weidmann (2 goals, 2 assists, ESPN).
-- 2026-10-15/22: 1-0 tegen Thun, 1-4 bij Lincoln Red Imps.
-- 2026-11-05: 3-1 tegen Pafos.
+Status: na speeldag 5 12e met 9 punten (doelsaldo +4); zeker van minimaal de tussenronde (NOS; nr. 25 heeft 4 pt). Nr. 8 heeft 10 punten; top 8 direct naar de achtste finales. Laatste duel: thuis tegen Kairat Almaty (24e, 5 pt, -6), do 17 dec 21:00: winst nodig én afhankelijk van anderen. Europees topscorer Weidmann (2 goals, 2 assists, ESPN).
+- 2026-10-15 t/m 11-05: 1-0 tegen Thun, 1-4 bij Lincoln Red Imps, 3-1 tegen Pafos.
 - 2026-11-26: 2-1 verlies bij SC Freiburg.
 - 2026-12-09: preview AGF: AGF 17e in de CL-fase (5 pt: 0-1 Gent, 1-1 Egnatia, 0-0 Braga, 1-4 Brann), 7e in Denemarken (22 pt uit 17), trainer Jakob Poulsen, mist topscorer Janni Serra (knie) en Tingager; gevaarlijkste man Kristian Arnstad. Verwacht bij Twente: Vennegoor of Hesselink in de spits, Rosiak rechtsback. Bookmakers: Twente lichte favoriet.
 - 2026-12-09: persconferentie Randers: Van den Brom "nog nooit vier blessures in één week meegemaakt"; Twente mist negen spelers, ook Ünüvar (Voetbalzone, Twente Insite). Behandeld in dagupdate 2026-12-10.
+- 2026-12-10: 1-0 verlies bij AGF (Emmery 71', jonge invaller, solo na counter langs Lemkin). ESPN: schoten 19-8, op doel 6-2, balbezit 60%; AGF-keeper Hedenstad 6 reddingen. Van den Brom (NOS): "Elke nederlaag is een teleurstelling"; groter probleem: vier basisspelers in een week kwijt. Pröpper: kansen beter uitspelen en afmaken. VI: "Pover FC Twente"; Voetbalzone kopte ten onrechte "moet vrezen voor tussenronde".
 
 ### Reactie na de bekerexit
 Status: Twente had volgens Tubantia de ambitie om voor het eerst sinds 2011 de beker te winnen, maar ligt er na één duel uit. Spel tegen Fortuna: veel balbezit, te laag tempo, weinig kansen tegen een laag blok.
 - 2026-12-02: 1-0 verlies bij Fortuna Sittard; aanvoerder Pröpper zwaar teleurgesteld.
 - 2026-12-06: 3-2 verlies bij Go Ahead ondanks meer kansen (VI: xG 1,9 tegen 1,0; 18 tegen 13 schoten). Weer een tegengoal in de slotfase (Weijenberg 85'). Van den Brom: "ik kook van woede"; Zerrouki: verdedigen "onacceptabel".
+- 2026-12-10: 1-0 verlies bij AGF: derde nederlaag op rij (volgens verslagen voor het eerst sinds mei 2021), vierde in vijf duels. Zelfde patroon: veel bal (60%), schoten vooral van afstand, 19 voorzetten waarvan 3 aankwamen (ESPN), afgestraft op de counter. VoetbalPrimeur: Van den Brom 5,5.
 
 ### Clubkoers onder Ten Hag (technisch directeur) en Van den Brom (trainer)
 Status: Ten Hag sinds begin 2026 technisch directeur; Van den Brom trainer met contract tot medio 2027. Mats Rots in de zomer voor een clubrecord verkocht aan Hoffenheim.
@@ -100,8 +102,10 @@ Status: volledig fit richting december.
 - 2026-12-06: Rousseau knieprobleem (zelf: klein; questionable wk 14); Bernard en Anderson vielen uit maar keerden terug. Keon Coleman inactief om disciplinaire redenen, speelt volgens Buffalo News weer in Green Bay.
 - 2026-12-08: Torrence (RG) in walking boot (enkel, sinds november; status Green Bay onbekend); Rousseau (12 sacks, 2e in de NFL) knie nog onderzocht; Brady bevestigt dat Coleman tegen Green Bay speelt.
 - 2026-12-09: injury report woensdag: Rousseau DNP (knie); Brady: "made it through fine", "maintenance", dag tot dag (Yahoo, Buffalo Rumblings). Dawkins DNP (persoonlijk), T.J. Sanders volledig. Torrence: geen status gevonden. GB: Micah Parsons limited (terug van gescheurde kruisband; GB-statussen geschat na walkthrough). Behandeld in dagupdate 2026-12-10.
+- 2026-12-10: Rousseau donderdag weer DNP, enige Bill afwezig; Dawkins terug; T.J. Sanders (schouder) op het rapport. Athlon: geen zekerheid voor zondag; A to Z Sports: goede kans dat hij speelt. GB: Van Ness DNP woensdag. Behandeld in dagupdate 2026-12-11.
 
 ### Coaching
+(NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11.)
 Status: Joe Brady is sinds 27 jan 2026 head coach (opvolger van McDermott), Pete Carmichael Jr. OC. Onder vuur na de 4th-and-goal-keuze bij NE (NBC Sports Boston: "incredibly stupid"; Yahoo-analytics: verdedigbaar).
 
 ## Schaatsen – lopende thema's
@@ -163,6 +167,7 @@ FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madoua
 - 2026-11-29 NEC – Twente 0-1 (Eredivisie)
 - 2026-12-02 Fortuna Sittard – Twente 1-0 (KNVB Beker, 2e ronde; Descotte 68') – uitgeschakeld
 - 2026-12-06 Go Ahead Eagles – Twente 3-2 (Eredivisie; Edvardsen 37', Zerrouki ~62', Suray 64', Pjaca 67', Weijenberg 85'; staking door vuurwerk)
+- 2026-12-10 AGF – Twente 1-0 (Conference League speeldag 5; Emmery 71'). Twente 12e met 9 pt.
 
 ### Buffalo Bills (stand 10-2)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W

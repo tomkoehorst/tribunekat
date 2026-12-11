@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 28.08,
+      "title": "Review FC Twente: AGF in Randers"
+    },
+    {
+      "startTime": 210.57,
+      "title": "Review FC Twente: de analyse"
+    },
+    {
+      "startTime": 357.81,
+      "title": "Review FC Twente: wat betekent dit"
+    },
+    {
+      "startTime": 457.67,
+      "title": "Dagupdate"
+    },
+    {
+      "startTime": 560.09,
+      "title": "Afsluiter"
+    }
+  ]
+}
