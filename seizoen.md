@@ -76,20 +76,23 @@ Status: de pass rush is beter (6 sacks bij NE), maar de zone-dekking bleek kwets
 - 2026-12-06: 26 tegenpunten bij NE; wel 6 sacks en in de red zone 1 TD uit 4 bezoeken; vlaggen (roughing, PI) hielpen NE aan een TD.
 
 ### Strijd om de nummer 1 van de AFC
-Status: 10-2, nog nummer 1 van de AFC (Denver en KC 9-3), 3 wedstrijden voor NE (7-5) in de AFC East. NGS: kans op #1 seed van 74% naar 60%, divisie 99%.
+Status: 10-2, nummer 1 van de AFC (Denver en KC 9-3; Buffalo heeft de tiebreaker op KC). NE verloor 10 dec 10-9 van MIN (7-6): Bills 3,5 wedstrijd voor in de AFC East. NGS: kans op #1 seed 63%, na verlies bij GB 48,5%.
 - 2026-12-02: ongeslagen in uitwedstrijden (5-0).
-- 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (Sunday Night Football 13 dec ET = ma 14 dec 02:20 NL-tijd; preview op za 12 dec).
+- 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (Sunday Night Football 13 dec ET = ma 14 dec 02:20 NL-tijd, Lambeau Field, week 14).
+- 2026-12-12: preview GB: Packers 7-5 (NFC #7), slechtste rushing offense (67,9 yds/wedstrijd) en lekke run-D (2x 240+ toegestaan), maar Love + Watson/Golden NFL-meeste 20+ plays (56), D 24 takeaways (gedeeld meeste), McKinney 7 INT, Parsons 3 sacks in 2 duels sinds terugkeer; DC Jonathan Gannon (two-high, vermomde dekking). Lijn BUF -2,5 (DraftKings), FPI ~60% Bills; Prisco (CBS) kiest GB 34-30. Thuisploeg won laatste 9 onderlinge duels; Bills leiden serie 9-5; laatste: BUF 27-17 (okt 2022). Allen in 2018 bij GB: 0-22 verlies, 2 INT. Volgende: vs Chicago (za 19 dec ET).
 
 ### Het loopspel van James Cook
 Status: Cook is het werkpaard van de aanval.
 - 2026-11-26: 32 carries, 117 yards en de enige touchdown tegen KC.
 - 2026-12-06: 15 carries, 53 yards, 1 TD bij NE; rush success rate RB's 29,4% (op één na laagste van het seizoen, NGS); Buffalo Rumblings: aanval "voorspelbaar".
+- 2026-12-12: seizoen 256 carries, 1230 yds, 12 TD (2e NFL achter Gibbs); Bills 147,6 rushing yds/wedstrijd (2e NFL). LaFleur waarschuwt voor het Bills-loopspel.
 
 ### Josh Allen en het passing game
 Status: wisselend; tegen KC een zeldzaam slechte avond.
 - 2026-11-26: 10 van 21, 81 yards, 2 interceptions tegen KC.
 - 2026-12-06: 18/31, 217 yards, 2 TD, 1 INT, plus 70 rushing yards; INT in zes duels op rij. Gestopt op 4th-and-goal van de 1 (tush push) met 2:00 te gaan; was daarvoor 5/5 in zijn carrière (Bleacher Report). Coach Joe Brady: "I'd call the same play again."
 - 2026-12-08: ESPN: "What's going on with Josh Allen?"; Orlovsky (ESPN): "not been good for five weeks"; Neil Reynolds (Sky Sports): Allen niet het probleem, krijgt te weinig hulp. Behandeld in dagupdate 2026-12-09.
+- 2026-12-12 (preview GB): seizoen 2825 yds, 16 TD, 12 INT (11 van de 12 tegen zone volgens een analyse), 403 rushing yds en 11 rushing TD. Brady nam de schuld voor de INT's op zich (play calling); Allen: "I haven't done a good enough job, especially with the turnovers this year." 
 
 ### Tyler Bass in de clutch
 Status: beslissende kicks.
@@ -103,6 +106,7 @@ Status: volledig fit richting december.
 - 2026-12-08: Torrence (RG) in walking boot (enkel, sinds november; status Green Bay onbekend); Rousseau (12 sacks, 2e in de NFL) knie nog onderzocht; Brady bevestigt dat Coleman tegen Green Bay speelt.
 - 2026-12-09: injury report woensdag: Rousseau DNP (knie); Brady: "made it through fine", "maintenance", dag tot dag (Yahoo, Buffalo Rumblings). Dawkins DNP (persoonlijk), T.J. Sanders volledig. Torrence: geen status gevonden. GB: Micah Parsons limited (terug van gescheurde kruisband; GB-statussen geschat na walkthrough). Behandeld in dagupdate 2026-12-10.
 - 2026-12-10: Rousseau donderdag weer DNP, enige Bill afwezig; Dawkins terug; T.J. Sanders (schouder) op het rapport. Athlon: geen zekerheid voor zondag; A to Z Sports: goede kans dat hij speelt. GB: Van Ness DNP woensdag. Behandeld in dagupdate 2026-12-11.
+- 2026-12-11: Rousseau (knie) OUT tegen GB, reist niet mee; Brady hoopt op terugkeer tegen Chicago. Enige Bill met status; Sanders, Dawkins, Oliver, Brown, Coleman beschikbaar. Vervanger waarschijnlijk rookie T.J. Parker. GB: Skyy Moore en Collin Oliver out; Jacobs, Banks, Rhyan, Ford, Monk questionable; Parsons, Van Ness, Watson, Golden spelen. Torrence-enkel niet bevestigd. Behandeld in preview 2026-12-12.
 
 ### Coaching
 (NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11.)
@@ -117,11 +121,12 @@ Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (lang
 Een race van een van hen in een World Cup, EK, WK of NK vandaag of morgen telt als iets te melden; een opvallend resultaat, record, blessure of grote aankondiging ook.
 
 ### Seizoen 2026/27
-Status: wereldbeker loopt; WC4 Stavanger 11–13 dec (Vår Energi Arena Sørmarka; vr A-groep vanaf ~17:00, za/zo vanaf 14:00; za 1000 m, 3000 m V, 5000 m M; eerste teamsprint van het seizoen). Gepreviewd op 2026-12-10. Daarna NK allround en sprint eind december. Ghiotto-rivaal: Jílek (CZE, 20) won beide 5000 m's (Peking 6.04,77, Ghiotto 3e 6.10,61; Obihiro 6.00,27 baanrecord, Ghiotto niet op podium). WK-ticketregel: top 3 WC-klassement + WC-zege + hoogste Nederlander (Conijn heeft 5000 m-ticket). Nederlandse mannen: zeven WC's op rij geen zege op klassieke afstanden (NOS, Tuitert: "we missen ergens de boot").
+Status: wereldbeker loopt; WC4 Stavanger 11–13 dec (dag 1 gereviewd op 2026-12-12; za/zo nog te reviewen) (Vår Energi Arena Sørmarka; vr A-groep vanaf ~17:00, za/zo vanaf 14:00; za 1000 m, 3000 m V, 5000 m M; eerste teamsprint van het seizoen). Gepreviewd op 2026-12-10. Daarna NK allround en sprint eind december. Ghiotto-rivaal: Jílek (CZE, 20) won beide 5000 m's (Peking 6.04,77, Ghiotto 3e 6.10,61; Obihiro 6.00,27 baanrecord, Ghiotto niet op podium). WK-ticketregel: top 3 WC-klassement + WC-zege + hoogste Nederlander (Conijn heeft 5000 m-ticket). Nederlandse mannen: zeven WC's op rij geen zege op klassieke afstanden (NOS, Tuitert: "we missen ergens de boot").
 - 2026-12-05: WC3 Thialf: Jílek (CZE) wereldrecord 10.000 m 12:23.47, Ghiotto's record (12:25.69) kwijt; Ghiotto 3e (21e WC-podium).
 - 2026-12-04/06: Daleman 2e op 1000 m (achter Grevelt, eerste nederlaag op die afstand dit seizoen) en 2e op 500 m (achter Kok); Schulting 3e op 500 m (seizoensbeste 37.36). Snellink: geen uitslag gevonden.
 - Eerder dit seizoen: Daleman won 1000 m Peking (1.14,07) en 500 m Obihiro (37,45); 6 WC-zeges op rij op de 1000 m tot Thialf. WC-stand 500 m: Daleman 294, Kok 270 (mogelijk zonder Thialf-zondag).
 - 2026-12-08: selectie WC4 Stavanger: Daleman en Schulting op de 500 m (met Kok, Duizendstraal, Hoekstra), Daleman ook 1000 m, Schulting in de teamsprint; Tim Prins afgemeld, Tijmen Snel op de 1000 m; Snellink niet in de selectie (5000 m: Bosker, Krommenhoek, Slendebroek, Bergsma, Slotegraaf). Teamsprint V: Kok, Schulting, Daleman (+Fledderus). Ghiotto (met broer Manuel) in Italiaanse ploeg van 14. Behandeld in dagupdate 2026-12-09 en preview 2026-12-10.
+- 2026-12-11: WC4 Stavanger dag 1: 500 m V volledig Nederlands podium (Kok 37,58, Daleman 37,81, Schulting 37,97; NOS: zesde keer op rij, record). Kok terug na heup-/rugklachten en techniektraining thuis. WC-stand 500 m: Daleman 348, Kok 330, Schulting 294; direct WK-ticket na zondag (Kok moet 18 pt goedmaken). 500 m M: Stolz baanrecord 34,42, Diniz 2e (eerste WC-medaille). 1500 m V: Wiklund baanrecord 1.54,44, Beune 2e (geen direct WK-ticket). 1500 m M: Ning baanrecord 1.44,66, Nuis 4e. De Boo out (sleutelbeen). Ghiotto (5000 m) pas zaterdag; start niet bevestigd.
 
 ## Manchester United – lopende thema's
 Volgt sinds 2026-12-05: eerste elftal mannen (Premier League, bekers, eventueel Europa).
@@ -131,6 +136,7 @@ Status: trainer Mauricio Pochettino; volgens de PL-site 19e met 11 punten uit 14
 - 2026-12-02: 2-1 verlies bij Newcastle.
 - 2026-12-05: 3-1 tegen Coventry: eerste zege Pochettino na 11 duels zonder winst; aftrap ~1,5 uur later door bus-blokkade; Fernandes 1 goal + 2 assists, Cunha 2 goals; Yoro na 4' geblesseerd.
 - 2026-12-08: Yoro (hamstring) minstens 6 weken weg (Sky Sports); Pochettino geeft de PL de schuld (gehaaste warming-up na de vertraging): "Players are human, not machines" (ESPN, Goal). Bij Palace ook Sesko en Baleba weg.
+- 2026-12-12: preview Palace (zo 13 dec 20:00 NL, Selhurst Park): United 19e (11 pt), Palace 20e (8 pt, Opta 73,9% degradatiekans). Palace-trainer Thomas Frank (sinds 16 nov) nog zonder PL-zege; drie duels op rij voorsprong weggegeven (o.a. 3-3 bij Villa na 3-0). United mist Martínez, Yoro, Šeško, Baleba, Ugarte; Maguire en Tielemans terug na schorsing; Rashford fitheidstest. Pochettino: "All we need is belief." Frank: Mateta blijft in januari. Opta: Palace 39%, gelijk 27%, United 34%.
 
 ## Atletiek – lopende thema's
 Volgt: Femke Bol, Lieke Klaver en Andreas Almgren. Winterstop tot het indoorseizoen (jan–mrt); buitenseizoen vanaf mei.
@@ -138,9 +144,10 @@ Volgt: Femke Bol, Lieke Klaver en Andreas Almgren. Winterstop tot het indoorseiz
 ### Andreas Almgren als marathonloper
 Status: won bij zijn marathondebuut de New York City Marathon. 2027: nadruk op de baan met het WK in Peking (10–19 sept) als doel, slaat het indoorseizoen over; daarna mogelijk een nieuwe marathon (nog geen race gekozen; bron: TV4, Hurbra).
 - 2026-11-01: wint New York in 2:06:01; volgens Sporza eerste Europese winnaar daar sinds 1996 en eerste Zweed ooit.
+- 2026-12 (datum onzeker): geen voorjaarsmarathon in 2027; 10.000 m in de Diamond League Stockholm (6 juni) als eerste grote doel (Canadian Running, World-Track). Won SvD-Bragdguld (1 dec). Behandeld in dagupdate 2026-12-12.
 
 ### Femke Bol
-Status: nog te vullen bij de eerste aflevering met atletieknieuws (plannen en programma voor 2027).
+Status: heet sinds haar huwelijk (feb 2026) Broeders-Bol; stapte over naar de 800 m (pr 1.54,71). Indooropening: 800 m New Balance Indoor Grand Prix Boston, 6 feb 2027 (World Athletics). Behandeld in dagupdate 2026-12-12.
 
 ### Lieke Klaver
 Status: nog te vullen bij de eerste aflevering met atletieknieuws (plannen en programma voor 2027).
@@ -153,7 +160,11 @@ Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverz
 FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madouas (Cofidis), Guillaume Martin (Lotto-Intermarché).
 - 2026-12-03: transfers behandeld in aflevering 2.
 - 2026-12-08/09: Maximilian Schachmann verliet na twee dagen het trainingskamp van XEFI zonder getekend contract; volgens WielerFlits (via Eurosport.de, CyclingFlash) op weg naar Netcompany INEOS als vervanger van Tejada; nog niet officieel. Behandeld in dagupdate 2026-12-10.
+- 2026-12-11/12: Schachmann nog steeds niet officieel (WielerFlits: akkoord; Eurosport.de: "vor Unterschrift"). Behandeld in dagupdate 2026-12-12.
 - 2026-11-27: Harold Tejada (XDS Astana) voorlopig geschorst door de ITA wegens onverklaarde afwijkingen in zijn biologisch paspoort; hij ontkent het in zijn verklaring niet en zwijgt verder tijdens het onderzoek. Netcompany INEOS en Tejada ontbonden het contract voor 2027. Nog geen straf. Behandeld in dagupdate 2026-12-09.
+
+### Picnic PostNL zonder WorldTour-licentie
+Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwen); ploeg noemt het "een schok" en gaat direct in beroep bij het CAS (Cyclingnews, WielerFlits). Eén bron noemt ook 2028 (onbevestigd). Behandeld in dagupdate 2026-12-12.
 
 ## Uitslagenlogboek
 
@@ -180,6 +191,8 @@ FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madoua
 
 ### Schaatsen
 - 2026-12-04/06 WC3 Thialf: 10.000 m 1. Jílek (WR 12:23.47), 3. Ghiotto; 1000 m vrouwen 2. Daleman; 500 m vrouwen 1. Kok, 2. Daleman, 3. Schulting
+
+- 2026-12-11 WC4 Stavanger dag 1: 500 m V 1. Kok 37,58, 2. Daleman 37,81, 3. Schulting 37,97; 500 m M 1. Stolz 34,42 (BR), 2. Diniz 34,74; 1500 m V 1. Wiklund 1.54,44 (BR), 2. Beune; 1500 m M 1. Ning 1.44,66 (BR), 4. Nuis
 
 ### Atletiek
 - 2026-11-01 New York City Marathon: 1. Andreas Almgren (2:06:01, debuut)
