@@ -88,7 +88,7 @@ Status: de pass rush is beter (6 sacks bij NE), maar de zone-dekking bleek kwets
 - 2026-12-06: 26 tegenpunten bij NE; wel 6 sacks en in de red zone 1 TD uit 4 bezoeken; vlaggen (roughing, PI) hielpen NE aan een TD.
 
 ### Strijd om de nummer 1 van de AFC
-Status: 10-2, nummer 1 van de AFC (Denver en KC 9-3; Buffalo heeft de tiebreaker op KC). NE verloor 10 dec 10-9 van MIN (7-6): Bills 3,5 wedstrijd voor in de AFC East. NGS: kans op #1 seed 63%, na verlies bij GB 48,5%.
+Status: 10-2, nummer 1 van de AFC (AP: playoffplaats al zeker bij winst in GB plus verlies van CIN en CLE) (Denver en KC 9-3; Buffalo heeft de tiebreaker op KC). NE verloor 10 dec 10-9 van MIN (7-6): Bills 3,5 wedstrijd voor in de AFC East. NGS: kans op #1 seed 63%, na verlies bij GB 48,5%.
 - 2026-12-02: ongeslagen in uitwedstrijden (5-0).
 - 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (Sunday Night Football 13 dec ET = ma 14 dec 02:20 NL-tijd, Lambeau Field, week 14).
 - 2026-12-12: preview GB: Packers 7-5 (NFC #7), slechtste rushing offense (67,9 yds/wedstrijd) en lekke run-D (2x 240+ toegestaan), maar Love + Watson/Golden NFL-meeste 20+ plays (56), D 24 takeaways (gedeeld meeste), McKinney 7 INT, Parsons 3 sacks in 2 duels sinds terugkeer; DC Jonathan Gannon (two-high, vermomde dekking). Lijn BUF -2,5 (DraftKings), FPI ~60% Bills; Prisco (CBS) kiest GB 34-30. Thuisploeg won laatste 9 onderlinge duels; Bills leiden serie 9-5; laatste: BUF 27-17 (okt 2022). Allen in 2018 bij GB: 0-22 verlies, 2 INT. Volgende: vs Chicago (za 19 dec ET).
@@ -133,16 +133,18 @@ Volgt sinds 2026-12-05: groot en breaking nieuws, World Cups, EK, WK en NK (lang
 Een race van een van hen in een World Cup, EK, WK of NK vandaag of morgen telt als iets te melden; een opvallend resultaat, record, blessure of grote aankondiging ook.
 
 ### Seizoen 2026/27
-Status: wereldbeker loopt; WC4 Stavanger 11–13 dec (dag 1 gereviewd op 2026-12-12; za/zo nog te reviewen) (Vår Energi Arena Sørmarka; vr A-groep vanaf ~17:00, za/zo vanaf 14:00; za 1000 m, 3000 m V, 5000 m M; eerste teamsprint van het seizoen). Gepreviewd op 2026-12-10. Daarna NK allround en sprint eind december. Ghiotto-rivaal: Jílek (CZE, 20) won beide 5000 m's (Peking 6.04,77, Ghiotto 3e 6.10,61; Obihiro 6.00,27 baanrecord, Ghiotto niet op podium). WK-ticketregel: top 3 WC-klassement + WC-zege + hoogste Nederlander (Conijn heeft 5000 m-ticket). Nederlandse mannen: zeven WC's op rij geen zege op klassieke afstanden (NOS, Tuitert: "we missen ergens de boot").
+Status: wereldbeker loopt; WC4 Stavanger 11–13 dec (dag 1 gereviewd op 2026-12-12, dag 2 op 2026-12-13; zondag nog te reviewen: 500 m-2, massastarts, teamsprints) (Vår Energi Arena Sørmarka; vr A-groep vanaf ~17:00, za/zo vanaf 14:00; za 1000 m, 3000 m V, 5000 m M; eerste teamsprint van het seizoen). Gepreviewd op 2026-12-10. Daarna NK allround en sprint eind december. Ghiotto-rivaal: Jílek (CZE, 20) won beide 5000 m's (Peking 6.04,77, Ghiotto 3e 6.10,61; Obihiro 6.00,27 baanrecord, Ghiotto niet op podium). WK-ticketregel: top 3 WC-klassement + WC-zege + hoogste Nederlander (Conijn heeft 5000 m-ticket). Nederlandse mannen: zeven WC's op rij geen zege op klassieke afstanden (NOS, Tuitert: "we missen ergens de boot").
 - 2026-12-05: WC3 Thialf: Jílek (CZE) wereldrecord 10.000 m 12:23.47, Ghiotto's record (12:25.69) kwijt; Ghiotto 3e (21e WC-podium).
 - 2026-12-04/06: Daleman 2e op 1000 m (achter Grevelt, eerste nederlaag op die afstand dit seizoen) en 2e op 500 m (achter Kok); Schulting 3e op 500 m (seizoensbeste 37.36). Snellink: geen uitslag gevonden.
 - Eerder dit seizoen: Daleman won 1000 m Peking (1.14,07) en 500 m Obihiro (37,45); 6 WC-zeges op rij op de 1000 m tot Thialf. WC-stand 500 m: Daleman 294, Kok 270 (mogelijk zonder Thialf-zondag).
 - 2026-12-08: selectie WC4 Stavanger: Daleman en Schulting op de 500 m (met Kok, Duizendstraal, Hoekstra), Daleman ook 1000 m, Schulting in de teamsprint; Tim Prins afgemeld, Tijmen Snel op de 1000 m; Snellink niet in de selectie (5000 m: Bosker, Krommenhoek, Slendebroek, Bergsma, Slotegraaf). Teamsprint V: Kok, Schulting, Daleman (+Fledderus). Ghiotto (met broer Manuel) in Italiaanse ploeg van 14. Behandeld in dagupdate 2026-12-09 en preview 2026-12-10.
 - 2026-12-11: WC4 Stavanger dag 1: 500 m V volledig Nederlands podium (Kok 37,58, Daleman 37,81, Schulting 37,97; NOS: zesde keer op rij, record). Kok terug na heup-/rugklachten en techniektraining thuis. WC-stand 500 m: Daleman 348, Kok 330, Schulting 294; direct WK-ticket na zondag (Kok moet 18 pt goedmaken). 500 m M: Stolz baanrecord 34,42, Diniz 2e (eerste WC-medaille). 1500 m V: Wiklund baanrecord 1.54,44, Beune 2e (geen direct WK-ticket). 1500 m M: Ning baanrecord 1.44,66, Nuis 4e. De Boo out (sleutelbeen). Ghiotto (5000 m) pas zaterdag; start niet bevestigd.
+- 2026-12-12: WC4 dag 2: 1000 m V Wiklund 1.14,79 (eerste WC-zege op 1000 m), Daleman 1.14,89, Kok 1.14,93; Daleman leidt WC 1000 m (342) en heeft het WK-ticket 1000 m. 3000 m V Wiklund 4.02,09, Groenewoud 2e, Beune 3e (Wiklund 4e vrouw ooit met 1000/1500/3000 in één WC-weekend). 1000 m M Ning 1.07,92 (BR), Stolz 1.08,40, Nuis 1.08,76 (99e WC-medaille, na twijfel/mentale dip), Wennemars 4e. 5000 m M Eitrem 6.09,97 (BR), Lorello 2e, Jílek 3e, Bosker 6e 6.20,66 (ziek: 'bietensap'), Ghiotto 7e of 8e (6.21,54; bronnen oneens). NL-mannen dreigen dieptepunt uit 1987 te evenaren (Mee met Oranje). Zondag: 500 m-2 V (Daleman 18 pt voor Kok, direct WK-ticket), teamsprint V (Kok, Schulting, Daleman).
 
 ## Vechtsport – lopende thema's
 Volgt sinds 2026-12-12: grote bokspartijen, UFC met Nederlanders en Paddy Pimblett.
-- Fury – Joshua: gepland op 2026-12-11 in Cardiff (Principality Stadium, WBA 'super'-titel bij de zwaargewichten, op Netflix). Nog niet gereviewd: neem de review op in de eerstvolgende ochtendshow. Fury zegt dat hij begin 2027 al weer een gevecht heeft (Sky Sports, The Ring).
+- Fury – Joshua (2026-12-11, Cardiff, ~74.000 toeschouwers): Joshua wint op meerderheidsbeslissing (116-112, 116-112, 114-114 Michael Alexander), vacante WBA super-titel; geen knockdowns; veel clinchen (vooral Fury), uitgefloten. CompuBox: rake stoten 158-90, jabs 71-32. Joshua 31-4, Fury 36-3-1. Joshua: Fury moet niet stoppen. Gereviewd op 2026-12-13. Volgende stappen beiden nog onbekend (Fury had vóór het gevecht gezegd begin 2027 weer te vechten).
+- Damian Pinas (geboren in Suriname, ESPN-vlag Aruba; nationaliteit Nederlands niet bevestigd): won 12 dec bij UFC 335 met KO in ronde 1 van Ewert (4e finish in 2026). Checken of hij als Nederlander telt.
 - Paddy Pimblett: geen gevecht geboekt. Hij verwacht niet meer in 2026 te vechten; Topuria wordt genoemd voor het voorjaar (speculatie, SportBible/MMA Mania).
 - Reinier de Ridder: laatste gevecht winst op Roman Dolidze (UFC, 2026-08-22). Volgende gevecht nog checken.
 - Yousri Belgaroui: middengewicht, laatst tegen Caio Borralho (UFC 334). Volgende gevecht nog checken.
@@ -211,7 +213,11 @@ Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwe
 ### Schaatsen
 - 2026-12-04/06 WC3 Thialf: 10.000 m 1. Jílek (WR 12:23.47), 3. Ghiotto; 1000 m vrouwen 2. Daleman; 500 m vrouwen 1. Kok, 2. Daleman, 3. Schulting
 
+- 2026-12-12 WC4 Stavanger dag 2: 1000 m V 1. Wiklund 1.14,79, 2. Daleman, 3. Kok; 3000 m V 1. Wiklund 4.02,09, 2. Groenewoud, 3. Beune; 1000 m M 1. Ning 1.07,92 (BR), 2. Stolz, 3. Nuis; 5000 m M 1. Eitrem 6.09,97 (BR), 2. Lorello, 3. Jílek, 6. Bosker, 7/8. Ghiotto
 - 2026-12-11 WC4 Stavanger dag 1: 500 m V 1. Kok 37,58, 2. Daleman 37,81, 3. Schulting 37,97; 500 m M 1. Stolz 34,42 (BR), 2. Diniz 34,74; 1500 m V 1. Wiklund 1.54,44 (BR), 2. Beune; 1500 m M 1. Ning 1.44,66 (BR), 4. Nuis
+
+### Vechtsport
+- 2026-12-11 Cardiff: Joshua wint van Fury op meerderheidsbeslissing (116-112, 116-112, 114-114), WBA super zwaargewicht
 
 ### Atletiek
 - 2026-11-01 New York City Marathon: 1. Andreas Almgren (2:06:01, debuut)
