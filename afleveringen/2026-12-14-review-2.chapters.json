@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 20.32,
+      "title": "Review Bills: in Green Bay"
+    },
+    {
+      "startTime": 357.57,
+      "title": "Review Bills: de analyse"
+    },
+    {
+      "startTime": 596.97,
+      "title": "Review Bills: wat betekent dit"
+    },
+    {
+      "startTime": 754.47,
+      "title": "Afsluiter"
+    }
+  ]
+}

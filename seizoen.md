@@ -86,19 +86,21 @@ Status: de pass rush is beter (6 sacks bij NE), maar de zone-dekking bleek kwets
 - Laatste 5 duels: gemiddeld ruim 9 tegenpunten (10 tegen BAL, 6 tegen MIN, 12 tegen NYJ, 9 tegen MIA, 10 tegen KC).
 - 2026-11-26: hield Mahomes op 174 passing yards en 0 touchdown passes.
 - 2026-12-06: 26 tegenpunten bij NE; wel 6 sacks en in de red zone 1 TD uit 4 bezoeken; vlaggen (roughing, PI) hielpen NE aan een TD.
+- 2026-12-13: 37 tegenpunten bij GB zonder Rousseau: 420 yds (6,9/play), 0 sacks, volgens één analyse slechts 6 pressures (PFF); GB (slechtste run-offense) liep 138 yds (5,3/carry), Golden 2 TD, Love 3 TD pass + 1 rush; vier TD's op rij toegestaan. Wel cruciale three-and-out (3rd-and-2) in de slotfase. Bills 5-0 dit seizoen bij 30+ tegenpunten.
 
 ### Strijd om de nummer 1 van de AFC
-INHAALRUN 2026-12-14: @ Green Bay (SNF) eindigde pas om 05:40 NL-tijd (laatste snap volgens ESPN-wallclock), vóór er verslagen of quotes waren. De ochtendshow van 14 dec heeft de review daarom bewust overgelaten aan de inhaalrun van 07:42 (bestandsnaam 2026-12-14-review-2). ESPN event-id 401873122. Na die review deze regel weghalen.
-Status: 10-2, nummer 1 van de AFC (AP: playoffplaats al zeker bij winst in GB plus verlies van CIN en CLE) (Denver en KC 9-3; Buffalo heeft de tiebreaker op KC). NE verloor 10 dec 10-9 van MIN (7-6): Bills 3,5 wedstrijd voor in de AFC East. NGS: kans op #1 seed 63%, na verlies bij GB 48,5%.
+Status: 11-2, nummer 1 van de AFC, één wedstrijd voor op Denver (10-3); KC 9-4 na verlies bij CIN. Playoffplaats nog niet zeker (CIN en CLE wonnen wk 14). AFC East: magisch getal 1 (NE 7-6). Yahoo: tweestrijd met Denver om de #1 seed, Bills in eigen hand. Resterend: vs CHI (11-2) zo 20 dec 02:20 NL, @ DEN 25 dec (kerst), @ MIA, vs NYJ.
 - 2026-12-02: ongeslagen in uitwedstrijden (5-0).
 - 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (Sunday Night Football 13 dec ET = ma 14 dec 02:20 NL-tijd, Lambeau Field, week 14).
 - 2026-12-12: preview GB: Packers 7-5 (NFC #7), slechtste rushing offense (67,9 yds/wedstrijd) en lekke run-D (2x 240+ toegestaan), maar Love + Watson/Golden NFL-meeste 20+ plays (56), D 24 takeaways (gedeeld meeste), McKinney 7 INT, Parsons 3 sacks in 2 duels sinds terugkeer; DC Jonathan Gannon (two-high, vermomde dekking). Lijn BUF -2,5 (DraftKings), FPI ~60% Bills; Prisco (CBS) kiest GB 34-30. Thuisploeg won laatste 9 onderlinge duels; Bills leiden serie 9-5; laatste: BUF 27-17 (okt 2022). Allen in 2018 bij GB: 0-22 verlies, 2 INT. Volgende: vs Chicago (za 19 dec 20:20 ET = zo 20 dec 02:20 NL, Highmark Stadium; tv-zender CBS/NBC onduidelijk).
+- 2026-12-13: 40-37 winst bij GB (SNF) na 13-30 in het 3e kwart: vijf TD-drives op rij; GB-winkans piekte ~92% (ESPN). Keerpunt: LaFleur liet bij 4th-and-11 op de BUF-41 rookie Smack 59 yds trappen (kort); LaFleur: "a bad decision", "We just didn't finish." GB had 80 thuisduels op rij gewonnen bij 17+ voorsprong (laatste verlies 2003). Gereviewd in inhaalaflevering 2026-12-14.
 
 ### Het loopspel van James Cook
 Status: Cook is het werkpaard van de aanval.
 - 2026-11-26: 32 carries, 117 yards en de enige touchdown tegen KC.
 - 2026-12-06: 15 carries, 53 yards, 1 TD bij NE; rush success rate RB's 29,4% (op één na laagste van het seizoen, NGS); Buffalo Rumblings: aanval "voorspelbaar".
 - 2026-12-12: seizoen 256 carries, 1230 yds, 12 TD (2e NFL achter Gibbs); Bills 147,6 rushing yds/wedstrijd (2e NFL). LaFleur waarschuwt voor het Bills-loopspel.
+- 2026-12-13: 14 carries, 96 yds, 34-yd TD + 13-yd TD-catch bij GB. Rushing TD in 12 duels op rij: evenaart Tomlinson (2004) en Riggins (1983), NFL-record voor één seizoen. Kritiek (één analyse): Brady liep te weinig tegen zwakke GB-run-D, te veel TE-zware formaties.
 
 ### Josh Allen en het passing game
 Status: wisselend; tegen KC een zeldzaam slechte avond.
@@ -106,11 +108,13 @@ Status: wisselend; tegen KC een zeldzaam slechte avond.
 - 2026-12-06: 18/31, 217 yards, 2 TD, 1 INT, plus 70 rushing yards; INT in zes duels op rij. Gestopt op 4th-and-goal van de 1 (tush push) met 2:00 te gaan; was daarvoor 5/5 in zijn carrière (Bleacher Report). Coach Joe Brady: "I'd call the same play again."
 - 2026-12-08: ESPN: "What's going on with Josh Allen?"; Orlovsky (ESPN): "not been good for five weeks"; Neil Reynolds (Sky Sports): Allen niet het probleem, krijgt te weinig hulp. Behandeld in dagupdate 2026-12-09.
 - 2026-12-12 (preview GB): seizoen 2825 yds, 16 TD, 12 INT (11 van de 12 tegen zone volgens een analyse), 403 rushing yds en 11 rushing TD. Brady nam de schuld voor de INT's op zich (play calling); Allen: "I haven't done a good enough job, especially with the turnovers this year." 
+- 2026-12-13 (bij GB): 28/34, 256 yds, 4 TD, 1 INT (McKinney, zijn NFL-hoogste 8e; INT in zeven duels op rij), 10 runs 49 yds + winnende 1-yd sneak met 0:21 (bewust eerst neergegaan op de 1: "freeway"). 240 TD-passes: clubrecord (Kelly 237). 3rd down 6/9, red zone 5/5, 0 sacks. SI: "Superman Returns"; Yahoo/Buffalo Rumblings: "Josh Allen is back". Brady: "This is who Josh is."
 
 ### Tyler Bass in de clutch
-Status: beslissende kicks.
+Status: beslissende kicks, maar twee gemiste extra punten bij GB (zorgpunt richting januari).
 - 2026-11-26: field goals van 54 en 57 yards, de laatste met 4 seconden op de klok.
 - 2026-12-06: 1/1 (49 yards) bij NE.
+- 2026-12-13: twee extra punten gemist bij GB (voor rust en na de winnende TD, beide wide left), waardoor GB nog op een FG voor verlenging kon spelen; volgens Fox Sports had hij er dit seizoen pas twee gemist.
 
 ### Blessures
 Status: volledig fit richting december.
@@ -120,6 +124,7 @@ Status: volledig fit richting december.
 - 2026-12-09: injury report woensdag: Rousseau DNP (knie); Brady: "made it through fine", "maintenance", dag tot dag (Yahoo, Buffalo Rumblings). Dawkins DNP (persoonlijk), T.J. Sanders volledig. Torrence: geen status gevonden. GB: Micah Parsons limited (terug van gescheurde kruisband; GB-statussen geschat na walkthrough). Behandeld in dagupdate 2026-12-10.
 - 2026-12-10: Rousseau donderdag weer DNP, enige Bill afwezig; Dawkins terug; T.J. Sanders (schouder) op het rapport. Athlon: geen zekerheid voor zondag; A to Z Sports: goede kans dat hij speelt. GB: Van Ness DNP woensdag. Behandeld in dagupdate 2026-12-11.
 - 2026-12-11: Rousseau (knie) OUT tegen GB, reist niet mee; Brady hoopt op terugkeer tegen Chicago. Enige Bill met status; Sanders, Dawkins, Oliver, Brown, Coleman beschikbaar. Vervanger waarschijnlijk rookie T.J. Parker. GB: Skyy Moore en Collin Oliver out; Jacobs, Banks, Rhyan, Ford, Monk questionable; Parsons, Van Ness, Watson, Golden spelen. Torrence-enkel niet bevestigd. Behandeld in preview 2026-12-12.
+- 2026-12-13: bij GB CB Dee Alford (arm) uitgevallen in 3e kwart; Benford (stinger), Hooker en McGovern kort weg maar teruggekeerd. Rousseau-terugkeer tegen CHI nog onzeker.
 
 ### Coaching
 (NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11.)
@@ -204,9 +209,9 @@ Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwe
 - 2026-12-06 Go Ahead Eagles – Twente 3-2 (Eredivisie; Edvardsen 37', Zerrouki ~62', Suray 64', Pjaca 67', Weijenberg 85'; staking door vuurwerk)
 - 2026-12-10 AGF – Twente 1-0 (Conference League speeldag 5; Emmery 71'). Twente 12e met 9 pt.
 
-### Buffalo Bills (stand 10-2)
+### Buffalo Bills (stand 11-2)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W
-- vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving) · @ NE 24-26 L
+- vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving) · @ NE 24-26 L · @ GB 40-37 W (SNF; Allen 1-yd TD 0:21)
 
 ### Manchester United
 - 2026-12-02 Newcastle – Man Utd 2-1 (PL)
