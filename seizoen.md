@@ -117,7 +117,7 @@ Status: beslissende kicks, maar twee gemiste extra punten bij GB (zorgpunt richt
 - 2026-12-13: twee extra punten gemist bij GB (voor rust en na de winnende TD, beide wide left), waardoor GB nog op een FG voor verlenging kon spelen; volgens Fox Sports had hij er dit seizoen pas twee gemist.
 
 ### Blessures
-Status: volledig fit richting december.
+Status: Alford (arm) langdurig weg; Rousseau (knie) twijfel voor CHI.
 - 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
 - 2026-12-06: Rousseau knieprobleem (zelf: klein; questionable wk 14); Bernard en Anderson vielen uit maar keerden terug. Keon Coleman inactief om disciplinaire redenen, speelt volgens Buffalo News weer in Green Bay.
 - 2026-12-08: Torrence (RG) in walking boot (enkel, sinds november; status Green Bay onbekend); Rousseau (12 sacks, 2e in de NFL) knie nog onderzocht; Brady bevestigt dat Coleman tegen Green Bay speelt.
@@ -125,6 +125,7 @@ Status: volledig fit richting december.
 - 2026-12-10: Rousseau donderdag weer DNP, enige Bill afwezig; Dawkins terug; T.J. Sanders (schouder) op het rapport. Athlon: geen zekerheid voor zondag; A to Z Sports: goede kans dat hij speelt. GB: Van Ness DNP woensdag. Behandeld in dagupdate 2026-12-11.
 - 2026-12-11: Rousseau (knie) OUT tegen GB, reist niet mee; Brady hoopt op terugkeer tegen Chicago. Enige Bill met status; Sanders, Dawkins, Oliver, Brown, Coleman beschikbaar. Vervanger waarschijnlijk rookie T.J. Parker. GB: Skyy Moore en Collin Oliver out; Jacobs, Banks, Rhyan, Ford, Monk questionable; Parsons, Van Ness, Watson, Golden spelen. Torrence-enkel niet bevestigd. Behandeld in preview 2026-12-12.
 - 2026-12-13: bij GB CB Dee Alford (arm) uitgevallen in 3e kwart; Benford (stinger), Hooker en McGovern kort weg maar teruggekeerd. Rousseau-terugkeer tegen CHI nog onzeker.
+- 2026-12-14: Alford (slot-CB) gebroken onderarm en pols (Jordan Schultz; NBC, CBS, PFR), operatie maandag; volgens de meeste media seizoen voorbij, Alford zelf: 6-8 weken (terugkeer in playoffs denkbaar). Club nog niet officieel bevestigd. Vervanger waarschijnlijk Jordan Hancock (ook genoemd: Igbinosun, Hairston, Couch). Rousseau: maandag nog geen nieuws. Behandeld in dagupdate 2026-12-15.
 
 ### Coaching
 (NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11.)
@@ -150,7 +151,7 @@ Status: wereldbeker pauzeert tot eind januari (WC5 Salt Lake City 29–31 jan, W
 
 ## Vechtsport – lopende thema's
 Volgt sinds 2026-12-12: grote bokspartijen, UFC met Nederlanders en Paddy Pimblett.
-- Fury – Joshua (2026-12-11, Cardiff, ~74.000 toeschouwers): Joshua wint op meerderheidsbeslissing (116-112, 116-112, 114-114 Michael Alexander), vacante WBA super-titel; geen knockdowns; veel clinchen (vooral Fury), uitgefloten. CompuBox: rake stoten 158-90, jabs 71-32. Joshua 31-4, Fury 36-3-1. Joshua: Fury moet niet stoppen. Gereviewd op 2026-12-13. Volgende stappen beiden nog onbekend (Fury had vóór het gevecht gezegd begin 2027 weer te vechten). Nasleep (dagupdate 2026-12-14): Hearn wil dat jurylid Alexander nooit meer jureert (The Ring); Haye: "disgusting"; gebroken kaak bij Joshua vermoed (niet bevestigd); Fury's manager roept op tot stoppen (Yahoo); geen rematch-clausule (Sky). Geen grote bokspartij gevonden rond 26–30 dec; UFC kerstpauze tot half januari.
+- Fury – Joshua (2026-12-11, Cardiff, ~74.000 toeschouwers): Joshua wint op meerderheidsbeslissing (116-112, 116-112, 114-114 Michael Alexander), vacante WBA super-titel; geen knockdowns; veel clinchen (vooral Fury), uitgefloten. CompuBox: rake stoten 158-90, jabs 71-32. Joshua 31-4, Fury 36-3-1. Joshua: Fury moet niet stoppen. Gereviewd op 2026-12-13. Volgende stappen beiden nog onbekend (Fury had vóór het gevecht gezegd begin 2027 weer te vechten). Nasleep (dagupdate 2026-12-14): Hearn wil dat jurylid Alexander nooit meer jureert (The Ring); Haye: "disgusting"; gebroken kaak bij Joshua vermoed (niet bevestigd); Fury's manager roept op tot stoppen (Yahoo); geen rematch-clausule (Sky). Geen grote bokspartij gevonden rond 26–30 dec; UFC kerstpauze tot half januari. Update (dagupdate 2026-12-15): geen gebroken kaak bij Joshua, geen röntgenfoto nodig (Sky Sports News, ESPN-bronnen; Hearn had zich vergist). WBA wijst Murat Gassiev (33, RUS, WBA 'regular', won dec 2025 van Pulev in Dubai) aan als verplichte uitdager: 45 dagen onderhandelen, gevecht binnen 9 maanden, anders dreigt titelverlies. Hearn: "a fight that doesn't really make sense"; ook Dubois en Hrgovic genoemd; Warren: Fury hoeft niet meer, rematch niet uitgesloten.
 - Damian Pinas (geboren in Suriname, ESPN-vlag Aruba; nationaliteit Nederlands niet bevestigd): won 12 dec bij UFC 335 met KO in ronde 1 van Ewert (4e finish in 2026). Checken of hij als Nederlander telt.
 - Paddy Pimblett: geen gevecht geboekt. Hij verwacht niet meer in 2026 te vechten; Topuria wordt genoemd voor het voorjaar (speculatie, SportBible/MMA Mania).
 - Reinier de Ridder: laatste gevecht winst op Roman Dolidze (UFC, 2026-08-22). Volgende gevecht nog checken.
