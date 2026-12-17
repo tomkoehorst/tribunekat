@@ -1,0 +1,21 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 22.8,
+      "title": "Dagupdate: Bills"
+    },
+    {
+      "startTime": 119.85,
+      "title": "Dagupdate: Twente"
+    },
+    {
+      "startTime": 201.79,
+      "title": "Afsluiter"
+    }
+  ]
+}

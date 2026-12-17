@@ -55,11 +55,12 @@ Status: 9 competitiegoals volgens de meeste bronnen (één bron: 10); wie de top
 - 2026-12-06: miste twee vroege kansen bij Go Ahead; VI-cijfer 5,5.
 
 ### Blessuregolf tot de winterstop
-Status: vijf spelers langdurig weg: Unnerstall (rug), Thorvaldsen (knie), Van den Belt (lies), Bruns, Kurowski (let op: Kurowski stond volgens ESPN wél in de basis bij AGF, 10 dec), plus Nijstad (knie, terug in het voorjaar volgens de club; De Telegraaf: binnenband, 2-3 maanden). Drommel keept. Trainer verwacht niemand terug voor de winterstop.
+Status: langdurig weg: Unnerstall (rug), Van den Belt (lies), Bruns, Kurowski (let op: Kurowski stond volgens ESPN wél in de basis bij AGF, 10 dec), plus Nijstad (knie, terug in het voorjaar volgens de club; De Telegraaf: binnenband, 2-3 maanden). Drommel keept. Trainer verwacht niemand terug voor de winterstop.
 - 2026-11-29: geen nieuwe blessures gemeld na Freiburg.
 - 2026-12-06: Van Rooij viel geblesseerd uit bij Go Ahead (aard en duur onbekend); Zerrouki klaagt over gebrek aan breedte.
 - 2026-12-08: club meldt officieel (NOS, VI): Weghorst, Van Rooij en Adelgaard tot de winterstop geblesseerd; aard niet gemeld (Van Rooij vermoedelijk lies), terugkeer na nader onderzoek. Daarmee 8 spelers weg. VI: Twente haalt deze winter geen extra spits. Behandeld in de dagupdate van 2026-12-09.
 - 2026-12-10: bij AGF ontbraken o.a. Weghorst, Van Rooij, Adelgaard, Nijstad (negen in totaal); Rots kort behandeld (14') maar speelde door; geen nieuwe blessure gemeld.
+- 2026-12-17: Filip Thorvaldsen (knie, geblesseerd sinds 21 okt in laatste training voor Lincoln) terug in de selectie voor Kairat (NOS-liveblog, Twentefans, Twente Insite); Van den Brom: geen nieuwe blessures, in januari keren meerdere spelers terug. Behandeld in dagupdate 2026-12-17.
 
 ### Europese campagne (Conference League)
 Status: na speeldag 5 12e met 9 punten (doelsaldo +4); zeker van minimaal de tussenronde (NOS; nr. 25 heeft 4 pt). Nr. 8 heeft 10 punten; top 8 direct naar de achtste finales. Laatste duel: thuis tegen Kairat Almaty (24e, 5 pt, -6), do 17 dec 21:00: winst nodig én afhankelijk van anderen. Europees topscorer Weidmann (2 goals, 2 assists, ESPN).
@@ -128,6 +129,7 @@ Status: Alford (arm) langdurig weg; Rousseau (knie) twijfel voor CHI.
 - 2026-12-13: bij GB CB Dee Alford (arm) uitgevallen in 3e kwart; Benford (stinger), Hooker en McGovern kort weg maar teruggekeerd. Rousseau-terugkeer tegen CHI nog onzeker.
 - 2026-12-14: Alford (slot-CB) gebroken onderarm en pols (Jordan Schultz; NBC, CBS, PFR), operatie maandag; volgens de meeste media seizoen voorbij, Alford zelf: 6-8 weken (terugkeer in playoffs denkbaar). Club nog niet officieel bevestigd. Vervanger waarschijnlijk Jordan Hancock (ook genoemd: Igbinosun, Hairston, Couch). Rousseau: maandag nog geen nieuws. Behandeld in dagupdate 2026-12-15.
 - 2026-12-15: Alford officieel op IR (min. 4 duels); DB Te'Cory Couch naar de 53-koppige selectie, CB Reese Taylor naar de oefenselectie, Kader Kohou daar ontslagen (Yahoo, SI, Yardbarker). Athlon: Hancock in de slot. Korte week: dinsdag walkthrough met geschat rapport; Rousseau (knie) LIMITED (CBS, NBC, Heavy); Capaccio (WGR): "good sign"; SI: kan uit voorzorg gespaard worden. Torrence en Bass: geen nieuws. Behandeld in dagupdate 2026-12-16. Eerste echte training woensdag.
+- 2026-12-16: woensdag (eerste echte training) Rousseau opnieuw LIMITED (Buffalo News/Fitzgerald, Yahoo, Rotowire); Rotowire: waarschijnlijk volledige training donderdag nodig om zonder status te spelen. Nieuw: Greg Gaines (kuit) volledig; Keleki Latu (duim) 2e dag DNP. Bears: Coby Bryant (knie) uit IR, limited; Swift en Large volledig; Loveland (knie), Booker (zij), Lewis, Phillips, Trapilo DNP. Behandeld in dagupdate 2026-12-17.
 
 ### Coaching
 (NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11.)
