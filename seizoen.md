@@ -47,6 +47,7 @@ Status: Twente na speelronde 15 met 30 punten op plek 4 volgens ESPN (16 dec: PS
 - 2026-11-08: 2-2 tegen Ajax, gelijkmaker in blessuretijd.
 - 2026-11-29: 0-1 bij NEC; door puntverlies van Ajax en Feyenoord naar plek 2 met 30 punten.
 - 2026-12-06: 3-2 verlies bij Go Ahead Eagles; Twente naar plek 3. Thuisduel met Sparta (12 dec) verplaatst naar 6/7 feb; volgende competitieduel zo 20 dec uit bij Feyenoord (14:30 NL-tijd volgens ESPN).
+- 2026-12-18: Feyenoord 6e (26 pt), zeven Eredivisieduels zonder zege (laatste: 6-5 bij Groningen); Van Bronckhorst stapte op na 11 officiële duels zonder zege (NOS, FCUpdate), assistent Sipke Hulshoff interim tegen Twente (zege in de beker tegen GVVV); Rigaux: Valente geen aanvoerder meer (NOS). Beelen (beenbreuk) weg, Targhalline twijfel. Nog te previewen op 2026-12-19.
 
 ### Weghorst als spits in vorm
 Status: 9 competitiegoals volgens de meeste bronnen (één bron: 10); wie de topscorerslijst leidt is onduidelijk.
@@ -63,19 +64,20 @@ Status: langdurig weg: Unnerstall (rug), Van den Belt (lies), Bruns, Kurowski (l
 - 2026-12-17: Filip Thorvaldsen (knie, geblesseerd sinds 21 okt in laatste training voor Lincoln) terug in de selectie voor Kairat (NOS-liveblog, Twentefans, Twente Insite); Van den Brom: geen nieuwe blessures, in januari keren meerdere spelers terug. Behandeld in dagupdate 2026-12-17.
 
 ### Europese campagne (Conference League)
-Status: na speeldag 5 12e met 9 punten (doelsaldo +4); zeker van minimaal de tussenronde (NOS; nr. 25 heeft 4 pt). Nr. 8 heeft 10 punten; top 8 direct naar de achtste finales. Laatste duel: thuis tegen Kairat Almaty (24e, 5 pt, -6), do 17 dec 21:00: winst nodig én afhankelijk van anderen. Europees topscorer Weidmann (2 goals, 2 assists, ESPN).
-- 2026-10-15 t/m 11-05: 1-0 tegen Thun, 1-4 bij Lincoln Red Imps, 3-1 tegen Pafos.
-- 2026-11-26: 2-1 verlies bij SC Freiburg.
+Status: competitiefase afgesloten als 8e met 12 punten (10-5, +5): DIRECT naar de achtste finales (maart; loting en tegenstander nog niet bekend, datum niet bevestigd). Trabzonspor (7e) en Brighton (6e) ook 12 pt; Nordsjælland, København, Rode Ster en Gent 11. Ajax 17e (9 pt) naar de tussenronde. Gereviewd op 2026-12-18.
+- 2026-10-15 t/m 11-26: 1-0 tegen Thun, 1-4 bij Lincoln Red Imps, 3-1 tegen Pafos, 2-1 verlies bij SC Freiburg.
 - 2026-12-09: preview AGF: AGF 17e in de CL-fase (5 pt: 0-1 Gent, 1-1 Egnatia, 0-0 Braga, 1-4 Brann), 7e in Denemarken (22 pt uit 17), trainer Jakob Poulsen, mist topscorer Janni Serra (knie) en Tingager; gevaarlijkste man Kristian Arnstad. Verwacht bij Twente: Vennegoor of Hesselink in de spits, Rosiak rechtsback. Bookmakers: Twente lichte favoriet.
 - 2026-12-09: persconferentie Randers: Van den Brom "nog nooit vier blessures in één week meegemaakt"; Twente mist negen spelers, ook Ünüvar (Voetbalzone, Twente Insite). Behandeld in dagupdate 2026-12-10.
 - 2026-12-10: 1-0 verlies bij AGF (Emmery 71', jonge invaller, solo na counter langs Lemkin). ESPN: schoten 19-8, op doel 6-2, balbezit 60%; AGF-keeper Hedenstad 6 reddingen. Van den Brom (NOS): "Elke nederlaag is een teleurstelling"; groter probleem: vier basisspelers in een week kwijt. Pröpper: kansen beter uitspelen en afmaken. VI: "Pover FC Twente"; Voetbalzone kopte ten onrechte "moet vrezen voor tussenronde".
 - 2026-12-16: preview Kairat (do 17 dec 21:00, Grolsch Veste, Ziggo Sport 2 en Ziggo Sport Free; scheidsrechter Patrik Kolarić, CRO, volgens Twentefans). Stand na MD5 (ESPN): 8. Craiova 10 (+3), 9. Brann 10, 10. Ajax 9 (+8), 11. Panathinaikos 9 (+4), 12. Twente 9 (+4, 9-5); Trabzonspor en Freiburg 12. VI: Twente zeker van top 24; voor top 8 winst nodig en minstens vier ploegen uit de top 11 moeten punten laten liggen. Kairat 24e (5 pt, -6): Riga 1-1, Panathinaikos 1-5, Atalanta 1-1, Mjällby 1-0, Craiova 0-3; competitie (titel Ordabasy) sinds eind okt voorbij; interim-trainer Zhora Arutyunyan, 5-2-3 (VI/Planting: ruimte achter de flanken); gevaarlijkste man Marc Gual (2 goals, 1 assist); backs Tapalov en Kurgin vertrokken; 13-14 uur lijnvlucht-reis. Verwacht bij Twente: Drommel; Rosiak, Lemkin, Pröpper, Kurowski; Zerrouki, Weidmann; Taha, Rots, Ørjasæter; Van Hesselink. 4 van de 9 Europese goals van nu geblesseerde spelers. DraftKings: Twente ~1,18. Van den Brom verloor met AZ (2018) in Almaty in de EL-voorronde. Ünüvar niet bevestigd als Twente-speler/geblesseerd (eerdere melding vermoedelijk fout).
+- 2026-12-17: 1-0 tegen Kairat (Kurowski 12', kopbal van dichtbij na voorzet Taha). ESPN: schoten 17-8, op doel 6-2, balbezit 68%, Kairat-keeper Anarbekov 5 reddingen; Drommel redde 7' (kopbal Edmilson); VoH kopte 65' van dichtbij naast; Edmilson miste 85' en 88'. Pjaca startte i.p.v. Rots; Thorvaldsen (75') rentree na knieblessure, kans 86'. Twente stond lang 9e; Getafe won 1-2 bij tiental Ajax (Arokodare rood 5'; Bouwman 21'; Risco 83', Romero 87'), daardoor Twente 8e. Precies vier top-11-ploegen lieten punten liggen (Craiova 0-3 vs København, Brann 2-0 bij Gent, Panathinaikos 1-1 Brighton, Ajax). Van den Brom (NOS): enorme opsteker na drie nederlagen op rij; prees Poolse backs Rosiak en Kurowski. VI: Zerrouki en Kurowski uitblinkers, Van den Brom 6; VoetbalPrimeur: Kurowski 7, Drommel 6,5. Kurowski 88' gewisseld (blessure niet bevestigd).
 
 ### Reactie na de bekerexit
 Status: Twente had volgens Tubantia de ambitie om voor het eerst sinds 2011 de beker te winnen, maar ligt er na één duel uit. Spel tegen Fortuna: veel balbezit, te laag tempo, weinig kansen tegen een laag blok.
 - 2026-12-02: 1-0 verlies bij Fortuna Sittard; aanvoerder Pröpper zwaar teleurgesteld.
 - 2026-12-06: 3-2 verlies bij Go Ahead ondanks meer kansen (VI: xG 1,9 tegen 1,0; 18 tegen 13 schoten). Weer een tegengoal in de slotfase (Weijenberg 85'). Van den Brom: "ik kook van woede"; Zerrouki: verdedigen "onacceptabel".
 - 2026-12-10: 1-0 verlies bij AGF: derde nederlaag op rij (volgens verslagen voor het eerst sinds mei 2021), vierde in vijf duels. Zelfde patroon: veel bal (60%), schoten vooral van afstand, 19 voorzetten waarvan 3 aankwamen (ESPN), afgestraft op de counter. VoetbalPrimeur: Van den Brom 5,5.
+- 2026-12-17: reeks doorbroken met 1-0 tegen Kairat, maar weer weinig effectief (17 schoten, 1 goal; VoetbalPrimeur: "had vaker moeten scoren").
 
 ### Clubkoers onder Ten Hag (technisch directeur) en Van den Brom (trainer)
 Status: Ten Hag sinds begin 2026 technisch directeur; Van den Brom trainer met contract tot medio 2027. Mats Rots in de zomer voor een clubrecord verkocht aan Hoffenheim.
@@ -91,14 +93,15 @@ Status: de pass rush is beter (6 sacks bij NE), maar de zone-dekking bleek kwets
 - 2026-12-13: 37 tegenpunten bij GB zonder Rousseau: 420 yds (6,9/play), 0 sacks, volgens één analyse slechts 6 pressures (PFF); GB (slechtste run-offense) liep 138 yds (5,3/carry), Golden 2 TD, Love 3 TD pass + 1 rush; vier TD's op rij toegestaan. Wel cruciale three-and-out (3rd-and-2) in de slotfase. Bills 5-0 dit seizoen bij 30+ tegenpunten.
 
 ### Strijd om de nummer 1 van de AFC
-Status: 11-2, nummer 1 van de AFC, één wedstrijd voor op Denver (10-3); KC 9-4 na verlies bij CIN. Playoffplaats nog niet zeker (CIN en CLE wonnen wk 14). AFC East: magisch getal 1 (NE 7-6). Yahoo: tweestrijd met Denver om de #1 seed, Bills in eigen hand. Resterend: vs CHI (11-2) zo 20 dec 02:20 NL, @ DEN 25 dec (kerst), @ MIA, vs NYJ.
+Status: 11-2, nummer 1 van de AFC, één wedstrijd voor op Denver (10-3); KC 9-4 na verlies bij CIN. Playoffplaats nog niet zeker (CIN en CLE wonnen wk 14). AFC East: magisch getal 1 (NE 7-6). Yahoo: tweestrijd met Denver om de #1 seed, Bills in eigen hand. Resterend: vs CHI (11-2) zo 20 dec 02:20 NL, @ DEN 25 dec (kerst, Netflix), @ MIA, vs NYJ.
 - 2026-12-02: ongeslagen in uitwedstrijden (5-0).
 - 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (Sunday Night Football 13 dec ET = ma 14 dec 02:20 NL-tijd, Lambeau Field, week 14).
 - 2026-12-12: preview GB: Packers 7-5 (NFC #7), slechtste rushing offense (67,9 yds/wedstrijd) en lekke run-D (2x 240+ toegestaan), maar Love + Watson/Golden NFL-meeste 20+ plays (56), D 24 takeaways (gedeeld meeste), McKinney 7 INT, Parsons 3 sacks in 2 duels sinds terugkeer; DC Jonathan Gannon (two-high, vermomde dekking). Lijn BUF -2,5 (DraftKings), FPI ~60% Bills; Prisco (CBS) kiest GB 34-30. Thuisploeg won laatste 9 onderlinge duels; Bills leiden serie 9-5; laatste: BUF 27-17 (okt 2022). Allen in 2018 bij GB: 0-22 verlies, 2 INT. Volgende: vs Chicago (za 19 dec 20:20 ET = zo 20 dec 02:20 NL, Highmark Stadium; tv-zender CBS/NBC onduidelijk).
 - 2026-12-13: 40-37 winst bij GB (SNF) na 13-30 in het 3e kwart: vijf TD-drives op rij; GB-winkans piekte ~92% (ESPN). Keerpunt: LaFleur liet bij 4th-and-11 op de BUF-41 rookie Smack 59 yds trappen (kort); LaFleur: "a bad decision", "We just didn't finish." GB had 80 thuisduels op rij gewonnen bij 17+ voorsprong (laatste verlies 2003). Gereviewd in inhaalaflevering 2026-12-14.
+- 2026-12-18: preview CHI (za 19 dec 20:20 ET = zo 02:20 NL, Highmark, CBS; rond vriespunt, windstoten ~26 km/u; rode helmen). Bills winnen AFC East bij winst/gelijk of NE-verlies; 12-2-start pas 4 keer (laatst 1991). Bears 11-2, 8 zeges op rij (langst sinds 2005), 8-0 sinds Williams terug van hamstring; Williams 2528 yds, 17 TD, 7 INT; Odunze 852 yds; Swift 11 rush-TD; 27,5 ptn/wedstrijd. HC Ben Johnson: "I see a little bit of us"; DC Dennis Allen blitzt veel (~40% eerder, NGS), sinds Simmons-ruil (wk 8) op 3 na meeste pressures; Simmons 6 sacks; beste 3rd-down-D (Buffalo Rumblings). Bills 6-2 in one-score games. Lijn BUF -3 (open -3,5), totaal 56,5 (open 51,5) DraftKings; ESPN-predictor 60% Bills. Laatste duel 35-13 BUF (dec 2022); serie Bears 8-6. Marino (via Athlon): zwaarste resterende test.
 
 ### Het loopspel van James Cook
-Status: Cook is het werkpaard van de aanval.
+Status: Cook is het werkpaard van de aanval (seizoen 1326 yds, 13 rush-TD volgens ESPN). Eén rush-TD tegen CHI = alleen recordhouder (13 duels op rij).
 - 2026-11-26: 32 carries, 117 yards en de enige touchdown tegen KC.
 - 2026-12-06: 15 carries, 53 yards, 1 TD bij NE; rush success rate RB's 29,4% (op één na laagste van het seizoen, NGS); Buffalo Rumblings: aanval "voorspelbaar".
 - 2026-12-12: seizoen 256 carries, 1230 yds, 12 TD (2e NFL achter Gibbs); Bills 147,6 rushing yds/wedstrijd (2e NFL). LaFleur waarschuwt voor het Bills-loopspel.
@@ -120,19 +123,15 @@ Status: beslissende kicks, maar twee gemiste extra punten bij GB (zorgpunt richt
 
 ### Blessures
 Status: Alford (arm) langdurig weg; Rousseau (knie) twijfel voor CHI.
-- 2026-12-02: volgens Yahoo Sports trainden alle 53 selectiespelers mee (Benford dus weer terug).
-- 2026-12-06: Rousseau knieprobleem (zelf: klein; questionable wk 14); Bernard en Anderson vielen uit maar keerden terug. Keon Coleman inactief om disciplinaire redenen, speelt volgens Buffalo News weer in Green Bay.
-- 2026-12-08: Torrence (RG) in walking boot (enkel, sinds november; status Green Bay onbekend); Rousseau (12 sacks, 2e in de NFL) knie nog onderzocht; Brady bevestigt dat Coleman tegen Green Bay speelt.
-- 2026-12-09: injury report woensdag: Rousseau DNP (knie); Brady: "made it through fine", "maintenance", dag tot dag (Yahoo, Buffalo Rumblings). Dawkins DNP (persoonlijk), T.J. Sanders volledig. Torrence: geen status gevonden. GB: Micah Parsons limited (terug van gescheurde kruisband; GB-statussen geschat na walkthrough). Behandeld in dagupdate 2026-12-10.
-- 2026-12-10: Rousseau donderdag weer DNP, enige Bill afwezig; Dawkins terug; T.J. Sanders (schouder) op het rapport. Athlon: geen zekerheid voor zondag; A to Z Sports: goede kans dat hij speelt. GB: Van Ness DNP woensdag. Behandeld in dagupdate 2026-12-11.
-- 2026-12-11: Rousseau (knie) OUT tegen GB, reist niet mee; Brady hoopt op terugkeer tegen Chicago. Enige Bill met status; Sanders, Dawkins, Oliver, Brown, Coleman beschikbaar. Vervanger waarschijnlijk rookie T.J. Parker. GB: Skyy Moore en Collin Oliver out; Jacobs, Banks, Rhyan, Ford, Monk questionable; Parsons, Van Ness, Watson, Golden spelen. Torrence-enkel niet bevestigd. Behandeld in preview 2026-12-12.
+- 2026-12-02 t/m 12-11 (samengevat): Rousseau (knie, opgelopen bij NE) eerst klein genoemd, daarna DNP en OUT tegen GB (bleef thuis); Coleman na disciplinaire straf terug; Torrence (enkel, walking boot) status nooit bevestigd; Dawkins en T.J. Sanders kort op het rapport.
 - 2026-12-13: bij GB CB Dee Alford (arm) uitgevallen in 3e kwart; Benford (stinger), Hooker en McGovern kort weg maar teruggekeerd. Rousseau-terugkeer tegen CHI nog onzeker.
 - 2026-12-14: Alford (slot-CB) gebroken onderarm en pols (Jordan Schultz; NBC, CBS, PFR), operatie maandag; volgens de meeste media seizoen voorbij, Alford zelf: 6-8 weken (terugkeer in playoffs denkbaar). Club nog niet officieel bevestigd. Vervanger waarschijnlijk Jordan Hancock (ook genoemd: Igbinosun, Hairston, Couch). Rousseau: maandag nog geen nieuws. Behandeld in dagupdate 2026-12-15.
 - 2026-12-15: Alford officieel op IR (min. 4 duels); DB Te'Cory Couch naar de 53-koppige selectie, CB Reese Taylor naar de oefenselectie, Kader Kohou daar ontslagen (Yahoo, SI, Yardbarker). Athlon: Hancock in de slot. Korte week: dinsdag walkthrough met geschat rapport; Rousseau (knie) LIMITED (CBS, NBC, Heavy); Capaccio (WGR): "good sign"; SI: kan uit voorzorg gespaard worden. Torrence en Bass: geen nieuws. Behandeld in dagupdate 2026-12-16. Eerste echte training woensdag.
 - 2026-12-16: woensdag (eerste echte training) Rousseau opnieuw LIMITED (Buffalo News/Fitzgerald, Yahoo, Rotowire); Rotowire: waarschijnlijk volledige training donderdag nodig om zonder status te spelen. Nieuw: Greg Gaines (kuit) volledig; Keleki Latu (duim) 2e dag DNP. Bears: Coby Bryant (knie) uit IR, limited; Swift en Large volledig; Loveland (knie), Booker (zij), Lewis, Phillips, Trapilo DNP. Behandeld in dagupdate 2026-12-17.
+- 2026-12-17/18: eindrapport CHI: Rousseau (knie) QUESTIONABLE na drie dagen limited (Yahoo, SI; mogelijk beperkte rol); Latu (duim) OUT; Gaines speelt; DJ Moore donderdag limited, daarna zonder status. Bears: Loveland, Cam Lewis, Clark Phillips, Trapilo OUT; Booker questionable; Coby Bryant waarschijnlijk niet. Behandeld in preview 2026-12-18.
 
 ### Coaching
-(NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11.)
+(NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11. 2026-12-17: 49ers 13-1 na 31-21 bij LAC (TNF), Purdy MVP-leider volgens ESPN; Trevor Lawrence in concussion protocol (Yahoo). Behandeld in dagupdate 2026-12-18.)
 Status: Joe Brady is sinds 27 jan 2026 head coach (opvolger van McDermott), Pete Carmichael Jr. OC. Onder vuur na de 4th-and-goal-keuze bij NE (NBC Sports Boston: "incredibly stupid"; Yahoo-analytics: verdedigbaar).
 
 ## Schaatsen – lopende thema's
@@ -156,6 +155,7 @@ Status: wereldbeker pauzeert tot eind januari (WC5 Salt Lake City 29–31 jan, W
 ## Vechtsport – lopende thema's
 Volgt sinds 2026-12-12: grote bokspartijen, UFC met Nederlanders en Paddy Pimblett.
 - Fury – Joshua (2026-12-11, Cardiff, ~74.000 toeschouwers): Joshua wint op meerderheidsbeslissing (116-112, 116-112, 114-114 Michael Alexander), vacante WBA super-titel; geen knockdowns; veel clinchen (vooral Fury), uitgefloten. CompuBox: rake stoten 158-90, jabs 71-32. Joshua 31-4, Fury 36-3-1. Joshua: Fury moet niet stoppen. Gereviewd op 2026-12-13. Volgende stappen beiden nog onbekend (Fury had vóór het gevecht gezegd begin 2027 weer te vechten). Nasleep (dagupdate 2026-12-14): Hearn wil dat jurylid Alexander nooit meer jureert (The Ring); Haye: "disgusting"; gebroken kaak bij Joshua vermoed (niet bevestigd); Fury's manager roept op tot stoppen (Yahoo); geen rematch-clausule (Sky). Geen grote bokspartij gevonden rond 26 dec–2 jan (check 16 dec). Volgende grote: Dubois (WBO) – Joseph Parker, za 30 jan 2027, Co-op Live Manchester (Queensberry, BoxRec): aftellen-hoofdstuk rond 16 jan; UFC kerstpauze tot half januari. Update (dagupdate 2026-12-15): geen gebroken kaak bij Joshua, geen röntgenfoto nodig (Sky Sports News, ESPN-bronnen; Hearn had zich vergist). WBA wijst Murat Gassiev (33, RUS, WBA 'regular', won dec 2025 van Pulev in Dubai) aan als verplichte uitdager: 45 dagen onderhandelen, gevecht binnen 9 maanden, anders dreigt titelverlies. Hearn: "a fight that doesn't really make sense"; ook Dubois en Hrgovic genoemd; Warren: Fury hoeft niet meer, rematch niet uitgesloten.
+- Joshua volgende stap (dagupdate 2026-12-18): Hearn noemt opties incl. trilogie tegen Usyk (Bloody Elbow, Max Boxing); Gassiev (verplicht WBA): 45 dagen onderhandelen, anders purse bid (65/35); Usyk nog zonder tegenstander/datum.
 - Damian Pinas (geboren in Suriname, ESPN-vlag Aruba; nationaliteit Nederlands niet bevestigd): won 12 dec bij UFC 335 met KO in ronde 1 van Ewert (4e finish in 2026). Checken of hij als Nederlander telt.
 - Paddy Pimblett: geen gevecht geboekt. Hij verwacht niet meer in 2026 te vechten; Topuria wordt genoemd voor het voorjaar (speculatie, SportBible/MMA Mania).
 - Reinier de Ridder: laatste gevecht winst op Roman Dolidze (UFC, 2026-08-22). Volgende gevecht nog checken.
@@ -196,6 +196,7 @@ FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madoua
 - 2026-12-03: transfers behandeld in aflevering 2.
 - 2026-12-08/09: Maximilian Schachmann verliet na twee dagen het trainingskamp van XEFI zonder getekend contract; volgens WielerFlits (via Eurosport.de, CyclingFlash) op weg naar Netcompany INEOS als vervanger van Tejada; nog niet officieel. Behandeld in dagupdate 2026-12-10.
 - 2026-12-11/12: Schachmann nog steeds niet officieel (WielerFlits: akkoord; Eurosport.de: "vor Unterschrift"). Behandeld in dagupdate 2026-12-12.
+- 2026-12-15/17: Schachmann en Jasha Sütterlin trainen al mee met Netcompany INEOS (Radsport-News, Radsportaktuell, Feltet), nog steeds niet officieel. Groupama-FDJ United rijdt in 2027 in overwegend wit Kalas-tenue (WielerFlits, Wielerrevue). Behandeld in dagupdate 2026-12-18.
 - 2026-11-27: Harold Tejada (XDS Astana) voorlopig geschorst door de ITA wegens onverklaarde afwijkingen in zijn biologisch paspoort; hij ontkent het in zijn verklaring niet en zwijgt verder tijdens het onderzoek. Netcompany INEOS en Tejada ontbonden het contract voor 2027. Nog geen straf. Behandeld in dagupdate 2026-12-09.
 
 ### Picnic PostNL zonder WorldTour-licentie
@@ -215,6 +216,7 @@ Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwe
 - 2026-12-02 Fortuna Sittard – Twente 1-0 (KNVB Beker, 2e ronde; Descotte 68') – uitgeschakeld
 - 2026-12-06 Go Ahead Eagles – Twente 3-2 (Eredivisie; Edvardsen 37', Zerrouki ~62', Suray 64', Pjaca 67', Weijenberg 85'; staking door vuurwerk)
 - 2026-12-10 AGF – Twente 1-0 (Conference League speeldag 5; Emmery 71'). Twente 12e met 9 pt.
+- 2026-12-17 Twente – Kairat Almaty 1-0 (Conference League speeldag 6; Kurowski 12'). Twente 8e met 12 pt: direct naar de achtste finales.
 
 ### Buffalo Bills (stand 11-2)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W

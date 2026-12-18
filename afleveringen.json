@@ -1,1182 +1,1270 @@
 [
- {
-  "bestand": "2026-12-17-ochtend.mp3",
-  "titel": "Do 17 dec – Dagupdate: Rousseau en het blessurerapport, Thorvaldsen bij Twente",
-  "omschrijving": "Hoe staat het met de knie van Greg Rousseau na de eerste echte training, en wie ontbreekt er bij Chicago? Plus een terugkeerder bij Twente op de avond tegen Kairat Almaty.",
-  "datum": "2026-12-17T05:50:00+01:00",
-  "links": [
-   {
-    "titel": "Rotowire – Greg Rousseau: Still limited at practice Wednesday",
-    "url": "https://www.rotowire.com/football/headlines/greg-rousseau-injury-still-limited-at-practice-wednesday-653612"
-   },
-   {
-    "titel": "Yahoo Sports – Greg Rousseau limited again on Wednesday injury report",
-    "url": "https://sports.yahoo.com/nfl/articles/greg-rousseau-limited-again-wednesday-212030477.html"
-   },
-   {
-    "titel": "Yahoo Sports – Bills add another defensive lineman to injury report ahead of Bears game",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-add-another-defensive-lineman-221847345.html"
-   },
-   {
-    "titel": "Bleacher Nation – Buffalo Bills Week 15 Injury Report",
-    "url": "https://www.bleachernation.com/bears/2026/12/16/bills-injury-report/"
-   },
-   {
-    "titel": "Heavy – Bills receive promising injury news on Greg Rousseau",
-    "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-receive-promising-greg-rousseau/"
-   },
-   {
-    "titel": "Buffalo Rumblings – Bills, Bears each add a defender to Wednesday's injury report",
-    "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147860/bills-bears-each-add-a-defender-to-wednesdays-injury-report"
-   },
-   {
-    "titel": "Yahoo Sports – Bears-Bills Wednesday injury report: latest on Coby Bryant's return",
-    "url": "https://sports.yahoo.com/nfl/articles/bears-bills-wednesday-injury-report-204418845.html"
-   },
-   {
-    "titel": "SI – Bears injury updates from Wednesday practice report",
-    "url": "https://www.si.com/nfl/bears/onsi/colston-loveland-d-andre-swift-bears-injury-updates-wednesday-practice-report"
-   },
-   {
-    "titel": "NOS – Liveblog Ajax–Getafe en FC Twente–Kairat",
-    "url": "https://nos.nl/artikel/2644186-berghuis-ter-stegen-en-drietal-terug-bij-ajax-voor-getafe-edvardsen-ontbreekt"
-   },
-   {
-    "titel": "Twentefans – Filip Thorvaldsen weer inzetbaar in cruciaal duel met Kairat",
-    "url": "https://www.twentefans.nl/filip-thorvaldsen-weer-inzetbaar-in-cruciaal-duel-met-kairat/"
-   },
-   {
-    "titel": "Twente Insite – Eindelijk goed nieuws uit ziekenboeg: Thorvaldsen keert terug",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/eindelijk-goed-nieuws-uit-ziekenboeg-fc-twente-aanvaller-keert-terug"
-   },
-   {
-    "titel": "Twente Insite – FC Twente mist acht spelers in cruciaal duel tegen Kairat Almaty",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-acht-spelers-in-cruciaal-duel-tegen-kairat-almaty"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-16-ochtend.mp3",
-  "titel": "Wo 16 dec – Dagupdate: Alford en Rousseau, United, Picnic PostNL · Preview: Twente tegen Kairat Almaty",
-  "omschrijving": "Wat betekent de knie van Rousseau voor zaterdag, hoe gaat United de week in, en hoe lang moet Picnic PostNL wachten? Daarna de vooruitblik op Twente tegen Kairat: kan een gehavend Twente nog bij de eerste acht van de Conference League komen?",
-  "datum": "2026-12-16T05:58:00+01:00",
-  "links": [
-   {
-    "titel": "Yahoo Sports – Bills make 4 roster moves after cornerback breaks wrist, forearm",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-4-roster-moves-cornerback-173130682.html"
-   },
-   {
-    "titel": "SI – Bills place Dee Alford on IR, add cornerback with ties to Jim Leonhard",
-    "url": "https://www.si.com/nfl/bills/onsi/bills-place-dee-alford-ir-add-cornerback-ties-jim-leonhard-moves"
-   },
-   {
-    "titel": "Yardbarker – Bills place CB Dee Alford on injured reserve, sign Te'Cory Couch",
-    "url": "https://www.yardbarker.com/nfl/articles/bills_place_cb_dee_alford_on_injured_reserve_sign_tecory_couch/s1_17668_44716408"
-   },
-   {
-    "titel": "Athlon – Bills make secondary move after Dee Alford injury",
-    "url": "https://athlonsports.com/nfl/buffalo-bills/bills-make-secondary-move-after-dee-alford-injury-vs-packers"
-   },
-   {
-    "titel": "CBS Sports – Bills' Greg Rousseau: Limited in Tuesday's walkthrough",
-    "url": "https://www.cbssports.com/fantasy/football/news/bills-greg-rousseau-limited-in-tuesdays-walkthrough/"
-   },
-   {
-    "titel": "NBC Sports – Greg Rousseau (knee) returns to practice",
-    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
-   },
-   {
-    "titel": "Heavy – Bills get encouraging injury news on star player before Bears game",
-    "url": "https://heavy.com/sports/nfl/buffalo-bills/encouraging-injury-news-greg-rousseau"
-   },
-   {
-    "titel": "SI – Bills' disappearing pass rush gets positive injury news",
-    "url": "https://www.si.com/nfl/bills/onsi/injuries-week-15-bills-disappearing-pass-rush-gets-positive-news-at-tuesday-practice"
-   },
-   {
-    "titel": "ESPN – Pochettino considering double training sessions",
-    "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united"
-   },
-   {
-    "titel": "Goal – Man Utd leave door open to Lisandro Martínez January exit",
-    "url": "https://www.goal.com/en-us/news/man-utd-leave-door-open-lisandro-martinez-january-exit-contract-extension-stalls/blt4276cc8a21c26130"
-   },
-   {
-    "titel": "Yahoo – Cunha, De Ligt, Martínez: Man Utd injury updates",
-    "url": "https://sports.yahoo.com/soccer/articles/cunha-ligt-mart-nez-man-135514742.html"
-   },
-   {
-    "titel": "WielerFlits – Picnic PostNL en UCI moeten wellicht tot eind januari wachten op uitspraak CAS",
-    "url": "https://www.wielerflits.nl/nieuws/picnic-postnl-en-uci-moeten-wellicht-tot-eind-januari-wachten-op-uitspraak-cas/"
-   },
-   {
-    "titel": "CyclingFlash – Picnic PostNL and UCI may wait until late January for CAS ruling",
-    "url": "https://cyclingflash.com/news/picnic-postnl-and-uci-may-wait-until-late-january-for-cas-ruling"
-   },
-   {
-    "titel": "VI – Zo kan FC Twente de play-offs van de Conference League nog ontlopen",
-    "url": "https://www.vi.nl/nieuws/zo-kan-fc-twente-de-play-offs-van-de-conference-league-nog-ontlopen"
-   },
-   {
-    "titel": "FC Twente – Donderdag strijden voor plek bij eerste acht",
-    "url": "https://fctwente.nl/nieuws/nieuwsbrief-donderdag-strijden-voor-plek-bij-eerste-acht"
-   },
-   {
-    "titel": "Twentefans – FC Twente gewezen op zwakte bij Kairat: 'Er liggen flinke ruimtes'",
-    "url": "https://www.twentefans.nl/fc-twente-gewezen-op-zwakte-bij-kairat-er-liggen-flinke-ruimtes/"
-   },
-   {
-    "titel": "Twentefans – FC Twente kent arbiter voor duel met Kairat",
-    "url": "https://www.twentefans.nl/fc-twente-kent-arbiter-voor-duel-met-kairat-onder-vuur-in-eigen-land/"
-   },
-   {
-    "titel": "Twente Insite – Grote problemen bij Kairat Almaty",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/grote-problemen-bij-kairat-almaty-spits-geblesseerd-europese-matchwinner-vertrokken"
-   },
-   {
-    "titel": "Twente Insite – Kairat Almaty bezorgde Van den Brom Europees trauma",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/kairat-almaty-bezorgde-van-den-brom-europees-trauma-nu-lonkt-revanche"
-   },
-   {
-    "titel": "NOS – Twente mist geblesseerde Adelgaard, Weghorst en Van Rooij in restant 2026",
-    "url": "https://nos.nl/artikel/2642886-twente-mist-geblesseerde-adelgaard-weghorst-en-van-rooij-in-restant-2026"
-   },
-   {
-    "titel": "Ziggo – FC Twente – Kairat Almaty",
-    "url": "https://www.ziggo.nl/entertainment/sport/voetbal/conference-league/fc-twente-kairat-almaty-17-12-2026"
-   },
-   {
-    "titel": "Sports Mole – Preview: FC Twente vs Kairat",
-    "url": "https://www.sportsmole.co.uk/football/fc-twente/europa-conference-league/preview/fc-twente-vs-kairat-prediction-team-news-lineups_611268.html"
-   },
-   {
-    "titel": "Prosports.kz – Kairat bepaalt reisplan naar Twente",
-    "url": "https://prosports.kz/news/761105-kairat-opredelilsya-s-planom-poezdki-na-match-s-tvente-v-lige-konferentsii"
-   },
-   {
-    "titel": "ESPN – FC Twente vs Kairat Almaty",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401915624"
-   },
-   {
-    "titel": "ESPN – Conference League stand",
-    "url": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-15-ochtend.mp3",
-  "titel": "Di 15 dec – Dagupdate: blessure Dee Alford, Joshua en de WBA",
-  "omschrijving": "Hoe lang moeten de Bills het zonder hun slot-cornerback doen, en wie vult het gat tegen Chicago? Plus het verhaal van de kaak van Anthony Joshua en de verplichte uitdager die de WBA voor hem heeft aangewezen.",
-  "datum": "2026-12-15T05:50:00+01:00",
-  "links": [
-   {
-    "titel": "NBC Sports – Dee Alford (forearm) likely done for season",
-    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/dee-alford-forearm-likely-done-for-season"
-   },
-   {
-    "titel": "CBS Sports – Bills' Dee Alford: Set for surgery, season likely over",
-    "url": "https://www.cbssports.com/fantasy/football/news/bills-dee-alford-set-for-surgery-season-likely-over/"
-   },
-   {
-    "titel": "Pro Football Rumors – Bills CB Dee Alford to undergo surgery on fractured forearm, wrist",
-    "url": "https://www.profootballrumors.com/2026/12/bills-cb-dee-alford-to-undergo-surgery-on-fractured-forearm-wrist"
-   },
-   {
-    "titel": "Athlon – Bills face slot decision after Dee Alford injury",
-    "url": "https://athlonsports.com/nfl/buffalo-bills/buffalo-bills-slot-cornerback-dee-alford-injury-green-bay-packers"
-   },
-   {
-    "titel": "A to Z Sports – Bills' Sunday night win came at a real injury cost",
-    "url": "https://atozsports.com/nfl/buffalo-bills-news/bills-defensive-back-dee-alford-out-for-season-broken-forearm/"
-   },
-   {
-    "titel": "Sky Sports – Anthony Joshua injury update issued following fears of jaw break",
-    "url": "https://www.skysports.com/boxing/news/13623399/anthony-joshua-injury-update-issued-following-fears-of-jaw-break-in-tyson-fury-fight"
-   },
-   {
-    "titel": "ESPN – Sources: Anthony Joshua cleared of injury, broken jaw",
-    "url": "https://www.espn.com.au/boxing/story/_/id/50780749/anthony-joshua-tyson-fury-broken-jaw"
-   },
-   {
-    "titel": "Boxing 247 – Joshua must decide between Gassiev and bigger heavyweight fights",
-    "url": "https://www.boxing247.com/boxing-news/anthony-joshua-must-decide-between-murat-gassiev-and-bigger-heavyweight-fights/311824"
-   },
-   {
-    "titel": "Bloody Elbow – Anthony Joshua's next opponent speaks out",
-    "url": "https://bloodyelbow.com/2026/12/13/anthony-joshuas-next-opponent-speaks-out-ahead-of-mandatory-title-fight/"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-14-review-2.mp3",
-  "titel": "Ma 14 dec – Review: Bills in Green Bay",
-  "omschrijving": "Hoe verliep de zondagavond op Lambeau Field, en wat zegt die avond over Josh Allen, de pass rush zonder Rousseau en de strijd om de eerste plek in de AFC? Plus een rekensom richting de Bears en kerst in Denver.",
-  "datum": "2026-12-14T08:05:00+01:00",
-  "links": [
-   {
-    "titel": "ESPN/AP – Josh Allen, Bills overcome 17-point deficit to beat Packers",
-    "url": "http://www.espn.com/nfl/recap?gameId=401873122"
-   },
-   {
-    "titel": "ESPN – Bills hold No. 1 seed in AFC after comeback win over Packers",
-    "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love"
-   },
-   {
-    "titel": "Yahoo Sports – Bills at Packers, Week 14 analysis: Josh Allen is back",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-packers-week-14-analysis-062350709.html"
-   },
-   {
-    "titel": "Yahoo Sports – Matt LaFleur regrets kicking long field goal",
-    "url": "https://sports.yahoo.com/nfl/breaking-news/article/matt-lafleur-regrets-kicking-long-field-goal-a-miss-that-sparked-the-bills-comeback-win-over-the-packers-its-a-bad-decision-061508884.html"
-   },
-   {
-    "titel": "NBC Sports – Matt LaFleur: I wish we would have punted the football",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football"
-   },
-   {
-    "titel": "Sports Illustrated – Superman Returns: Josh Allen shakes off slump",
-    "url": "https://www.si.com/nfl/superman-josh-allen-shakes-off-slump-bills-steal-win-packers"
-   },
-   {
-    "titel": "CBS Sports – Packers vs. Bills final score, takeaways",
-    "url": "https://www.cbssports.com/nfl/news/packers-vs-bills-live-updates-score-highlights/live/"
-   },
-   {
-    "titel": "Fox Sports – Bills vs. Packers highlights",
-    "url": "https://www.foxsports.com/live-blog/nfl/bills-vs-packers-live-updates-score"
-   },
-   {
-    "titel": "A to Z Sports – 7 winners and 5 losers from Bills' comeback against Packers",
-    "url": "https://atozsports.com/nfl/buffalo-bills-news/winners-losers-bills-packers-josh-allen-james-cook-dj-moore-keon-coleman/"
-   },
-   {
-    "titel": "Yahoo Sports – AFC standings: what Bills' win means for Broncos, Chiefs",
-    "url": "https://sports.yahoo.com/nfl/articles/afc-standings-bills-win-over-051013178.html"
-   },
-   {
-    "titel": "Heavy – Bills' Week 15 path to clinching the AFC East",
-    "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-week-15-clinching-afc-east/"
-   },
-   {
-    "titel": "ESPN – Play-by-play Bills at Packers",
-    "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873122"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-14-ochtend.mp3",
-  "titel": "Ma 14 dec – Review: World Cup schaatsen Stavanger dag 3, United bij Crystal Palace · Dagupdate: nasleep Fury tegen Joshua · Seizoensthema",
-  "omschrijving": "Wie pakte op de slotdag in Stavanger het directe WK-ticket op de vijfhonderd meter, en hoe verging het United bij de hekkensluiter? Plus de nasleep van Cardiff, het seizoensthema over de Nederlandse schaatsmannen en de speler van de week; de Bills volgen rond acht uur in een aparte aflevering.",
-  "datum": "2026-12-14T06:00:00+01:00",
-  "links": [
-   {
-    "titel": "NOS – Kok haalt uit op 500 meter, voor het eerst dit WB-seizoen geen volledig Nederlands podium",
-    "url": "https://nos.nl/artikel/2643642-kok-haalt-uit-op-500-meter-voor-het-eerst-dit-wb-seizoen-geen-volledig-nederlands-podium"
-   },
-   {
-    "titel": "Mee met Oranje – Femke Kok wint drie keer op rij en moet door één punt alsnog naar het NK",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/femke-kok-angel-daleman-wk-ticket-500-meter-stavanger/"
-   },
-   {
-    "titel": "Mee met Oranje – Schulting slaat zonder Kok en Daleman toe op nieuw olympisch onderdeel",
-    "url": "https://meemetoranje.nl/schaatsen/nieuws/suzanne-schulting-fledderus-grevelt-goud-teamsprint-stavanger"
-   },
-   {
-    "titel": "Mee met Oranje – Nederlander klopt wereldrecordhouder Jílek na bizarre ontknoping",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/jorian-ten-cate-metodej-jilek-goud-massastart-stavanger/"
-   },
-   {
-    "titel": "Mee met Oranje – Groenewoud voorkomt vierde goud voor Wiklund",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/marijke-groenewoud-ongeslagen-massastart-afvalkoers-stavanger/"
-   },
-   {
-    "titel": "Mee met Oranje – Schaatsmannen teruggeworpen naar 1987",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/nederlandse-schaatsmannen-negatief-record-1987-jordan-stolz-stavanger/"
-   },
-   {
-    "titel": "Nieuws.nl – Kok wint 500 meter, Daleman naar WK afstanden",
-    "url": "https://nieuws.nl/sport/kok-wint-500-meter-daleman-pakt-ticket-voor-wk-afstanden"
-   },
-   {
-    "titel": "ESPN – Man United crisis deepens further at Crystal Palace",
-    "url": "http://www.espn.com/soccer/report/_/gameId/401879207"
-   },
-   {
-    "titel": "Sky Sports – Crystal Palace vs Man Utd: verslag",
-    "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win"
-   },
-   {
-    "titel": "ESPN – If Man United keep defending this way, relegation is certain",
-    "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis"
-   },
-   {
-    "titel": "manutd.com – Pochettino's press conference after Crystal Palace",
-    "url": "https://www.manutd.com/en/news/mauricio-pochettino-press-conference-after-crystal-palace-13-dec-2026"
-   },
-   {
-    "titel": "Crystal Palace – Frank hails 'incredible' feeling after United win",
-    "url": "https://www.cpfc.co.uk/news/homepage-hero-article/frank-hails-incredible-feeling-after-united-win/"
-   },
-   {
-    "titel": "The Analyst – Crystal Palace vs Manchester United stats",
-    "url": "https://theanalyst.com/articles/crystal-palace-vs-manchester-united-stats-premier-league-12-2026"
-   },
-   {
-    "titel": "SI – Man Utd player ratings vs Crystal Palace",
-    "url": "https://www.si.com/soccer/man-utd-player-ratings-vs-crystal-palace-egregious-defending-red-devils-relegation-zone-12-13-26"
-   },
-   {
-    "titel": "The Ring – Hearn over de jurering van Fury–Joshua",
-    "url": "https://www.ringmagazine.com/news/1AA8KhaxPjOiOHvAXLQLtm"
-   },
-   {
-    "titel": "Yahoo Sports – Fury's longtime manager calls on him to retire",
-    "url": "https://sports.yahoo.com/boxing/article/tyson-furys-longtime-manager-calls-on-him-to-retire-after-ugly-anthony-joshua-loss-age-is-catching-up-173819075.html"
-   },
-   {
-    "titel": "Sky Sports – No rematch clause for Fury vs Joshua",
-    "url": "https://www.skysports.com/boxing/news/13594843/fury-vs-joshua-no-rematch-clause-for-tyson-fury-vs-anthony-joshua-super-fight-end-this-guy-and-on-we-go"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-13-ochtend.mp3",
-  "titel": "Zo 13 dec – Review: World Cup schaatsen Stavanger dag 2, Fury tegen Joshua · Dagupdate",
-  "omschrijving": "Wie was er de baas op de duizend, de drieduizend en de vijfduizend meter in Stavanger, en hoe verging het Ghiotto en Daleman? Daarna het lang verwachte zwaargewichtgevecht in Cardiff: wat vertellen de cijfers, en wat nu?",
-  "datum": "2026-12-13T05:50:00+01:00",
-  "links": [
-   {
-    "titel": "NOS – Wiklund wint voor het eerst op 1.000 meter, Daleman komt net tekort in Stavanger",
-    "url": "https://nos.nl/artikel/2643489-wiklund-wint-voor-het-eerst-op-1-000-meter-daleman-komt-net-tekort-in-stavanger"
-   },
-   {
-    "titel": "NOS – Nuis pakt 99ste wereldbekermedaille, bietensap 'nekt' Bosker op vijf kilometer",
-    "url": "https://nos.nl/artikel/2643496-nuis-pakt-99ste-wereldbekermedaille-bietensap-nekt-bosker-op-vijf-kilometer"
-   },
-   {
-    "titel": "NOS – Na mentale inzinking flikt 37-jarige Nuis het weer",
-    "url": "https://nos.nl/artikel/2643536-na-mentale-inzinking-flikt-37-jarige-nuis-het-weer-hij-is-een-echte-kampioen"
-   },
-   {
-    "titel": "Eurosport – Wiklund schrijft geschiedenis, Groenewoud en Beune op podium 3000 meter",
-    "url": "https://www.eurosport.nl/schaatsen/stavanger/2026-2027/wereldbeker-stavanger-2026-ragne-wiklund-schrijft-geschiedenis-in-stavanger-marijke-groenewoud-en-joy-beune-mee-op-het-podium-op-3000-meter_sto23364026/story.shtml"
-   },
-   {
-    "titel": "Mee met Oranje – Daleman heeft eerste WK-ticket op zak",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/angel-daleman-wk-ticket-1000-meter-stavanger-femke-kok/"
-   },
-   {
-    "titel": "Mee met Oranje – Nederlandse schaatsmannen moeten dieptepunt uit 1987 afwenden",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/nederlandse-schaatsmannen-negatief-record-5000-meter-stavanger/"
-   },
-   {
-    "titel": "Nieuws.nl – Eitrem wint 5000 meter in baanrecord",
-    "url": "https://nieuws.nl/sport/schaatser-eitrem-wint-voor-eigen-publiek-5000-meter-in-baanrecord"
-   },
-   {
-    "titel": "Schaatsgekkies – Programma World Cup 4 Stavanger",
-    "url": "https://schaatsgekkies.nl/2026/12/11/programma-schaatsen-wereldbeker-world-cup-4-wereldbeker-schaatsen-stavanger-noorwegen/"
-   },
-   {
-    "titel": "ESPN – Joshua defeats Fury to settle rivalry, but fans left unimpressed",
-    "url": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing"
-   },
-   {
-    "titel": "ESPN – For Anthony Joshua, the long wait to fight Tyson Fury was worth it",
-    "url": "https://www.espn.com/boxing/story/_/id/50757601/anthony-joshua-tyson-fury-cardiff-boxing-worth-it"
-   },
-   {
-    "titel": "Yahoo Sports – Joshua wins dreadful fight over Fury",
-    "url": "https://sports.yahoo.com/boxing/live/tyson-fury-vs-anthony-joshua-live-results-round-by-round-updates-ring-walks-for-todays-netflix-fight-140000082.html"
-   },
-   {
-    "titel": "Forbes – Joshua outclassed Fury, ignore the terrible scorecard",
-    "url": "https://www.forbes.com/sites/brianmazique/2026/12/11/anthony-joshua-outclassed-tyson-fury-ignore-the-terrible-scorecard-and-the-casuals/"
-   },
-   {
-    "titel": "Sporting Life – Post-fight analysis Fury vs Joshua",
-    "url": "https://www.sportinglife.com/boxing/news/tyson-fury-vs-anthony-joshua-post-fight-analysis-after-aj-wins-netflix-snoozefest/236004"
-   },
-   {
-    "titel": "Max Boxing – Joshua wins majority decision",
-    "url": "https://www.maxboxing.com/news/fury-v-joshua-result-joshua-wins-majority-decision"
-   },
-   {
-    "titel": "GiveMeSport – Fury vs Joshua punch stats",
-    "url": "https://www.givemesport.com/tyson-fury-anthony-joshua-punch-stats-boxing/"
-   },
-   {
-    "titel": "NBC Sports – Bills vs Packers Sunday Night Football: how to watch",
-    "url": "https://www.nbcsportsbayarea.com/nfl/bills-packers-sunday-night-football-week-14-how-to-watch-nbc-peacock/1986408/"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-12-ochtend.mp3",
-  "titel": "Za 12 dec – Review: World Cup schaatsen Stavanger dag 1 · Dagupdate: Picnic PostNL, Schachmann, Bol, Almgren · Preview: Bills in Green Bay, United bij Crystal Palace",
-  "omschrijving": "Wie was de snelste in de Nederlandse strijd op de vijfhonderd meter in Stavanger, en wat betekent het voor het WK-ticket? Daarna een licentieschok in het wielrennen en de vooruitblik op de Bills in een ijskoud Lambeau en United in de degradatiekraker op Selhurst Park.",
-  "datum": "2026-12-12T06:05:00+01:00",
-  "links": [
-   {
-    "titel": "NOS – Historisch Nederlands podium op 500 meter in Stavanger",
-    "url": "https://nos.nl/artikel/2643367"
-   },
-   {
-    "titel": "NOS – Diniz snelt naar eerste wereldbekermedaille, Nuis toont karakter",
-    "url": "https://nos.nl/artikel/2643380-diniz-snelt-naar-eerste-wereldbekermedaille-nuis-toont-karakter-in-stavanger"
-   },
-   {
-    "titel": "NOS – Kok na moeilijke weken terug aan de top",
-    "url": "https://nos.nl/artikel/2643419-kok-na-moeilijke-weken-terug-aan-de-top-extra-techniektraining-was-nodig"
-   },
-   {
-    "titel": "NOS – Wereldbeker Stavanger: eerste WK-startbewijzen op het spel",
-    "url": "https://nos.nl/artikel/2643268-wereldbeker-schaatsen-in-stavanger-eerste-wk-startbewijzen-op-het-spel"
-   },
-   {
-    "titel": "Omrop Fryslân – Femke Kok wint 500 meter in Noorwegen",
-    "url": "https://www.omropfryslan.nl/nl/nieuws/19027953"
-   },
-   {
-    "titel": "Meemetoranje – Beune en Wiklund op de 1500 meter",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/joy-beune-ragne-wiklund-1500-meter-stavanger-wk-ticket/"
-   },
-   {
-    "titel": "Meemetoranje – Kok tegen Daleman op de 500 meter",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/femke-kok-angel-daleman-500-meter-stavanger/"
-   },
-   {
-    "titel": "Schaatsen.nl – Tim Prins ontbreekt in selectie Stavanger",
-    "url": "https://www.schaatsen.nl/nieuws/tim-prins-ontbreekt-in-selectie-stavanger/"
-   },
-   {
-    "titel": "Cyclingnews – Picnic PostNL begin legal battle after WorldTour rejection",
-    "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-begin-legal-battle-with-uci-after-shock-rejection-of-worldtour-licences-for-2027/"
-   },
-   {
-    "titel": "WielerFlits – Vijf vragen over de afgewezen WorldTour-licentie van Picnic PostNL",
-    "url": "https://wielerflits.nl/nieuws/vijf-vragen-over-de-afgewezen-worldtour-licentie-van-picnic-postnl"
-   },
-   {
-    "titel": "WielerFlits – Netcompany INEOS maakt selectie compleet met ervaren Duitser",
-    "url": "https://www.wielerflits.nl/nieuws/netcompany-ineos-maakt-selectie-compleet-met-ervaren-duitser/"
-   },
-   {
-    "titel": "Eurosport.de – Schachmann vor Unterschrift bei Netcompany INEOS",
-    "url": "https://www.eurosport.de/radsport/maximilian-schachmann-vor-unterschrift-bei-netcompany-ineos-schnelle-trainingslager-abreise-bei-franzoesischem-team_sto23362732/story.shtml"
-   },
-   {
-    "titel": "ESPN NL – FC Twente vrij dit weekend",
-    "url": "https://www.espn.nl/voetbal/artikel/_/id/17612243/fc-twente-vrij-dit-weekend-vriendenloterij-eredivisie"
-   },
-   {
-    "titel": "ESPN NL – Weghorst, Van Rooij en Adelgaard rest van kalenderjaar niet meer in actie",
-    "url": "https://www.espn.nl/voetbal/artikel/_/id/17615418/blessures-bij-weghorst-van-rooij-en-adelgaard-rest-van-kalenderjaar-niet-meer-in-actie"
-   },
-   {
-    "titel": "World Athletics – Broeders-Bol and Lyles return to Boston",
-    "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour/news/boston-indoor-grand-prix-2026-broeders-bol-lyles-return"
-   },
-   {
-    "titel": "Canadian Running – Almgren will not run a 2027 spring race",
-    "url": "https://runningmagazine.ca/sections/runs-races/swedish-star-andreas-almgren-will-not-run-a-2027-spring-race/"
-   },
-   {
-    "titel": "ESPN – Bills OLB Greg Rousseau ruled out vs. Packers",
-    "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers"
-   },
-   {
-    "titel": "Buffalo Bills – Injury report vs. Packers, week 14",
-    "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14"
-   },
-   {
-    "titel": "Packers.com – Packers list five questionable, rule out two vs. Bills",
-    "url": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report"
-   },
-   {
-    "titel": "ESPN – Packers' rush defense and Micah Parsons ahead of SNF",
-    "url": "https://www.espn.com/nfl/story/_/id/50733352/packers-bills-snf-rush-defense-micah-parsons"
-   },
-   {
-    "titel": "Packers.com – Micah Parsons: 'This is a hunt game'",
-    "url": "https://www.packers.com/news/micah-parsons-on-facing-josh-allen-this-is-a-hunt-game-2026"
-   },
-   {
-    "titel": "Yahoo Sports – Matt LaFleur warns Packers about Bills",
-    "url": "https://sports.yahoo.com/nfl/articles/matt-lafleur-warns-packers-bills-210003858.html"
-   },
-   {
-    "titel": "Yahoo Sports – Bills' updated AFC playoff picture",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-updated-afc-playoff-picture-144000493.html"
-   },
-   {
-    "titel": "Heavy – Joe Brady on Josh Allen's turnover problem",
-    "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-joe-brady-breaks-silence-josh-allen-turnover-problem/"
-   },
-   {
-    "titel": "Athlon Sports – Bills face pass-rush decision after Rousseau injury (Locked On Bills)",
-    "url": "https://athlonsports.com/nfl/buffalo-bills/bills-face-pass-rush-decision-after-greg-rousseau-injury"
-   },
-   {
-    "titel": "CBS Sports – Pete Prisco's week 14 picks",
-    "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/"
-   },
-   {
-    "titel": "ESPN – Bills at Packers (wedstrijdpagina)",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers"
-   },
-   {
-    "titel": "The Analyst (Opta) – Crystal Palace vs Man Utd prediction",
-    "url": "https://theanalyst.com/articles/crystal-palace-vs-man-utd-prediction-premier-league-preview-12-2026"
-   },
-   {
-    "titel": "ESPN – Crystal Palace vs Manchester United team news",
-    "url": "https://www.espn.com/soccer/story/_/id/50751629/crystal-palace-vs-manchester-united-team-news-injury-updates"
-   },
-   {
-    "titel": "manutd.com – Pochettino: we need to believe",
-    "url": "https://www.manutd.com/en/news/mauricio-pochettino-we-need-to-believe"
-   },
-   {
-    "titel": "cpfc.co.uk – Thomas Frank previews Manchester United",
-    "url": "https://www.cpfc.co.uk/news/first-team/thomas-frank-previews-manchester-united-the-fans-will-play-a-huge-part/"
-   },
-   {
-    "titel": "Sky Sports – Jagiellonia 2-2 Crystal Palace",
-    "url": "https://www.skysports.com/football/news/13622439/jagiellonia-bialystok-2-2-crystal-palace-thomas-franks-side-lose-lead-for-third-game-running-in-europa-league-draw"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-11-ochtend.mp3",
-  "titel": "Vr 11 dec – Review: Twente in Randers tegen AGF · Dagupdate: Rousseau, ontslag bij de Chargers, wereldbeker schaatsen",
-  "omschrijving": "Hoe verging het een gehavend Twente in Denemarken, en wat betekent het voor de Europese rekensom? Daarna de knie van Rousseau, een ontslag in Los Angeles en de start van de wereldbeker in Stavanger.",
-  "datum": "2026-12-11T06:00:00+01:00",
-  "links": [
-   {
-    "titel": "NOS – Gehavend Twente ondanks 1-0 nederlaag bij Aarhus naar tussenronde",
-    "url": "https://nos.nl/artikel/2643254-gehavend-twente-ondanks-1-0-nederlaag-bij-aarhus-naar-tussenronde-in-conference-league"
-   },
-   {
-    "titel": "Voetbal International – Pover FC Twente geeft goede uitgangspositie uit handen in Denemarken",
-    "url": "https://www.vi.nl/nieuws/pover-fc-twente-geeft-goede-uitgangspositie-uit-handen-in-denemarken"
-   },
-   {
-    "titel": "RTV Oost – Lees terug: gehavend FC Twente onderuit bij Aarhus",
-    "url": "https://www.oost.nl/nieuws/3728803/lees-terug-gehavend-fc-twente-onderuit-bij-aarhus-maken-het-onszelf-moeilijk"
-   },
-   {
-    "titel": "Voetbalzone – FC Twente verliest ook bij Aarhus GF",
-    "url": "https://www.voetbalzone.nl/nieuws/fc-twente-verliest-ook-bij-aarhus-gf-en-moet-vrezen-voor-tussenronde-conference-league/blt9639b04c65e3d63d"
-   },
-   {
-    "titel": "Twente Insite – Zwak FC Twente stelt teleur tegen Aarhus GF",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/zwak-fc-twente-stelt-teleur-tegen-aarhus-gf-en-lijdt-derde-nederlaag-op-rij"
-   },
-   {
-    "titel": "VoetbalPrimeur – FC Twente op rapport na Aarhus",
-    "url": "https://voetbalprimeur.nl/nieuws/2168832/de-rapportcijfers-na-aarhus-fc-twente.html"
-   },
-   {
-    "titel": "NL Times – FC Twente suffer second straight European defeat",
-    "url": "https://nltimes.nl/2026/12/10/fc-twente-suffer-second-straight-european-defeat-1-0-loss-agf-aarhus"
-   },
-   {
-    "titel": "Flashscore – Aarhus teenager's 40-yard solo goal sinks Twente",
-    "url": "https://www.flashscore.com/news/soccer-conference-league-aarhus-teenager-s-40-yard-solo-goal-sinks-twente-in-famous-danish-win/I3q3HfPi/"
-   },
-   {
-    "titel": "ESPN – AGF vs FC Twente (statistieken)",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401915795"
-   },
-   {
-    "titel": "Packers.com – Packers-Bills injury report (10 dec)",
-    "url": "https://www.packers.com/news/packers-bills-injury-report-dec-10-2026"
-   },
-   {
-    "titel": "Buffalo Rumblings – Greg Rousseau remains sidelined",
-    "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147384/bills-packers-pass-rushers-trending-in-opposite-directions"
-   },
-   {
-    "titel": "Athlon Sports – Bills linebacker highlights injury report",
-    "url": "https://athlonsports.com/nfl/buffalo-bills/bills-linebacker-highlights-injury-report-ahead-of-packers-match"
-   },
-   {
-    "titel": "A to Z Sports – Greg Rousseau knee injury update",
-    "url": "https://atozsports.com/nfl/buffalo-bills-news/greg-rousseau-knee-injury-update/"
-   },
-   {
-    "titel": "NBC Sports – Chargers fire offensive coordinator Mike McDaniel",
-    "url": "https://www.nbcsportsbayarea.com/nfl/chargers-fire-offensive-coordinator-mike-mcdaniel/1986427/"
-   },
-   {
-    "titel": "Hawaii Tribune-Herald (AP) – Chargers fire OC Mike McDaniel after falling to 1-11",
-    "url": "https://www.hawaiitribune-herald.com/2026/12/08/sports/chargers-fire-oc-mike-mcdaniel-after-falling-to-1-11-and-out-of-playoff-contention/"
-   },
-   {
-    "titel": "Schaatsgekkies – Programma World Cup 4 Stavanger",
-    "url": "https://schaatsgekkies.nl/2026/12/10/programma-schaatsen-wereldbeker-world-cup-4-wereldbeker-schaatsen-stavanger-noorwegen/"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-10-ochtend.mp3",
-  "titel": "Do 10 dec – Dagupdate: Rousseau, Schachmann, Twente-ziekenboeg, United · Preview: World Cup schaatsen Stavanger",
-  "omschrijving": "Hoe staat het met de knie van Rousseau, en landt Schachmann bij INEOS? Daarna de vooruitblik op de wereldbeker in Stavanger: Daleman tegen Kok, Ghiotto tegen Jílek en de eerste teamsprint.",
-  "datum": "2026-12-10T05:58:00+01:00",
-  "links": [
-   {
-    "titel": "Yahoo Sports – Bills-Packers injury report: all eyes on Greg Rousseau",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-packers-injury-report-eyes-224706745.html"
-   },
-   {
-    "titel": "Buffalo Rumblings – Greg Rousseau headlines Bills-Packers injury report",
-    "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147317/greg-rousseau-headlines-bills-packers-injury-report"
-   },
-   {
-    "titel": "Yahoo Sports – Packers-Bills Wednesday injury report",
-    "url": "https://sports.yahoo.com/nfl/articles/packers-bills-wednesday-injury-report-234134129.html"
-   },
-   {
-    "titel": "Packers.com – Packers-Bills injury report",
-    "url": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026"
-   },
-   {
-    "titel": "Eurosport.de – Schachmann vor Unterschrift bei Netcompany-Ineos",
-    "url": "https://www.eurosport.de/radsport/maximilian-schachmann-vor-unterschrift-bei-netcompany-ineos-schnelle-trainingslager-abreise-bei-franzoesischem-team_sto23362732/story.shtml"
-   },
-   {
-    "titel": "CyclingFlash – Schachmann leaves XEFI Group after two days",
-    "url": "https://cyclingflash.com/news/plot-twist-maximilian-schachmann-leaves-xefi-group"
-   },
-   {
-    "titel": "Cycling Up To Date – Netcompany INEOS nears late 2027 roster fix",
-    "url": "https://cyclinguptodate.com/cycling/netcompany-ineos-nears-late-2027-roster-fix-two-time-paris-nice-winner-reportedly-backs-out-of-xefi-deal"
-   },
-   {
-    "titel": "Voetbalzone – Van den Brom: 'Dit heb ik nog nooit meegemaakt'",
-    "url": "https://www.voetbalzone.nl/nieuws/john-van-den-brom-vol-ongeloof-op-persconferentie-fc-twente-dit-heb-ik-nog-nooit-meegemaakt/blt4f3509e8eca4b7dd"
-   },
-   {
-    "titel": "Twente Insite – UEFA-regels zorgen voor onbegrip rond persconferentie",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/uefa-regels-zorgen-voor-onbegrip-rond-persconferentie-fc-twente-er-is-geen-hond-hier"
-   },
-   {
-    "titel": "World Soccer Talk – Manchester United news, December 9",
-    "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-9-2026/"
-   },
-   {
-    "titel": "Dave.sport – De Ligt backs Pochettino: 'not a magician'",
-    "url": "https://dave.sport/news/matthijs-de-ligt-mauricio-pochettino-man-utd-leipzig/"
-   },
-   {
-    "titel": "Eurosport – Wereldbeker Stavanger: jacht op WK-tickets, volledig programma",
-    "url": "https://www.eurosport.nl/schaatsen/stavanger/2026-2027/wereldbeker-stavanger-2026-nederlandse-schaatstoppers-jagen-in-stavanger-op-wk-tickets-in-cruciaal-weekend-volledig-programma_sto23362974/story.shtml"
-   },
-   {
-    "titel": "Schaatsen.nl – Tim Prins ontbreekt in selectie Stavanger",
-    "url": "https://www.schaatsen.nl/nieuws/tim-prins-ontbreekt-in-selectie-stavanger/"
-   },
-   {
-    "titel": "Mee met Oranje – Wijzigingen voor World Cup Stavanger",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/tim-prins-afmelding-wereldbeker-schaatsen-stavanger/"
-   },
-   {
-    "titel": "Sport2u – Coppa del Mondo a Stavanger: quattordici azzurri, il programma",
-    "url": "https://sport2u.tv/speed-skating-coppa-del-mondo-a-stavanger-dall11-al-13-dicembre-quattordici-azzurri-in-pista-con-davide-ghiotto-daniele-di-stefano-e-linda-rossi-il-programma-completo"
-   },
-   {
-    "titel": "OA Sport – I convocati dell'Italia per Stavanger",
-    "url": "https://www.oasport.it/2026/12/speed-skating-i-convocati-dellitalia-per-la-tappa-di-coppa-del-mondo-a-stavanger/"
-   },
-   {
-    "titel": "Radio Prague – Jílek wins second consecutive World Cup 5000m",
-    "url": "https://english.radio.cz/czech-speed-skater-jilek-wins-second-consecutive-world-cup-5000m-race-8903128"
-   },
-   {
-    "titel": "NOS – Jílek verbetert in Thialf wereldrecord 10.000 meter",
-    "url": "https://nos.nl/artikel/2642415-tsjechisch-schaatstalent-jilek-verbetert-in-thialf-wereldrecord-10-000-meter"
-   },
-   {
-    "titel": "NOS – Nederlandse mannen vallen in Thialf opnieuw uit de toon",
-    "url": "https://nos.nl/artikel/2642684-nederlandse-mannen-vallen-in-thialf-opnieuw-uit-de-toon-wat-is-er-aan-de-hand"
-   },
-   {
-    "titel": "NOS – Bevrijdende zege voor Kok op 500 meter in Thialf",
-    "url": "https://nos.nl/artikel/2642567-bevrijdende-zege-voor-kok-op-500-meter-in-thialf-weer-nederlands-podium"
-   },
-   {
-    "titel": "Omroep West – Daleman wint na de 1000 meter ook de 500 meter",
-    "url": "https://www.omroepwest.nl/sport/5169255/angel-daleman-wint-na-de-1000-meter-ook-de-500-meter"
-   },
-   {
-    "titel": "TVGids – NOS Sport schaatsen wereldbeker Stavanger",
-    "url": "https://www.tvgids.nl/sport/nos-sport-schaatsen-wereldbeker-stavanger"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-09-united.mp3",
-  "titel": "Wo 9 dec – Extra: Review United tegen Leipzig (Champions League)",
-  "omschrijving": "De Champions League-avond van United op Old Trafford, die in de ochtendshow ontbrak. Hoe hield United het hoofd boven water tegen Leipzig, en wat betekent het voor de tabel?",
-  "datum": "2026-12-09T10:15:00+01:00",
-  "links": [
-   {
-    "titel": "ESPN – Man United 1-1 RB Leipzig: as it happened",
-    "url": "https://www.espn.com/soccer/story/_/id/50722967/man-united-rb-leipzig-live-champions-league-updates"
-   },
-   {
-    "titel": "Sky Sports – Man Utd 1-1 RB Leipzig report",
-    "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691"
-   },
-   {
-    "titel": "Al Jazeera – Manchester United survive Leipzig onslaught",
-    "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point"
-   },
-   {
-    "titel": "The National – Man United player ratings v RB Leipzig",
-    "url": "https://www.thenationalnews.com/sport/football/2026/12/09/man-united-player-ratings-v-rb-leipzig-mount-8-fernandes-5-heaven-4/"
-   },
-   {
-    "titel": "TEAMtalk – Pochettino: 'It's only a matter of time'",
-    "url": "https://www.teamtalk.com/manchester-united/mauricio-pochettino-delivers-verdict-leipzig-champions-league-draw"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-09-ochtend.mp3",
-  "titel": "Wo 9 dec – Dagupdate: Josh Allen, Tejada, schaatsselectie, blessures Twente, Yoro · Preview: Twente tegen AGF",
-  "omschrijving": "Wat is er aan de hand met Josh Allen, en hoe komt Twente de week door zonder drie vaste krachten? Plus een opgeblazen INEOS-transfer, de selectie voor Stavanger en een boze Pochettino, en dan de vooruitblik op Twente in Randers.",
-  "datum": "2026-12-09T05:58:00+01:00",
-  "links": [
-   {
-    "titel": "ESPN – What's going on with Josh Allen?",
-    "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
-   },
-   {
-    "titel": "Sky Sports – Josh Allen is not the problem (Neil Reynolds)",
-    "url": "https://www.skysports.com/nfl/news/13621531/josh-allen-is-not-the-problem-and-needs-more-help-from-buffalo-bills-amid-concerning-form-says-neil-reynolds"
-   },
-   {
-    "titel": "Sportskeeda – Orlovsky sounds alarm on Josh Allen",
-    "url": "https://www.sportskeeda.com/nfl/news-josh-allen-good-five-weeks-dan-orlovsky-sounds-alarm-bills-qb-another-setback-vs-patriots"
-   },
-   {
-    "titel": "Yahoo Sports – Bills vs. Packers injury update: lineman in walking boot",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
-   },
-   {
-    "titel": "Heavy – Concerning injury news on Greg Rousseau",
-    "url": "https://heavy.com/sports/nfl/buffalo-bills/concerning-injury-news-greg-rousseau/"
-   },
-   {
-    "titel": "Yahoo Sports – Joe Brady confirms Keon Coleman returns",
-    "url": "https://sports.yahoo.com/nfl/articles/joe-brady-confirms-keon-coleman-192800227.html"
-   },
-   {
-    "titel": "Bleacher Report – Coaching dominoes after Chargers fire Mike McDaniel",
-    "url": "https://bleacherreport.com/articles/25542682-predicting-next-nfl-coaching-dominoes-fall-after-chargers-fire-oc-mike-mcdaniel"
-   },
-   {
-    "titel": "Sporza – Contract Tejada versnipperd nog voor hij in dienst was",
-    "url": "https://sporza.be/nl/2026/11/27/contract-versnipperd-nog-voor-hij-in-dienst-was-harold-tejada-verlaat-netcompany-ineos-na-afwijkingen-in-bloedpaspoort~1795798460386/"
-   },
-   {
-    "titel": "Escape Collective – Tejada provisionally suspended, INEOS deal called off",
-    "url": "https://escapecollective.com/tejada-provisionally-suspended-for-bio-passport-anomalies-netcompany-ineos-deal-called-off/"
-   },
-   {
-    "titel": "Cycling Up To Date – 'A huge blow for INEOS'",
-    "url": "https://cyclinguptodate.com/cycling/its-a-huge-blow-for-ineos-british-team-on-the-back-foot-and-with-places-to-fill-after-harold-tejadas-suspension"
-   },
-   {
-    "titel": "Meemetoranje – Tim Prins meldt zich af voor Stavanger",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/tim-prins-afmelding-wereldbeker-schaatsen-stavanger/"
-   },
-   {
-    "titel": "Schaatsgekkies – Programma World Cup 4 Stavanger",
-    "url": "https://schaatsgekkies.nl/2026/12/08/programma-schaatsen-wereldbeker-world-cup-4-wereldbeker-schaatsen-stavanger-noorwegen/"
-   },
-   {
-    "titel": "NOS – Twente mist geblesseerde Adelgaard, Weghorst en Van Rooij in restant 2026",
-    "url": "https://nos.nl/artikel/2642886-twente-mist-geblesseerde-adelgaard-weghorst-en-van-rooij-in-restant-2026"
-   },
-   {
-    "titel": "VI – FC Twente komt met slecht nieuws over Weghorst, Van Rooij en Adelgaard",
-    "url": "https://www.vi.nl/nieuws/fc-twente-komt-met-slecht-nieuws-over-weghorst-van-rooij-en-adelgaard"
-   },
-   {
-    "titel": "Twente Insite – FC Twente kiest niet voor extra spits",
-    "url": "https://twenteinsite.nl/fc-twente-nieuws/fc-twente-kiest-niet-voor-extra-spits-tweetal-mag-deze-winter-vertrekken"
-   },
-   {
-    "titel": "ESPN – Pochettino blames rushed warm-up for Yoro injury",
-    "url": "https://global.espn.com/football/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests"
-   },
-   {
-    "titel": "Goal – 'Players are human, not machines!'",
-    "url": "https://www.goal.com/en-us/news/-human-machines-mauricio-pochettino-furious-premier-league-attack-leny-yoro-injury-/bltef673fb061dc85f5"
-   },
-   {
-    "titel": "Twente Insite – Harde klap voor Aarhus: clubtopscorer mist treffen met FC Twente",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/harde-klap-voor-aarhus-clubtopscorer-mist-treffen-met-fc-twente"
-   },
-   {
-    "titel": "Twente Insite – Aarhus ontsnapt op valreep in generale",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/aarhus-ontsnapt-op-valreep-aan-nieuwe-blamage-in-generale-richting-duel-met-fc-twente"
-   },
-   {
-    "titel": "Sports Mole – Aarhus vs. FC Twente preview",
-    "url": "https://www.sportsmole.co.uk/football/aarhus/europa-conference-league/preview/aarhus-vs-fc-twente-prediction-team-news-lineups_610755.html"
-   },
-   {
-    "titel": "Tips.gg – AGF Aarhus vs Twente prediction",
-    "url": "https://tips.gg/article/agf-aarhus-vs-twente-10-12-2026/"
-   },
-   {
-    "titel": "Toffeeweb – AGF v FC Twente preview",
-    "url": "https://www.toffeeweb.com/agf-v-fc-twente-betting-tips-europa-conference-league-10-12-2026/"
-   },
-   {
-    "titel": "UEFA – Conference League fixtures and results by team",
-    "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-217779a8ad3a-b4c75bb82a48-1000--conference-league-league-phase-fixtures-and-results-by-team/"
-   },
-   {
-    "titel": "FotMob – AGF",
-    "url": "https://www.fotmob.com/teams/8071/overview/agf"
-   },
-   {
-    "titel": "NL Times – PSV stun AZ with last-gasp winner",
-    "url": "https://nltimes.nl/2026/12/06/psv-stun-az-last-gasp-winner-91st-minute-equaliser"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-07-review.mp3",
-  "titel": "Reviewshow – De Bills in Foxborough, Twente in Deventer en United tegen Coventry",
-  "omschrijving": "Hoe liep de rematch tegen de Patriots af, en wat vond Amerika van dat ene besluit in de slotminuten? Plus de knotsgekke derby in Deventer, een vertraagde middag op Old Trafford, schaatsen in Thialf en de speler en het cijfer van de week.",
-  "datum": "2026-12-07T05:53:54+01:00",
-  "links": [
-   {
-    "titel": "CBS Sports – Bills vs. Patriots gametracker recap",
-    "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261206_BUF@NE/"
-   },
-   {
-    "titel": "Buffalobills.com – Patriots 26, Bills 24",
-    "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
-   },
-   {
-    "titel": "Buffalobills.com – Top 3 things we learned from Bills at Patriots",
-    "url": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-at-patriots-week-13"
-   },
-   {
-    "titel": "ESPN – Bills' Joe Brady: no regrets not trying go-ahead field goal",
-    "url": "https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots"
-   },
-   {
-    "titel": "ESPN – Keon Coleman inactive for 'disciplinary' reason",
-    "url": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose"
-   },
-   {
-    "titel": "NFL.com – Week 13: What we learned from Sunday's games",
-    "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games"
-   },
-   {
-    "titel": "Boston Globe – Bills felt out of synch",
-    "url": "https://www.bostonglobe.com/2026/12/06/sports/nfl-bills-reaction-to-patriots-loss/"
-   },
-   {
-    "titel": "Yahoo Sports – Joe Brady: I'd call the same play again",
-    "url": "https://sports.yahoo.com/nfl/articles/joe-brady-id-again-call-013224979.html"
-   },
-   {
-    "titel": "Yahoo Sports – Mike Vrabel's reaction to DeVito",
-    "url": "https://sports.yahoo.com/nfl/articles/mike-vrabels-two-word-reaction-030038753.html"
-   },
-   {
-    "titel": "Yahoo Sports – 5 momentous plays in Week 13 (analytics-debat)",
-    "url": "https://sports.yahoo.com/nfl/article/5-momentous-plays-in-week-13-buffalos-fourth-down-decision-spurs-more-heated-analytics-debates-022315619.html"
-   },
-   {
-    "titel": "Bleacher Report – Josh Allen 'felt like I was in'",
-    "url": "https://bleacherreport.com/articles/25542307-josh-allen-felt-i-was-end-zone-failed-goal-line-sneak-bills-loss-patriots"
-   },
-   {
-    "titel": "NBC Boston – Late goal-line stand propels Pats to upset win",
-    "url": "https://www.nbcboston.com/news/local/live-updates-patriots-bills-score-highlights-video-analysis/4060022/"
-   },
-   {
-    "titel": "Buffalo Rumblings – Buffalo too predictable on offense",
-    "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147099/bills-at-patriots-week-13-analysis-buffalo-too-predictable-on-offense"
-   },
-   {
-    "titel": "Patriots.com – Game observations: 8 takeaways",
-    "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-upset-win-over-the-bills-in-week-13"
-   },
-   {
-    "titel": "Jammin 99.9 – Don't blame Joe Brady for trusting Josh Allen",
-    "url": "https://www.jammin999fm.com/2026/12/07/dont-blame-joe-brady-for-trusting-josh-allen-on-fourth-and-goal-in-the-bills-loss-to-the-patriots/"
-   },
-   {
-    "titel": "SI – Greg Rousseau injury update",
-    "url": "https://www.si.com/nfl/bills/onsi/greg-rousseau-injury-update-bills-star-week-14-status-question"
-   },
-   {
-    "titel": "ESPN – Bills at Patriots play-by-play",
-    "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873105"
-   },
-   {
-    "titel": "VI – Twente is tweede plek kwijt: Go Ahead wint derby met vuurwerkincident",
-    "url": "https://www.vi.nl/nieuws/twente-is-tweede-plek-kwijt-go-ahead-wint-derby-met-opmerkelijk-vuurwerkincident"
-   },
-   {
-    "titel": "VI – Frustraties lopen hoog op bij Twente: 'Ik kook van woede'",
-    "url": "https://www.vi.nl/nieuws/frustraties-lopen-hoog-op-bij-twente-ik-kook-van-woede"
-   },
-   {
-    "titel": "NOS – Twente zakt van plaats twee naar drie",
-    "url": "https://nos.nl/artikel/2642596-twente-zakt-van-plaats-twee-naar-drie-door-nederlaag-bij-go-ahead-eagles"
-   },
-   {
-    "titel": "Voetbalprimeur – FC Twente verliest knotsgek duel na stillegging",
-    "url": "https://www.voetbalprimeur.nl/nieuws/2166993/fc-twente-verliest-knotsgek-duel-van-go-ahead-eagles-na-stillegging.html"
-   },
-   {
-    "titel": "Go Ahead Eagles – Derby van het Oosten is een prooi voor Go Ahead: 3-2",
-    "url": "https://www.ga-eagles.nl/derby-van-het-oosten-is-een-prooi-voor-go-ahead-eagles-3-2/"
-   },
-   {
-    "titel": "TwenteInSite – Liveblog: hectische tweede helft",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-lijdt-na-hectische-tweede-helft-nederlaag-in-derby-tegen-go-ahead-eagles"
-   },
-   {
-    "titel": "TwenteInSite – Pröpper: 'Dat doen ze slim hier'",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/propper-wijst-naar-staking-na-nederlaag-tegen-go-ahead-dat-doen-ze-slim-hier"
-   },
-   {
-    "titel": "FCUpdate – Zerrouki haalt hard uit: 'Onacceptabel'",
-    "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/zerrouki-haalt-hard-uit-na-pijnlijke-nederlaag-fc-twente-onacceptabel"
-   },
-   {
-    "titel": "Twentefans – Oosting: 'Ik vond hem geweldig'",
-    "url": "https://www.twentefans.nl/joseph-oosting-genoot-van-zege-op-fc-twente-ik-vond-hem-geweldig/"
-   },
-   {
-    "titel": "fctwente.nl – Laatste competitiewedstrijd in de Grolsch Veste in 2026",
-    "url": "https://fctwente.nl/nieuws/nieuwsbrief-zondag-laatste-competitiewedstrijd-in-de-grolsch-veste-in-2026"
-   },
-   {
-    "titel": "Sky Sports – Man Utd 3-1 Coventry: Pochettino earns first win",
-    "url": "https://www.skysports.com/football/news/13619615/man-utd-3-1-coventry-mauricio-pochettino-earns-first-win-after-fan-protests-delay-kick-off-at-old-trafford"
-   },
-   {
-    "titel": "ESPN – One win won't stop fan protests",
-    "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington"
-   },
-   {
-    "titel": "The National – Man United player ratings v Coventry",
-    "url": "https://www.thenationalnews.com/sport/football/2026/12/06/man-united-player-ratings-v-coventry-cunha-8-fernandes-8-santos-7/"
-   },
-   {
-    "titel": "NOS – Jílek verbetert in Thialf wereldrecord 10.000 meter",
-    "url": "https://nos.nl/artikel/2642415-tsjechisch-schaatstalent-jilek-verbetert-in-thialf-wereldrecord-10-000-meter"
-   },
-   {
-    "titel": "Mee Met Oranje – Femke Kok slaat terug in Thialf",
-    "url": "https://www.meemetoranje.nl/schaatsen/nieuws/femke-kok-goud-500-meter-thialf-daleman-schulting/"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-05-preview.mp3",
-  "titel": "Previewshow – FC Twente tegen Go Ahead Eagles en Buffalo Bills tegen New England Patriots",
-  "omschrijving": "Twente speelt zondag om 14.30 uur in Deventer bij oud-trainer Oosting, zonder de geblesseerde Nijstad. De Bills spelen om 22.25 uur Nederlandse tijd de rematch in Foxborough tegen de Patriots met invaller-quarterback DeVito.",
-  "datum": "2026-12-05T08:00:00+01:00",
-  "links": [
-   {
-    "titel": "Voetbalkeus – Go Ahead Eagles - FC Twente: voorbeschouwing en opstellingen",
-    "url": "https://voetbalkeus.nl/wedstrijden/go-ahead-eagles-fc-twente/"
-   },
-   {
-    "titel": "bet365 Nieuws – Go Ahead Eagles - FC Twente: opstellingen, tv-gids, h2h, vorm",
-    "url": "https://news.bet365.nl/nl-nl/article/go-ahead-eagles-fc-twente-in-eredivisie-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026120214463066352"
-   },
-   {
-    "titel": "TwenteInSite – FC Twente mist vijf spelers in belangrijk uitduel tegen Go Ahead Eagles",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-belangrijk-uitduel-tegen-go-ahead-eagles"
-   },
-   {
-    "titel": "TwenteInSite – Voorbeschouwing: FC Twente treft oude bekende in Deventer",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-treft-oude-bekende-in-deventer-de-cijfers-spreken-in-het-voordeel-van-de-tukkers"
-   },
-   {
-    "titel": "TwenteInSite – Volledige omslag in vertrouwen in FC Twente",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/volledige-omslag-in-vertrouwen-in-fc-twente-vind-go-ahead-eagles-echt-favoriet"
-   },
-   {
-    "titel": "TwenteInSite – Nijstad geschorst tegen Go Ahead? Dit zeggen de KNVB-regels",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/nijstad-geschorst-tegen-go-ahead-dit-zeggen-de-knvb-regels"
-   },
-   {
-    "titel": "Twentefans – De Telegraaf komt met nieuwe details blessure Ruud Nijstad",
-    "url": "https://www.twentefans.nl/de-telegraaf-komt-met-nieuwe-details-blessure-ruud-nijstad/"
-   },
-   {
-    "titel": "Voetbal Primeur – Van den Brom wil domper achter zich laten",
-    "url": "https://www.voetbalprimeur.nl/nieuws/2166384/van-den-brom-leeft-mee-met-geblesseerde-nijstad.html"
-   },
-   {
-    "titel": "Voetbal Primeur – Van den Brom hard na deceptie FC Twente in beker",
-    "url": "https://www.voetbalprimeur.nl/nieuws/2165759/van-den-brom-baalt-en-is-hard-voor-fc-twenten-na-beveruitschakeling.html"
-   },
-   {
-    "titel": "RTV Oost – Van den Brom: 'Veel voorgesteld van beker en blessure Nijstad ziet er niet goed uit'",
-    "url": "https://www.oost.nl/sport/3723965/van-den-brom-veel-voorgesteld-van-beker-en-blessure-nijstad-ziet-er-niet-goed-uit"
-   },
-   {
-    "titel": "FCUpdate – Go Ahead Eagles presenteert Joseph Oosting als nieuwe hoofdtrainer",
-    "url": "https://www.fcupdate.nl/voetbalnieuws/2026/06/joseph-oosting-nieuwe-trainer-van-go-ahead-eagles"
-   },
-   {
-    "titel": "Ziggo – AZ - PSV, 5 december 2026",
-    "url": "https://www.ziggo.nl/entertainment/sport/voetbal/eredivisie/az-alkmaar-psv-eindhoven-05-12-2026"
-   },
-   {
-    "titel": "TSN (AP) – Patriots expecting to get Josh Allen's best when division-leading Bills visit",
-    "url": "https://www.tsn.ca/nfl/article/patriots-expecting-to-get-allens-best-when-division-leading-bills-visit-new-england/"
-   },
-   {
-    "titel": "Patriots.com – Injury report analysis: Patriots rule out three for Week 13 vs. Bills",
-    "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
-   },
-   {
-    "titel": "Buffalo Wdown – Bills vs. Patriots final Week 13 injury report",
-    "url": "https://buffalowdown.com/bills-vs-patriots-final-week-13-injury-report-christian-benford-questionable-to-play-01m8wg8vsmdj"
-   },
-   {
-    "titel": "NFL.com – Josh Allen admits he's struggling, but don't call it a funk",
-    "url": "https://nfl.com/news/bills-qb-josh-allen-funk-best-football-patriots"
-   },
-   {
-    "titel": "Yahoo Sports – Josh Allen makes admission on rematch against Patriots",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-qb-josh-allen-makes-173425129.html"
-   },
-   {
-    "titel": "Yahoo Sports – Bills vs. Patriots prediction, key matchups in rivalry rematch",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-prediction-key-080033484.html"
-   },
-   {
-    "titel": "NBC Boston – Patriots-Bills preview: why Pats' defensive front is key to an upset",
-    "url": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/bills-week-13-preview-milton-williams-tommy-devito/4059394/"
-   },
-   {
-    "titel": "Patriots.com – Expert predictions: Week 13 picks for Bills at Patriots",
-    "url": "https://www.patriots.com/news/expert-predictions-week-13-picks-for-bills-at-patriots"
-   },
-   {
-    "titel": "The Boston Globe – Tommy DeVito did exactly what was asked of him",
-    "url": "https://www.bostonglobe.com/2026/11/29/sports/tommy-devito-patriots-chargers/"
-   },
-   {
-    "titel": "Boston.com – 7 takeaways from Patriots' bounce-back win over Chargers",
-    "url": "https://www.boston.com/sports/new-england-patriots/2026/11/29/patriots-chargers-takeaways-recap-highlights-win-tommy-devito-nfl-football-rhamondre-stevenson/"
-   },
-   {
-    "titel": "NFL Schedule – Bills vs. Patriots 2026: time, TV & venue",
-    "url": "https://www.nfl-schedule.com/games/buffalo-bills-at-new-england-patriots-2026-week-13"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-03-tribunekat-v2.mp3",
-  "titel": "Aflevering 2 – Beker in Sittard, derby in Deventer en een Zweed in New York",
-  "omschrijving": "Hoe verging het Twente in de beker bij Fortuna Sittard, en wat betekent dat voor de derby bij Go Ahead Eagles? Plus de Bills richting de rematch bij de Patriots, en nieuw: atletiek met Andreas Almgren en de wielertransfers bij INEOS en FDJ.",
-  "datum": "2026-12-03T07:55:00+01:00",
-  "links": [
-   {
-    "titel": "Voetbal Primeur via Headliner – Gehavend Fortuna kegelt teleurstellend FC Twente uit KNVB Beker",
-    "url": "https://voetbal.headliner.nl/item/gehavend-fortuna-kegelt-teleurstellend-fc-twente-uit-knvb-beker-voetbalprimeur-720578"
-   },
-   {
-    "titel": "L1 via Headliner – Bekerverrassing: Fortuna Sittard schakelt FC Twente uit",
-    "url": "https://limburg.headliner.nl/item/bekerverrassing-fortuna-sittard-schakelt-fc-twente-uit-en-bereikt-achtste-finales-l1nieuws-14929"
-   },
-   {
-    "titel": "Headtopics – Pröpper: uitschakeling zwaar teleurstellend",
-    "url": "https://nl.headtopics.com/news/fortuna-sittard-verslaat-twente-na-rode-kaart-tegenstander-90396223"
-   },
-   {
-    "titel": "Archyde (o.b.v. Tubantia) – Twente knocked out of KNVB Beker",
-    "url": "https://www.archyde.com/fc-twente-knocked-out-of-knvb-beker-by-fortuna-sittard-injury-woes-mount/"
-   },
-   {
-    "titel": "Pouletips – Go Ahead Eagles - FC Twente: opstellingen en voorspelling",
-    "url": "https://pouletips.nl/eredivisie/wedstrijd/go-ahead-eagles-fc-twente/"
-   },
-   {
-    "titel": "Yahoo Sports – Bills getting healthy while Patriots have plenty of injury concerns",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-getting-healthy-while-patriots-224352910.html"
-   },
-   {
-    "titel": "WHEC – Bills travel to New England for AFC East rematch",
-    "url": "https://www.whec.com/sports-news/bills-travel-to-new-england-for-afc-east-rematch-with-patriots/"
-   },
-   {
-    "titel": "Sporza – Zweed Andreas Almgren doorbreekt Afrikaanse hegemonie in New York",
-    "url": "https://sporza.be/nl/2026/11/01/en-dat-in-zijn-eerste-marathon-zweed-andreas-almgren-doorbreekt-afrikaanse-hegemonie-in-new-york-wel-keniaanse-zege-bij-de-vrouwen~1793549170700/"
-   },
-   {
-    "titel": "TV4 – Andreas Almgren växlar upp",
-    "url": "https://www.tv4.se/artikel/7sQhB6yiH2m681PvpPIWaV/andreas-almgren-vaexlar-upp-jagar-nya-guld-och-miljonerna-pa-landsvaeg"
-   },
-   {
-    "titel": "Hurbra – Andreas Almgren slaat indoorseizoen 2027 over",
-    "url": "https://hurbra.se/andreas-almgren-inomhus-em-2027/"
-   },
-   {
-    "titel": "Sporza – Wielertransfers: Netcompany INEOS haalt Clément Champoussin",
-    "url": "https://sporza.be/nl/2026/06/23/wielertransfers-netcompany-ineos-haalt-er-nog-een-fransman-bij-met-clement-champoussin~1782211297086/"
-   },
-   {
-    "titel": "Sporza – Wielertransfers: Valentin Madouas trekt naar Cofidis",
-    "url": "https://sporza.be/nl/2026/06/23/wielertransfers-3-versterkingen-voor-alpecin-premier-tech-mikel-landa-keert-terug-naar-huis-en-valentin-madouas-trekt-naar-cofidis~1782211297086/"
-   },
-   {
-    "titel": "Sporza – Wielertransfers: Lotto-Intermarché legt Guillaume Martin vast",
-    "url": "https://sporza.be/nl/2026/06/23/wielertransfers-lotto-intermarche-legt-met-guillaume-martin-33-een-klassementsman-en-mentor-vast~1782211297086/"
-   }
-  ]
- },
- {
-  "bestand": "2026-12-02-tribunekat.mp3",
-  "titel": "Aflevering 1 – Twente klimt naar plek twee, Bills winnen nipt van de Chiefs",
-  "omschrijving": "FC Twente staat na de zege bij NEC tweede, twee punten achter PSV. De Bills (10-1) winnen met 13-10 van Kansas City door een field goal van 57 yards. Plus blessures, het programma en de speler en het cijfer van de week.",
-  "datum": "2026-12-02T22:00:00+01:00",
-  "links": [
-   {
-    "titel": "FCUpdate – FC Twente profiteert van misstap Ajax en klimt naar tweede plaats",
-    "url": "https://www.fcupdate.nl/voetbalnieuws/2026/11/fc-twente-profiteert-van-misstap-ajax-en-klimt-naar-tweede-plaats"
-   },
-   {
-    "titel": "Eredivisie.nl – Terugblik speelronde 11",
-    "url": "https://eredivisie.nl/nieuws/terugblik-speelronde-11/"
-   },
-   {
-    "titel": "Twente Insite – FC Twente mist vijf spelers in uitduel met NEC",
-    "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-cruciaal-uitduel-met-nec"
-   },
-   {
-    "titel": "fctwente.nl – Vooruitblik beker: Iedereen kent onze ambities",
-    "url": "https://fctwente.nl/nieuws/iedereen-kent-onze-ambities-in-de-beker"
-   },
-   {
-    "titel": "NBC Sports – Bills vs. Patriots prediction",
-    "url": "https://www.nbcsports.com/nfl/news/bills-vs-patriots-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats"
-   },
-   {
-    "titel": "Yahoo Sports – Bills vs. Patriots injury update",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-injury-buffalo-161751293.html"
-   }
-  ]
- }
+  {
+    "bestand": "2026-12-18-ochtend.mp3",
+    "titel": "Vr 18 dec – Review: Twente tegen Kairat Almaty · Dagupdate · Preview: Bills tegen Bears",
+    "omschrijving": "Hoe verliep de Europese slotavond van Twente, en wat deed de rekensom met de andere stadions? Daarna een korte nieuwsronde en de grote vooruitblik op de Bills tegen de Bears: speelt Rousseau, en hoe pak je de blitz van Chicago aan?",
+    "datum": "2026-12-18T06:05:00+01:00",
+    "links": [
+      {
+        "titel": "NOS – Twente wint van Kairat Almaty en grijpt op valreep direct ticket voor achtste finales",
+        "url": "https://nos.nl/artikel/2644428-twente-wint-van-kairat-almaty-en-grijpt-op-valreep-direct-ticket-voor-achtste-finales"
+      },
+      {
+        "titel": "NOS – Liveblog: tiental Ajax tegen Getafe, Twente op koers voor top acht",
+        "url": "https://nos.nl/liveblog/2644382-getafe-maakt-gelijk-tegen-tiental-ajax-twente-daardoor-op-koers-voor-top-acht"
+      },
+      {
+        "titel": "RTV Oost – Lees terug: opluchting overheerst bij FC Twente",
+        "url": "https://www.oost.nl/nieuws/3731654/lees-terug-opluchting-overheerst-bij-fc-twente-maar-dit-is-pas-het-begin"
+      },
+      {
+        "titel": "VI – FC Twente op rapport: Zerrouki en doelpuntenmaker blinken uit",
+        "url": "https://www.vi.nl/nieuws/fc-twente-op-rapport-zerrouki-en-doelpuntenmaker-blinken-uit"
+      },
+      {
+        "titel": "VoetbalPrimeur – De rapportcijfers na FC Twente – Kairat Almaty",
+        "url": "https://www.voetbalprimeur.nl/nieuws/2171423/de-rapportcijfers-na-fc-twente-fc-kairat-almaty.html"
+      },
+      {
+        "titel": "Twente Insite – Na bloedstollende avond naar achtste finales",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-na-bloedstollende-avond-en-overwinnning-op-kairat-naar-achtste-finales-conference-league"
+      },
+      {
+        "titel": "NOS – Van Bronckhorst stapt op, Hulshoff interim",
+        "url": "https://nos.nl/liveblog/2643967-van-bronckhorst-opstappen-doet-pijn-hulshoff-neemt-taken-over-als-interim"
+      },
+      {
+        "titel": "ESPN – Wedstrijdcentrum Twente – Kairat",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915624"
+      },
+      {
+        "titel": "ESPN/AP – Bears coach Johnson sees plenty of similarities",
+        "url": "https://www.espn.com/nfl/game/_/gameId/401873126"
+      },
+      {
+        "titel": "Yahoo Sports – Greg Rousseau questionable vs. Bears",
+        "url": "https://sports.yahoo.com/nfl/articles/greg-rousseau-injury-bills-olb-194058007.html"
+      },
+      {
+        "titel": "Sports Illustrated – Bills' injury report (Bears week)",
+        "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-bills-updated-one-more-addition-plus-greg-rousseau-news"
+      },
+      {
+        "titel": "Chicago Sun-Times – Bears practice report: Austin Booker questionable",
+        "url": "https://chicago.suntimes.com/bears/2026/12/17/bears-bills-practice-report-de-austin-booker-questionable-gregory-rousseau-nfl"
+      },
+      {
+        "titel": "Buffalo Rumblings – Beating the NFL's best third-down defense",
+        "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147880/buffalo-bills-trending-up-trending-down-beating-the-nfls-best-third-down-defense-starts-with-these-bills"
+      },
+      {
+        "titel": "Athlon – The Bills' toughest remaining test may be at home",
+        "url": "https://athlonsports.com/nfl/buffalo-bills/the-buffalo-bills-toughest-remaining-test-may-be-at-home"
+      },
+      {
+        "titel": "SI – Bears vs. Bills prediction, odds, spread",
+        "url": "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0"
+      },
+      {
+        "titel": "ESPN – 49ers take down Chargers, Purdy MVP leader",
+        "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf"
+      },
+      {
+        "titel": "Radsport-News – Schachmann und Sütterlin trainieren bereits mit neuem Team",
+        "url": "https://www.radsport-news.com/sport/sportnews_147516.htm"
+      },
+      {
+        "titel": "WielerFlits – Groupama-FDJ United brengt oude kleurstelling terug",
+        "url": "https://www.wielerflits.nl/nieuws/groupama-fdj-united-brengt-in-2027-oude-kleurstelling-terug-in-het-peloton/"
+      },
+      {
+        "titel": "Bloody Elbow – Hearn hints at Joshua vs Usyk trilogy",
+        "url": "https://bloodyelbow.com/2026/12/16/eddie-hearn-hints-at-anthony-joshua-vs-oleksandr-usyk-trilogy-despite-their-friendship/"
+      },
+      {
+        "titel": "Sky Sports – Gassiev pushes for shot at Joshua's WBA title",
+        "url": "https://www.skysports.com/boxing/news/13624175/fury-vs-joshua-murat-gassiev-to-push-for-his-shot-at-anthony-joshuas-wba-world-title-i-can-knock-any-guy-out"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-17-ochtend.mp3",
+    "titel": "Do 17 dec – Dagupdate: Rousseau en het blessurerapport, Thorvaldsen bij Twente",
+    "omschrijving": "Hoe staat het met de knie van Greg Rousseau na de eerste echte training, en wie ontbreekt er bij Chicago? Plus een terugkeerder bij Twente op de avond tegen Kairat Almaty.",
+    "datum": "2026-12-17T05:50:00+01:00",
+    "links": [
+      {
+        "titel": "Rotowire – Greg Rousseau: Still limited at practice Wednesday",
+        "url": "https://www.rotowire.com/football/headlines/greg-rousseau-injury-still-limited-at-practice-wednesday-653612"
+      },
+      {
+        "titel": "Yahoo Sports – Greg Rousseau limited again on Wednesday injury report",
+        "url": "https://sports.yahoo.com/nfl/articles/greg-rousseau-limited-again-wednesday-212030477.html"
+      },
+      {
+        "titel": "Yahoo Sports – Bills add another defensive lineman to injury report ahead of Bears game",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-add-another-defensive-lineman-221847345.html"
+      },
+      {
+        "titel": "Bleacher Nation – Buffalo Bills Week 15 Injury Report",
+        "url": "https://www.bleachernation.com/bears/2026/12/16/bills-injury-report/"
+      },
+      {
+        "titel": "Heavy – Bills receive promising injury news on Greg Rousseau",
+        "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-receive-promising-greg-rousseau/"
+      },
+      {
+        "titel": "Buffalo Rumblings – Bills, Bears each add a defender to Wednesday's injury report",
+        "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147860/bills-bears-each-add-a-defender-to-wednesdays-injury-report"
+      },
+      {
+        "titel": "Yahoo Sports – Bears-Bills Wednesday injury report: latest on Coby Bryant's return",
+        "url": "https://sports.yahoo.com/nfl/articles/bears-bills-wednesday-injury-report-204418845.html"
+      },
+      {
+        "titel": "SI – Bears injury updates from Wednesday practice report",
+        "url": "https://www.si.com/nfl/bears/onsi/colston-loveland-d-andre-swift-bears-injury-updates-wednesday-practice-report"
+      },
+      {
+        "titel": "NOS – Liveblog Ajax–Getafe en FC Twente–Kairat",
+        "url": "https://nos.nl/artikel/2644186-berghuis-ter-stegen-en-drietal-terug-bij-ajax-voor-getafe-edvardsen-ontbreekt"
+      },
+      {
+        "titel": "Twentefans – Filip Thorvaldsen weer inzetbaar in cruciaal duel met Kairat",
+        "url": "https://www.twentefans.nl/filip-thorvaldsen-weer-inzetbaar-in-cruciaal-duel-met-kairat/"
+      },
+      {
+        "titel": "Twente Insite – Eindelijk goed nieuws uit ziekenboeg: Thorvaldsen keert terug",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/eindelijk-goed-nieuws-uit-ziekenboeg-fc-twente-aanvaller-keert-terug"
+      },
+      {
+        "titel": "Twente Insite – FC Twente mist acht spelers in cruciaal duel tegen Kairat Almaty",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-acht-spelers-in-cruciaal-duel-tegen-kairat-almaty"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-16-ochtend.mp3",
+    "titel": "Wo 16 dec – Dagupdate: Alford en Rousseau, United, Picnic PostNL · Preview: Twente tegen Kairat Almaty",
+    "omschrijving": "Wat betekent de knie van Rousseau voor zaterdag, hoe gaat United de week in, en hoe lang moet Picnic PostNL wachten? Daarna de vooruitblik op Twente tegen Kairat: kan een gehavend Twente nog bij de eerste acht van de Conference League komen?",
+    "datum": "2026-12-16T05:58:00+01:00",
+    "links": [
+      {
+        "titel": "Yahoo Sports – Bills make 4 roster moves after cornerback breaks wrist, forearm",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-4-roster-moves-cornerback-173130682.html"
+      },
+      {
+        "titel": "SI – Bills place Dee Alford on IR, add cornerback with ties to Jim Leonhard",
+        "url": "https://www.si.com/nfl/bills/onsi/bills-place-dee-alford-ir-add-cornerback-ties-jim-leonhard-moves"
+      },
+      {
+        "titel": "Yardbarker – Bills place CB Dee Alford on injured reserve, sign Te'Cory Couch",
+        "url": "https://www.yardbarker.com/nfl/articles/bills_place_cb_dee_alford_on_injured_reserve_sign_tecory_couch/s1_17668_44716408"
+      },
+      {
+        "titel": "Athlon – Bills make secondary move after Dee Alford injury",
+        "url": "https://athlonsports.com/nfl/buffalo-bills/bills-make-secondary-move-after-dee-alford-injury-vs-packers"
+      },
+      {
+        "titel": "CBS Sports – Bills' Greg Rousseau: Limited in Tuesday's walkthrough",
+        "url": "https://www.cbssports.com/fantasy/football/news/bills-greg-rousseau-limited-in-tuesdays-walkthrough/"
+      },
+      {
+        "titel": "NBC Sports – Greg Rousseau (knee) returns to practice",
+        "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/greg-rousseau-knee-returns-to-practice"
+      },
+      {
+        "titel": "Heavy – Bills get encouraging injury news on star player before Bears game",
+        "url": "https://heavy.com/sports/nfl/buffalo-bills/encouraging-injury-news-greg-rousseau"
+      },
+      {
+        "titel": "SI – Bills' disappearing pass rush gets positive injury news",
+        "url": "https://www.si.com/nfl/bills/onsi/injuries-week-15-bills-disappearing-pass-rush-gets-positive-news-at-tuesday-practice"
+      },
+      {
+        "titel": "ESPN – Pochettino considering double training sessions",
+        "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united"
+      },
+      {
+        "titel": "Goal – Man Utd leave door open to Lisandro Martínez January exit",
+        "url": "https://www.goal.com/en-us/news/man-utd-leave-door-open-lisandro-martinez-january-exit-contract-extension-stalls/blt4276cc8a21c26130"
+      },
+      {
+        "titel": "Yahoo – Cunha, De Ligt, Martínez: Man Utd injury updates",
+        "url": "https://sports.yahoo.com/soccer/articles/cunha-ligt-mart-nez-man-135514742.html"
+      },
+      {
+        "titel": "WielerFlits – Picnic PostNL en UCI moeten wellicht tot eind januari wachten op uitspraak CAS",
+        "url": "https://www.wielerflits.nl/nieuws/picnic-postnl-en-uci-moeten-wellicht-tot-eind-januari-wachten-op-uitspraak-cas/"
+      },
+      {
+        "titel": "CyclingFlash – Picnic PostNL and UCI may wait until late January for CAS ruling",
+        "url": "https://cyclingflash.com/news/picnic-postnl-and-uci-may-wait-until-late-january-for-cas-ruling"
+      },
+      {
+        "titel": "VI – Zo kan FC Twente de play-offs van de Conference League nog ontlopen",
+        "url": "https://www.vi.nl/nieuws/zo-kan-fc-twente-de-play-offs-van-de-conference-league-nog-ontlopen"
+      },
+      {
+        "titel": "FC Twente – Donderdag strijden voor plek bij eerste acht",
+        "url": "https://fctwente.nl/nieuws/nieuwsbrief-donderdag-strijden-voor-plek-bij-eerste-acht"
+      },
+      {
+        "titel": "Twentefans – FC Twente gewezen op zwakte bij Kairat: 'Er liggen flinke ruimtes'",
+        "url": "https://www.twentefans.nl/fc-twente-gewezen-op-zwakte-bij-kairat-er-liggen-flinke-ruimtes/"
+      },
+      {
+        "titel": "Twentefans – FC Twente kent arbiter voor duel met Kairat",
+        "url": "https://www.twentefans.nl/fc-twente-kent-arbiter-voor-duel-met-kairat-onder-vuur-in-eigen-land/"
+      },
+      {
+        "titel": "Twente Insite – Grote problemen bij Kairat Almaty",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/grote-problemen-bij-kairat-almaty-spits-geblesseerd-europese-matchwinner-vertrokken"
+      },
+      {
+        "titel": "Twente Insite – Kairat Almaty bezorgde Van den Brom Europees trauma",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/kairat-almaty-bezorgde-van-den-brom-europees-trauma-nu-lonkt-revanche"
+      },
+      {
+        "titel": "NOS – Twente mist geblesseerde Adelgaard, Weghorst en Van Rooij in restant 2026",
+        "url": "https://nos.nl/artikel/2642886-twente-mist-geblesseerde-adelgaard-weghorst-en-van-rooij-in-restant-2026"
+      },
+      {
+        "titel": "Ziggo – FC Twente – Kairat Almaty",
+        "url": "https://www.ziggo.nl/entertainment/sport/voetbal/conference-league/fc-twente-kairat-almaty-17-12-2026"
+      },
+      {
+        "titel": "Sports Mole – Preview: FC Twente vs Kairat",
+        "url": "https://www.sportsmole.co.uk/football/fc-twente/europa-conference-league/preview/fc-twente-vs-kairat-prediction-team-news-lineups_611268.html"
+      },
+      {
+        "titel": "Prosports.kz – Kairat bepaalt reisplan naar Twente",
+        "url": "https://prosports.kz/news/761105-kairat-opredelilsya-s-planom-poezdki-na-match-s-tvente-v-lige-konferentsii"
+      },
+      {
+        "titel": "ESPN – FC Twente vs Kairat Almaty",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915624"
+      },
+      {
+        "titel": "ESPN – Conference League stand",
+        "url": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-15-ochtend.mp3",
+    "titel": "Di 15 dec – Dagupdate: blessure Dee Alford, Joshua en de WBA",
+    "omschrijving": "Hoe lang moeten de Bills het zonder hun slot-cornerback doen, en wie vult het gat tegen Chicago? Plus het verhaal van de kaak van Anthony Joshua en de verplichte uitdager die de WBA voor hem heeft aangewezen.",
+    "datum": "2026-12-15T05:50:00+01:00",
+    "links": [
+      {
+        "titel": "NBC Sports – Dee Alford (forearm) likely done for season",
+        "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/dee-alford-forearm-likely-done-for-season"
+      },
+      {
+        "titel": "CBS Sports – Bills' Dee Alford: Set for surgery, season likely over",
+        "url": "https://www.cbssports.com/fantasy/football/news/bills-dee-alford-set-for-surgery-season-likely-over/"
+      },
+      {
+        "titel": "Pro Football Rumors – Bills CB Dee Alford to undergo surgery on fractured forearm, wrist",
+        "url": "https://www.profootballrumors.com/2026/12/bills-cb-dee-alford-to-undergo-surgery-on-fractured-forearm-wrist"
+      },
+      {
+        "titel": "Athlon – Bills face slot decision after Dee Alford injury",
+        "url": "https://athlonsports.com/nfl/buffalo-bills/buffalo-bills-slot-cornerback-dee-alford-injury-green-bay-packers"
+      },
+      {
+        "titel": "A to Z Sports – Bills' Sunday night win came at a real injury cost",
+        "url": "https://atozsports.com/nfl/buffalo-bills-news/bills-defensive-back-dee-alford-out-for-season-broken-forearm/"
+      },
+      {
+        "titel": "Sky Sports – Anthony Joshua injury update issued following fears of jaw break",
+        "url": "https://www.skysports.com/boxing/news/13623399/anthony-joshua-injury-update-issued-following-fears-of-jaw-break-in-tyson-fury-fight"
+      },
+      {
+        "titel": "ESPN – Sources: Anthony Joshua cleared of injury, broken jaw",
+        "url": "https://www.espn.com.au/boxing/story/_/id/50780749/anthony-joshua-tyson-fury-broken-jaw"
+      },
+      {
+        "titel": "Boxing 247 – Joshua must decide between Gassiev and bigger heavyweight fights",
+        "url": "https://www.boxing247.com/boxing-news/anthony-joshua-must-decide-between-murat-gassiev-and-bigger-heavyweight-fights/311824"
+      },
+      {
+        "titel": "Bloody Elbow – Anthony Joshua's next opponent speaks out",
+        "url": "https://bloodyelbow.com/2026/12/13/anthony-joshuas-next-opponent-speaks-out-ahead-of-mandatory-title-fight/"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-14-review-2.mp3",
+    "titel": "Ma 14 dec – Review: Bills in Green Bay",
+    "omschrijving": "Hoe verliep de zondagavond op Lambeau Field, en wat zegt die avond over Josh Allen, de pass rush zonder Rousseau en de strijd om de eerste plek in de AFC? Plus een rekensom richting de Bears en kerst in Denver.",
+    "datum": "2026-12-14T08:05:00+01:00",
+    "links": [
+      {
+        "titel": "ESPN/AP – Josh Allen, Bills overcome 17-point deficit to beat Packers",
+        "url": "http://www.espn.com/nfl/recap?gameId=401873122"
+      },
+      {
+        "titel": "ESPN – Bills hold No. 1 seed in AFC after comeback win over Packers",
+        "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love"
+      },
+      {
+        "titel": "Yahoo Sports – Bills at Packers, Week 14 analysis: Josh Allen is back",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-packers-week-14-analysis-062350709.html"
+      },
+      {
+        "titel": "Yahoo Sports – Matt LaFleur regrets kicking long field goal",
+        "url": "https://sports.yahoo.com/nfl/breaking-news/article/matt-lafleur-regrets-kicking-long-field-goal-a-miss-that-sparked-the-bills-comeback-win-over-the-packers-its-a-bad-decision-061508884.html"
+      },
+      {
+        "titel": "NBC Sports – Matt LaFleur: I wish we would have punted the football",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football"
+      },
+      {
+        "titel": "Sports Illustrated – Superman Returns: Josh Allen shakes off slump",
+        "url": "https://www.si.com/nfl/superman-josh-allen-shakes-off-slump-bills-steal-win-packers"
+      },
+      {
+        "titel": "CBS Sports – Packers vs. Bills final score, takeaways",
+        "url": "https://www.cbssports.com/nfl/news/packers-vs-bills-live-updates-score-highlights/live/"
+      },
+      {
+        "titel": "Fox Sports – Bills vs. Packers highlights",
+        "url": "https://www.foxsports.com/live-blog/nfl/bills-vs-packers-live-updates-score"
+      },
+      {
+        "titel": "A to Z Sports – 7 winners and 5 losers from Bills' comeback against Packers",
+        "url": "https://atozsports.com/nfl/buffalo-bills-news/winners-losers-bills-packers-josh-allen-james-cook-dj-moore-keon-coleman/"
+      },
+      {
+        "titel": "Yahoo Sports – AFC standings: what Bills' win means for Broncos, Chiefs",
+        "url": "https://sports.yahoo.com/nfl/articles/afc-standings-bills-win-over-051013178.html"
+      },
+      {
+        "titel": "Heavy – Bills' Week 15 path to clinching the AFC East",
+        "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-week-15-clinching-afc-east/"
+      },
+      {
+        "titel": "ESPN – Play-by-play Bills at Packers",
+        "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873122"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-14-ochtend.mp3",
+    "titel": "Ma 14 dec – Review: World Cup schaatsen Stavanger dag 3, United bij Crystal Palace · Dagupdate: nasleep Fury tegen Joshua · Seizoensthema",
+    "omschrijving": "Wie pakte op de slotdag in Stavanger het directe WK-ticket op de vijfhonderd meter, en hoe verging het United bij de hekkensluiter? Plus de nasleep van Cardiff, het seizoensthema over de Nederlandse schaatsmannen en de speler van de week; de Bills volgen rond acht uur in een aparte aflevering.",
+    "datum": "2026-12-14T06:00:00+01:00",
+    "links": [
+      {
+        "titel": "NOS – Kok haalt uit op 500 meter, voor het eerst dit WB-seizoen geen volledig Nederlands podium",
+        "url": "https://nos.nl/artikel/2643642-kok-haalt-uit-op-500-meter-voor-het-eerst-dit-wb-seizoen-geen-volledig-nederlands-podium"
+      },
+      {
+        "titel": "Mee met Oranje – Femke Kok wint drie keer op rij en moet door één punt alsnog naar het NK",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/femke-kok-angel-daleman-wk-ticket-500-meter-stavanger/"
+      },
+      {
+        "titel": "Mee met Oranje – Schulting slaat zonder Kok en Daleman toe op nieuw olympisch onderdeel",
+        "url": "https://meemetoranje.nl/schaatsen/nieuws/suzanne-schulting-fledderus-grevelt-goud-teamsprint-stavanger"
+      },
+      {
+        "titel": "Mee met Oranje – Nederlander klopt wereldrecordhouder Jílek na bizarre ontknoping",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/jorian-ten-cate-metodej-jilek-goud-massastart-stavanger/"
+      },
+      {
+        "titel": "Mee met Oranje – Groenewoud voorkomt vierde goud voor Wiklund",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/marijke-groenewoud-ongeslagen-massastart-afvalkoers-stavanger/"
+      },
+      {
+        "titel": "Mee met Oranje – Schaatsmannen teruggeworpen naar 1987",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/nederlandse-schaatsmannen-negatief-record-1987-jordan-stolz-stavanger/"
+      },
+      {
+        "titel": "Nieuws.nl – Kok wint 500 meter, Daleman naar WK afstanden",
+        "url": "https://nieuws.nl/sport/kok-wint-500-meter-daleman-pakt-ticket-voor-wk-afstanden"
+      },
+      {
+        "titel": "ESPN – Man United crisis deepens further at Crystal Palace",
+        "url": "http://www.espn.com/soccer/report/_/gameId/401879207"
+      },
+      {
+        "titel": "Sky Sports – Crystal Palace vs Man Utd: verslag",
+        "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win"
+      },
+      {
+        "titel": "ESPN – If Man United keep defending this way, relegation is certain",
+        "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis"
+      },
+      {
+        "titel": "manutd.com – Pochettino's press conference after Crystal Palace",
+        "url": "https://www.manutd.com/en/news/mauricio-pochettino-press-conference-after-crystal-palace-13-dec-2026"
+      },
+      {
+        "titel": "Crystal Palace – Frank hails 'incredible' feeling after United win",
+        "url": "https://www.cpfc.co.uk/news/homepage-hero-article/frank-hails-incredible-feeling-after-united-win/"
+      },
+      {
+        "titel": "The Analyst – Crystal Palace vs Manchester United stats",
+        "url": "https://theanalyst.com/articles/crystal-palace-vs-manchester-united-stats-premier-league-12-2026"
+      },
+      {
+        "titel": "SI – Man Utd player ratings vs Crystal Palace",
+        "url": "https://www.si.com/soccer/man-utd-player-ratings-vs-crystal-palace-egregious-defending-red-devils-relegation-zone-12-13-26"
+      },
+      {
+        "titel": "The Ring – Hearn over de jurering van Fury–Joshua",
+        "url": "https://www.ringmagazine.com/news/1AA8KhaxPjOiOHvAXLQLtm"
+      },
+      {
+        "titel": "Yahoo Sports – Fury's longtime manager calls on him to retire",
+        "url": "https://sports.yahoo.com/boxing/article/tyson-furys-longtime-manager-calls-on-him-to-retire-after-ugly-anthony-joshua-loss-age-is-catching-up-173819075.html"
+      },
+      {
+        "titel": "Sky Sports – No rematch clause for Fury vs Joshua",
+        "url": "https://www.skysports.com/boxing/news/13594843/fury-vs-joshua-no-rematch-clause-for-tyson-fury-vs-anthony-joshua-super-fight-end-this-guy-and-on-we-go"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-13-ochtend.mp3",
+    "titel": "Zo 13 dec – Review: World Cup schaatsen Stavanger dag 2, Fury tegen Joshua · Dagupdate",
+    "omschrijving": "Wie was er de baas op de duizend, de drieduizend en de vijfduizend meter in Stavanger, en hoe verging het Ghiotto en Daleman? Daarna het lang verwachte zwaargewichtgevecht in Cardiff: wat vertellen de cijfers, en wat nu?",
+    "datum": "2026-12-13T05:50:00+01:00",
+    "links": [
+      {
+        "titel": "NOS – Wiklund wint voor het eerst op 1.000 meter, Daleman komt net tekort in Stavanger",
+        "url": "https://nos.nl/artikel/2643489-wiklund-wint-voor-het-eerst-op-1-000-meter-daleman-komt-net-tekort-in-stavanger"
+      },
+      {
+        "titel": "NOS – Nuis pakt 99ste wereldbekermedaille, bietensap 'nekt' Bosker op vijf kilometer",
+        "url": "https://nos.nl/artikel/2643496-nuis-pakt-99ste-wereldbekermedaille-bietensap-nekt-bosker-op-vijf-kilometer"
+      },
+      {
+        "titel": "NOS – Na mentale inzinking flikt 37-jarige Nuis het weer",
+        "url": "https://nos.nl/artikel/2643536-na-mentale-inzinking-flikt-37-jarige-nuis-het-weer-hij-is-een-echte-kampioen"
+      },
+      {
+        "titel": "Eurosport – Wiklund schrijft geschiedenis, Groenewoud en Beune op podium 3000 meter",
+        "url": "https://www.eurosport.nl/schaatsen/stavanger/2026-2027/wereldbeker-stavanger-2026-ragne-wiklund-schrijft-geschiedenis-in-stavanger-marijke-groenewoud-en-joy-beune-mee-op-het-podium-op-3000-meter_sto23364026/story.shtml"
+      },
+      {
+        "titel": "Mee met Oranje – Daleman heeft eerste WK-ticket op zak",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/angel-daleman-wk-ticket-1000-meter-stavanger-femke-kok/"
+      },
+      {
+        "titel": "Mee met Oranje – Nederlandse schaatsmannen moeten dieptepunt uit 1987 afwenden",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/nederlandse-schaatsmannen-negatief-record-5000-meter-stavanger/"
+      },
+      {
+        "titel": "Nieuws.nl – Eitrem wint 5000 meter in baanrecord",
+        "url": "https://nieuws.nl/sport/schaatser-eitrem-wint-voor-eigen-publiek-5000-meter-in-baanrecord"
+      },
+      {
+        "titel": "Schaatsgekkies – Programma World Cup 4 Stavanger",
+        "url": "https://schaatsgekkies.nl/2026/12/11/programma-schaatsen-wereldbeker-world-cup-4-wereldbeker-schaatsen-stavanger-noorwegen/"
+      },
+      {
+        "titel": "ESPN – Joshua defeats Fury to settle rivalry, but fans left unimpressed",
+        "url": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing"
+      },
+      {
+        "titel": "ESPN – For Anthony Joshua, the long wait to fight Tyson Fury was worth it",
+        "url": "https://www.espn.com/boxing/story/_/id/50757601/anthony-joshua-tyson-fury-cardiff-boxing-worth-it"
+      },
+      {
+        "titel": "Yahoo Sports – Joshua wins dreadful fight over Fury",
+        "url": "https://sports.yahoo.com/boxing/live/tyson-fury-vs-anthony-joshua-live-results-round-by-round-updates-ring-walks-for-todays-netflix-fight-140000082.html"
+      },
+      {
+        "titel": "Forbes – Joshua outclassed Fury, ignore the terrible scorecard",
+        "url": "https://www.forbes.com/sites/brianmazique/2026/12/11/anthony-joshua-outclassed-tyson-fury-ignore-the-terrible-scorecard-and-the-casuals/"
+      },
+      {
+        "titel": "Sporting Life – Post-fight analysis Fury vs Joshua",
+        "url": "https://www.sportinglife.com/boxing/news/tyson-fury-vs-anthony-joshua-post-fight-analysis-after-aj-wins-netflix-snoozefest/236004"
+      },
+      {
+        "titel": "Max Boxing – Joshua wins majority decision",
+        "url": "https://www.maxboxing.com/news/fury-v-joshua-result-joshua-wins-majority-decision"
+      },
+      {
+        "titel": "GiveMeSport – Fury vs Joshua punch stats",
+        "url": "https://www.givemesport.com/tyson-fury-anthony-joshua-punch-stats-boxing/"
+      },
+      {
+        "titel": "NBC Sports – Bills vs Packers Sunday Night Football: how to watch",
+        "url": "https://www.nbcsportsbayarea.com/nfl/bills-packers-sunday-night-football-week-14-how-to-watch-nbc-peacock/1986408/"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-12-ochtend.mp3",
+    "titel": "Za 12 dec – Review: World Cup schaatsen Stavanger dag 1 · Dagupdate: Picnic PostNL, Schachmann, Bol, Almgren · Preview: Bills in Green Bay, United bij Crystal Palace",
+    "omschrijving": "Wie was de snelste in de Nederlandse strijd op de vijfhonderd meter in Stavanger, en wat betekent het voor het WK-ticket? Daarna een licentieschok in het wielrennen en de vooruitblik op de Bills in een ijskoud Lambeau en United in de degradatiekraker op Selhurst Park.",
+    "datum": "2026-12-12T06:05:00+01:00",
+    "links": [
+      {
+        "titel": "NOS – Historisch Nederlands podium op 500 meter in Stavanger",
+        "url": "https://nos.nl/artikel/2643367"
+      },
+      {
+        "titel": "NOS – Diniz snelt naar eerste wereldbekermedaille, Nuis toont karakter",
+        "url": "https://nos.nl/artikel/2643380-diniz-snelt-naar-eerste-wereldbekermedaille-nuis-toont-karakter-in-stavanger"
+      },
+      {
+        "titel": "NOS – Kok na moeilijke weken terug aan de top",
+        "url": "https://nos.nl/artikel/2643419-kok-na-moeilijke-weken-terug-aan-de-top-extra-techniektraining-was-nodig"
+      },
+      {
+        "titel": "NOS – Wereldbeker Stavanger: eerste WK-startbewijzen op het spel",
+        "url": "https://nos.nl/artikel/2643268-wereldbeker-schaatsen-in-stavanger-eerste-wk-startbewijzen-op-het-spel"
+      },
+      {
+        "titel": "Omrop Fryslân – Femke Kok wint 500 meter in Noorwegen",
+        "url": "https://www.omropfryslan.nl/nl/nieuws/19027953"
+      },
+      {
+        "titel": "Meemetoranje – Beune en Wiklund op de 1500 meter",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/joy-beune-ragne-wiklund-1500-meter-stavanger-wk-ticket/"
+      },
+      {
+        "titel": "Meemetoranje – Kok tegen Daleman op de 500 meter",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/femke-kok-angel-daleman-500-meter-stavanger/"
+      },
+      {
+        "titel": "Schaatsen.nl – Tim Prins ontbreekt in selectie Stavanger",
+        "url": "https://www.schaatsen.nl/nieuws/tim-prins-ontbreekt-in-selectie-stavanger/"
+      },
+      {
+        "titel": "Cyclingnews – Picnic PostNL begin legal battle after WorldTour rejection",
+        "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-begin-legal-battle-with-uci-after-shock-rejection-of-worldtour-licences-for-2027/"
+      },
+      {
+        "titel": "WielerFlits – Vijf vragen over de afgewezen WorldTour-licentie van Picnic PostNL",
+        "url": "https://wielerflits.nl/nieuws/vijf-vragen-over-de-afgewezen-worldtour-licentie-van-picnic-postnl"
+      },
+      {
+        "titel": "WielerFlits – Netcompany INEOS maakt selectie compleet met ervaren Duitser",
+        "url": "https://www.wielerflits.nl/nieuws/netcompany-ineos-maakt-selectie-compleet-met-ervaren-duitser/"
+      },
+      {
+        "titel": "Eurosport.de – Schachmann vor Unterschrift bei Netcompany INEOS",
+        "url": "https://www.eurosport.de/radsport/maximilian-schachmann-vor-unterschrift-bei-netcompany-ineos-schnelle-trainingslager-abreise-bei-franzoesischem-team_sto23362732/story.shtml"
+      },
+      {
+        "titel": "ESPN NL – FC Twente vrij dit weekend",
+        "url": "https://www.espn.nl/voetbal/artikel/_/id/17612243/fc-twente-vrij-dit-weekend-vriendenloterij-eredivisie"
+      },
+      {
+        "titel": "ESPN NL – Weghorst, Van Rooij en Adelgaard rest van kalenderjaar niet meer in actie",
+        "url": "https://www.espn.nl/voetbal/artikel/_/id/17615418/blessures-bij-weghorst-van-rooij-en-adelgaard-rest-van-kalenderjaar-niet-meer-in-actie"
+      },
+      {
+        "titel": "World Athletics – Broeders-Bol and Lyles return to Boston",
+        "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour/news/boston-indoor-grand-prix-2026-broeders-bol-lyles-return"
+      },
+      {
+        "titel": "Canadian Running – Almgren will not run a 2027 spring race",
+        "url": "https://runningmagazine.ca/sections/runs-races/swedish-star-andreas-almgren-will-not-run-a-2027-spring-race/"
+      },
+      {
+        "titel": "ESPN – Bills OLB Greg Rousseau ruled out vs. Packers",
+        "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers"
+      },
+      {
+        "titel": "Buffalo Bills – Injury report vs. Packers, week 14",
+        "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14"
+      },
+      {
+        "titel": "Packers.com – Packers list five questionable, rule out two vs. Bills",
+        "url": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report"
+      },
+      {
+        "titel": "ESPN – Packers' rush defense and Micah Parsons ahead of SNF",
+        "url": "https://www.espn.com/nfl/story/_/id/50733352/packers-bills-snf-rush-defense-micah-parsons"
+      },
+      {
+        "titel": "Packers.com – Micah Parsons: 'This is a hunt game'",
+        "url": "https://www.packers.com/news/micah-parsons-on-facing-josh-allen-this-is-a-hunt-game-2026"
+      },
+      {
+        "titel": "Yahoo Sports – Matt LaFleur warns Packers about Bills",
+        "url": "https://sports.yahoo.com/nfl/articles/matt-lafleur-warns-packers-bills-210003858.html"
+      },
+      {
+        "titel": "Yahoo Sports – Bills' updated AFC playoff picture",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-updated-afc-playoff-picture-144000493.html"
+      },
+      {
+        "titel": "Heavy – Joe Brady on Josh Allen's turnover problem",
+        "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-joe-brady-breaks-silence-josh-allen-turnover-problem/"
+      },
+      {
+        "titel": "Athlon Sports – Bills face pass-rush decision after Rousseau injury (Locked On Bills)",
+        "url": "https://athlonsports.com/nfl/buffalo-bills/bills-face-pass-rush-decision-after-greg-rousseau-injury"
+      },
+      {
+        "titel": "CBS Sports – Pete Prisco's week 14 picks",
+        "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/"
+      },
+      {
+        "titel": "ESPN – Bills at Packers (wedstrijdpagina)",
+        "url": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers"
+      },
+      {
+        "titel": "The Analyst (Opta) – Crystal Palace vs Man Utd prediction",
+        "url": "https://theanalyst.com/articles/crystal-palace-vs-man-utd-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "titel": "ESPN – Crystal Palace vs Manchester United team news",
+        "url": "https://www.espn.com/soccer/story/_/id/50751629/crystal-palace-vs-manchester-united-team-news-injury-updates"
+      },
+      {
+        "titel": "manutd.com – Pochettino: we need to believe",
+        "url": "https://www.manutd.com/en/news/mauricio-pochettino-we-need-to-believe"
+      },
+      {
+        "titel": "cpfc.co.uk – Thomas Frank previews Manchester United",
+        "url": "https://www.cpfc.co.uk/news/first-team/thomas-frank-previews-manchester-united-the-fans-will-play-a-huge-part/"
+      },
+      {
+        "titel": "Sky Sports – Jagiellonia 2-2 Crystal Palace",
+        "url": "https://www.skysports.com/football/news/13622439/jagiellonia-bialystok-2-2-crystal-palace-thomas-franks-side-lose-lead-for-third-game-running-in-europa-league-draw"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-11-ochtend.mp3",
+    "titel": "Vr 11 dec – Review: Twente in Randers tegen AGF · Dagupdate: Rousseau, ontslag bij de Chargers, wereldbeker schaatsen",
+    "omschrijving": "Hoe verging het een gehavend Twente in Denemarken, en wat betekent het voor de Europese rekensom? Daarna de knie van Rousseau, een ontslag in Los Angeles en de start van de wereldbeker in Stavanger.",
+    "datum": "2026-12-11T06:00:00+01:00",
+    "links": [
+      {
+        "titel": "NOS – Gehavend Twente ondanks 1-0 nederlaag bij Aarhus naar tussenronde",
+        "url": "https://nos.nl/artikel/2643254-gehavend-twente-ondanks-1-0-nederlaag-bij-aarhus-naar-tussenronde-in-conference-league"
+      },
+      {
+        "titel": "Voetbal International – Pover FC Twente geeft goede uitgangspositie uit handen in Denemarken",
+        "url": "https://www.vi.nl/nieuws/pover-fc-twente-geeft-goede-uitgangspositie-uit-handen-in-denemarken"
+      },
+      {
+        "titel": "RTV Oost – Lees terug: gehavend FC Twente onderuit bij Aarhus",
+        "url": "https://www.oost.nl/nieuws/3728803/lees-terug-gehavend-fc-twente-onderuit-bij-aarhus-maken-het-onszelf-moeilijk"
+      },
+      {
+        "titel": "Voetbalzone – FC Twente verliest ook bij Aarhus GF",
+        "url": "https://www.voetbalzone.nl/nieuws/fc-twente-verliest-ook-bij-aarhus-gf-en-moet-vrezen-voor-tussenronde-conference-league/blt9639b04c65e3d63d"
+      },
+      {
+        "titel": "Twente Insite – Zwak FC Twente stelt teleur tegen Aarhus GF",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/zwak-fc-twente-stelt-teleur-tegen-aarhus-gf-en-lijdt-derde-nederlaag-op-rij"
+      },
+      {
+        "titel": "VoetbalPrimeur – FC Twente op rapport na Aarhus",
+        "url": "https://voetbalprimeur.nl/nieuws/2168832/de-rapportcijfers-na-aarhus-fc-twente.html"
+      },
+      {
+        "titel": "NL Times – FC Twente suffer second straight European defeat",
+        "url": "https://nltimes.nl/2026/12/10/fc-twente-suffer-second-straight-european-defeat-1-0-loss-agf-aarhus"
+      },
+      {
+        "titel": "Flashscore – Aarhus teenager's 40-yard solo goal sinks Twente",
+        "url": "https://www.flashscore.com/news/soccer-conference-league-aarhus-teenager-s-40-yard-solo-goal-sinks-twente-in-famous-danish-win/I3q3HfPi/"
+      },
+      {
+        "titel": "ESPN – AGF vs FC Twente (statistieken)",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915795"
+      },
+      {
+        "titel": "Packers.com – Packers-Bills injury report (10 dec)",
+        "url": "https://www.packers.com/news/packers-bills-injury-report-dec-10-2026"
+      },
+      {
+        "titel": "Buffalo Rumblings – Greg Rousseau remains sidelined",
+        "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147384/bills-packers-pass-rushers-trending-in-opposite-directions"
+      },
+      {
+        "titel": "Athlon Sports – Bills linebacker highlights injury report",
+        "url": "https://athlonsports.com/nfl/buffalo-bills/bills-linebacker-highlights-injury-report-ahead-of-packers-match"
+      },
+      {
+        "titel": "A to Z Sports – Greg Rousseau knee injury update",
+        "url": "https://atozsports.com/nfl/buffalo-bills-news/greg-rousseau-knee-injury-update/"
+      },
+      {
+        "titel": "NBC Sports – Chargers fire offensive coordinator Mike McDaniel",
+        "url": "https://www.nbcsportsbayarea.com/nfl/chargers-fire-offensive-coordinator-mike-mcdaniel/1986427/"
+      },
+      {
+        "titel": "Hawaii Tribune-Herald (AP) – Chargers fire OC Mike McDaniel after falling to 1-11",
+        "url": "https://www.hawaiitribune-herald.com/2026/12/08/sports/chargers-fire-oc-mike-mcdaniel-after-falling-to-1-11-and-out-of-playoff-contention/"
+      },
+      {
+        "titel": "Schaatsgekkies – Programma World Cup 4 Stavanger",
+        "url": "https://schaatsgekkies.nl/2026/12/10/programma-schaatsen-wereldbeker-world-cup-4-wereldbeker-schaatsen-stavanger-noorwegen/"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-10-ochtend.mp3",
+    "titel": "Do 10 dec – Dagupdate: Rousseau, Schachmann, Twente-ziekenboeg, United · Preview: World Cup schaatsen Stavanger",
+    "omschrijving": "Hoe staat het met de knie van Rousseau, en landt Schachmann bij INEOS? Daarna de vooruitblik op de wereldbeker in Stavanger: Daleman tegen Kok, Ghiotto tegen Jílek en de eerste teamsprint.",
+    "datum": "2026-12-10T05:58:00+01:00",
+    "links": [
+      {
+        "titel": "Yahoo Sports – Bills-Packers injury report: all eyes on Greg Rousseau",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-packers-injury-report-eyes-224706745.html"
+      },
+      {
+        "titel": "Buffalo Rumblings – Greg Rousseau headlines Bills-Packers injury report",
+        "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147317/greg-rousseau-headlines-bills-packers-injury-report"
+      },
+      {
+        "titel": "Yahoo Sports – Packers-Bills Wednesday injury report",
+        "url": "https://sports.yahoo.com/nfl/articles/packers-bills-wednesday-injury-report-234134129.html"
+      },
+      {
+        "titel": "Packers.com – Packers-Bills injury report",
+        "url": "https://www.packers.com/news/packers-bills-injury-report-dec-9-2026"
+      },
+      {
+        "titel": "Eurosport.de – Schachmann vor Unterschrift bei Netcompany-Ineos",
+        "url": "https://www.eurosport.de/radsport/maximilian-schachmann-vor-unterschrift-bei-netcompany-ineos-schnelle-trainingslager-abreise-bei-franzoesischem-team_sto23362732/story.shtml"
+      },
+      {
+        "titel": "CyclingFlash – Schachmann leaves XEFI Group after two days",
+        "url": "https://cyclingflash.com/news/plot-twist-maximilian-schachmann-leaves-xefi-group"
+      },
+      {
+        "titel": "Cycling Up To Date – Netcompany INEOS nears late 2027 roster fix",
+        "url": "https://cyclinguptodate.com/cycling/netcompany-ineos-nears-late-2027-roster-fix-two-time-paris-nice-winner-reportedly-backs-out-of-xefi-deal"
+      },
+      {
+        "titel": "Voetbalzone – Van den Brom: 'Dit heb ik nog nooit meegemaakt'",
+        "url": "https://www.voetbalzone.nl/nieuws/john-van-den-brom-vol-ongeloof-op-persconferentie-fc-twente-dit-heb-ik-nog-nooit-meegemaakt/blt4f3509e8eca4b7dd"
+      },
+      {
+        "titel": "Twente Insite – UEFA-regels zorgen voor onbegrip rond persconferentie",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/uefa-regels-zorgen-voor-onbegrip-rond-persconferentie-fc-twente-er-is-geen-hond-hier"
+      },
+      {
+        "titel": "World Soccer Talk – Manchester United news, December 9",
+        "url": "https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-9-2026/"
+      },
+      {
+        "titel": "Dave.sport – De Ligt backs Pochettino: 'not a magician'",
+        "url": "https://dave.sport/news/matthijs-de-ligt-mauricio-pochettino-man-utd-leipzig/"
+      },
+      {
+        "titel": "Eurosport – Wereldbeker Stavanger: jacht op WK-tickets, volledig programma",
+        "url": "https://www.eurosport.nl/schaatsen/stavanger/2026-2027/wereldbeker-stavanger-2026-nederlandse-schaatstoppers-jagen-in-stavanger-op-wk-tickets-in-cruciaal-weekend-volledig-programma_sto23362974/story.shtml"
+      },
+      {
+        "titel": "Schaatsen.nl – Tim Prins ontbreekt in selectie Stavanger",
+        "url": "https://www.schaatsen.nl/nieuws/tim-prins-ontbreekt-in-selectie-stavanger/"
+      },
+      {
+        "titel": "Mee met Oranje – Wijzigingen voor World Cup Stavanger",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/tim-prins-afmelding-wereldbeker-schaatsen-stavanger/"
+      },
+      {
+        "titel": "Sport2u – Coppa del Mondo a Stavanger: quattordici azzurri, il programma",
+        "url": "https://sport2u.tv/speed-skating-coppa-del-mondo-a-stavanger-dall11-al-13-dicembre-quattordici-azzurri-in-pista-con-davide-ghiotto-daniele-di-stefano-e-linda-rossi-il-programma-completo"
+      },
+      {
+        "titel": "OA Sport – I convocati dell'Italia per Stavanger",
+        "url": "https://www.oasport.it/2026/12/speed-skating-i-convocati-dellitalia-per-la-tappa-di-coppa-del-mondo-a-stavanger/"
+      },
+      {
+        "titel": "Radio Prague – Jílek wins second consecutive World Cup 5000m",
+        "url": "https://english.radio.cz/czech-speed-skater-jilek-wins-second-consecutive-world-cup-5000m-race-8903128"
+      },
+      {
+        "titel": "NOS – Jílek verbetert in Thialf wereldrecord 10.000 meter",
+        "url": "https://nos.nl/artikel/2642415-tsjechisch-schaatstalent-jilek-verbetert-in-thialf-wereldrecord-10-000-meter"
+      },
+      {
+        "titel": "NOS – Nederlandse mannen vallen in Thialf opnieuw uit de toon",
+        "url": "https://nos.nl/artikel/2642684-nederlandse-mannen-vallen-in-thialf-opnieuw-uit-de-toon-wat-is-er-aan-de-hand"
+      },
+      {
+        "titel": "NOS – Bevrijdende zege voor Kok op 500 meter in Thialf",
+        "url": "https://nos.nl/artikel/2642567-bevrijdende-zege-voor-kok-op-500-meter-in-thialf-weer-nederlands-podium"
+      },
+      {
+        "titel": "Omroep West – Daleman wint na de 1000 meter ook de 500 meter",
+        "url": "https://www.omroepwest.nl/sport/5169255/angel-daleman-wint-na-de-1000-meter-ook-de-500-meter"
+      },
+      {
+        "titel": "TVGids – NOS Sport schaatsen wereldbeker Stavanger",
+        "url": "https://www.tvgids.nl/sport/nos-sport-schaatsen-wereldbeker-stavanger"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-09-united.mp3",
+    "titel": "Wo 9 dec – Extra: Review United tegen Leipzig (Champions League)",
+    "omschrijving": "De Champions League-avond van United op Old Trafford, die in de ochtendshow ontbrak. Hoe hield United het hoofd boven water tegen Leipzig, en wat betekent het voor de tabel?",
+    "datum": "2026-12-09T10:15:00+01:00",
+    "links": [
+      {
+        "titel": "ESPN – Man United 1-1 RB Leipzig: as it happened",
+        "url": "https://www.espn.com/soccer/story/_/id/50722967/man-united-rb-leipzig-live-champions-league-updates"
+      },
+      {
+        "titel": "Sky Sports – Man Utd 1-1 RB Leipzig report",
+        "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691"
+      },
+      {
+        "titel": "Al Jazeera – Manchester United survive Leipzig onslaught",
+        "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point"
+      },
+      {
+        "titel": "The National – Man United player ratings v RB Leipzig",
+        "url": "https://www.thenationalnews.com/sport/football/2026/12/09/man-united-player-ratings-v-rb-leipzig-mount-8-fernandes-5-heaven-4/"
+      },
+      {
+        "titel": "TEAMtalk – Pochettino: 'It's only a matter of time'",
+        "url": "https://www.teamtalk.com/manchester-united/mauricio-pochettino-delivers-verdict-leipzig-champions-league-draw"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-09-ochtend.mp3",
+    "titel": "Wo 9 dec – Dagupdate: Josh Allen, Tejada, schaatsselectie, blessures Twente, Yoro · Preview: Twente tegen AGF",
+    "omschrijving": "Wat is er aan de hand met Josh Allen, en hoe komt Twente de week door zonder drie vaste krachten? Plus een opgeblazen INEOS-transfer, de selectie voor Stavanger en een boze Pochettino, en dan de vooruitblik op Twente in Randers.",
+    "datum": "2026-12-09T05:58:00+01:00",
+    "links": [
+      {
+        "titel": "ESPN – What's going on with Josh Allen?",
+        "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
+      },
+      {
+        "titel": "Sky Sports – Josh Allen is not the problem (Neil Reynolds)",
+        "url": "https://www.skysports.com/nfl/news/13621531/josh-allen-is-not-the-problem-and-needs-more-help-from-buffalo-bills-amid-concerning-form-says-neil-reynolds"
+      },
+      {
+        "titel": "Sportskeeda – Orlovsky sounds alarm on Josh Allen",
+        "url": "https://www.sportskeeda.com/nfl/news-josh-allen-good-five-weeks-dan-orlovsky-sounds-alarm-bills-qb-another-setback-vs-patriots"
+      },
+      {
+        "titel": "Yahoo Sports – Bills vs. Packers injury update: lineman in walking boot",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html"
+      },
+      {
+        "titel": "Heavy – Concerning injury news on Greg Rousseau",
+        "url": "https://heavy.com/sports/nfl/buffalo-bills/concerning-injury-news-greg-rousseau/"
+      },
+      {
+        "titel": "Yahoo Sports – Joe Brady confirms Keon Coleman returns",
+        "url": "https://sports.yahoo.com/nfl/articles/joe-brady-confirms-keon-coleman-192800227.html"
+      },
+      {
+        "titel": "Bleacher Report – Coaching dominoes after Chargers fire Mike McDaniel",
+        "url": "https://bleacherreport.com/articles/25542682-predicting-next-nfl-coaching-dominoes-fall-after-chargers-fire-oc-mike-mcdaniel"
+      },
+      {
+        "titel": "Sporza – Contract Tejada versnipperd nog voor hij in dienst was",
+        "url": "https://sporza.be/nl/2026/11/27/contract-versnipperd-nog-voor-hij-in-dienst-was-harold-tejada-verlaat-netcompany-ineos-na-afwijkingen-in-bloedpaspoort~1795798460386/"
+      },
+      {
+        "titel": "Escape Collective – Tejada provisionally suspended, INEOS deal called off",
+        "url": "https://escapecollective.com/tejada-provisionally-suspended-for-bio-passport-anomalies-netcompany-ineos-deal-called-off/"
+      },
+      {
+        "titel": "Cycling Up To Date – 'A huge blow for INEOS'",
+        "url": "https://cyclinguptodate.com/cycling/its-a-huge-blow-for-ineos-british-team-on-the-back-foot-and-with-places-to-fill-after-harold-tejadas-suspension"
+      },
+      {
+        "titel": "Meemetoranje – Tim Prins meldt zich af voor Stavanger",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/tim-prins-afmelding-wereldbeker-schaatsen-stavanger/"
+      },
+      {
+        "titel": "Schaatsgekkies – Programma World Cup 4 Stavanger",
+        "url": "https://schaatsgekkies.nl/2026/12/08/programma-schaatsen-wereldbeker-world-cup-4-wereldbeker-schaatsen-stavanger-noorwegen/"
+      },
+      {
+        "titel": "NOS – Twente mist geblesseerde Adelgaard, Weghorst en Van Rooij in restant 2026",
+        "url": "https://nos.nl/artikel/2642886-twente-mist-geblesseerde-adelgaard-weghorst-en-van-rooij-in-restant-2026"
+      },
+      {
+        "titel": "VI – FC Twente komt met slecht nieuws over Weghorst, Van Rooij en Adelgaard",
+        "url": "https://www.vi.nl/nieuws/fc-twente-komt-met-slecht-nieuws-over-weghorst-van-rooij-en-adelgaard"
+      },
+      {
+        "titel": "Twente Insite – FC Twente kiest niet voor extra spits",
+        "url": "https://twenteinsite.nl/fc-twente-nieuws/fc-twente-kiest-niet-voor-extra-spits-tweetal-mag-deze-winter-vertrekken"
+      },
+      {
+        "titel": "ESPN – Pochettino blames rushed warm-up for Yoro injury",
+        "url": "https://global.espn.com/football/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests"
+      },
+      {
+        "titel": "Goal – 'Players are human, not machines!'",
+        "url": "https://www.goal.com/en-us/news/-human-machines-mauricio-pochettino-furious-premier-league-attack-leny-yoro-injury-/bltef673fb061dc85f5"
+      },
+      {
+        "titel": "Twente Insite – Harde klap voor Aarhus: clubtopscorer mist treffen met FC Twente",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/harde-klap-voor-aarhus-clubtopscorer-mist-treffen-met-fc-twente"
+      },
+      {
+        "titel": "Twente Insite – Aarhus ontsnapt op valreep in generale",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/aarhus-ontsnapt-op-valreep-aan-nieuwe-blamage-in-generale-richting-duel-met-fc-twente"
+      },
+      {
+        "titel": "Sports Mole – Aarhus vs. FC Twente preview",
+        "url": "https://www.sportsmole.co.uk/football/aarhus/europa-conference-league/preview/aarhus-vs-fc-twente-prediction-team-news-lineups_610755.html"
+      },
+      {
+        "titel": "Tips.gg – AGF Aarhus vs Twente prediction",
+        "url": "https://tips.gg/article/agf-aarhus-vs-twente-10-12-2026/"
+      },
+      {
+        "titel": "Toffeeweb – AGF v FC Twente preview",
+        "url": "https://www.toffeeweb.com/agf-v-fc-twente-betting-tips-europa-conference-league-10-12-2026/"
+      },
+      {
+        "titel": "UEFA – Conference League fixtures and results by team",
+        "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-217779a8ad3a-b4c75bb82a48-1000--conference-league-league-phase-fixtures-and-results-by-team/"
+      },
+      {
+        "titel": "FotMob – AGF",
+        "url": "https://www.fotmob.com/teams/8071/overview/agf"
+      },
+      {
+        "titel": "NL Times – PSV stun AZ with last-gasp winner",
+        "url": "https://nltimes.nl/2026/12/06/psv-stun-az-last-gasp-winner-91st-minute-equaliser"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-07-review.mp3",
+    "titel": "Reviewshow – De Bills in Foxborough, Twente in Deventer en United tegen Coventry",
+    "omschrijving": "Hoe liep de rematch tegen de Patriots af, en wat vond Amerika van dat ene besluit in de slotminuten? Plus de knotsgekke derby in Deventer, een vertraagde middag op Old Trafford, schaatsen in Thialf en de speler en het cijfer van de week.",
+    "datum": "2026-12-07T05:53:54+01:00",
+    "links": [
+      {
+        "titel": "CBS Sports – Bills vs. Patriots gametracker recap",
+        "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261206_BUF@NE/"
+      },
+      {
+        "titel": "Buffalobills.com – Patriots 26, Bills 24",
+        "url": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
+      },
+      {
+        "titel": "Buffalobills.com – Top 3 things we learned from Bills at Patriots",
+        "url": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-at-patriots-week-13"
+      },
+      {
+        "titel": "ESPN – Bills' Joe Brady: no regrets not trying go-ahead field goal",
+        "url": "https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots"
+      },
+      {
+        "titel": "ESPN – Keon Coleman inactive for 'disciplinary' reason",
+        "url": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose"
+      },
+      {
+        "titel": "NFL.com – Week 13: What we learned from Sunday's games",
+        "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games"
+      },
+      {
+        "titel": "Boston Globe – Bills felt out of synch",
+        "url": "https://www.bostonglobe.com/2026/12/06/sports/nfl-bills-reaction-to-patriots-loss/"
+      },
+      {
+        "titel": "Yahoo Sports – Joe Brady: I'd call the same play again",
+        "url": "https://sports.yahoo.com/nfl/articles/joe-brady-id-again-call-013224979.html"
+      },
+      {
+        "titel": "Yahoo Sports – Mike Vrabel's reaction to DeVito",
+        "url": "https://sports.yahoo.com/nfl/articles/mike-vrabels-two-word-reaction-030038753.html"
+      },
+      {
+        "titel": "Yahoo Sports – 5 momentous plays in Week 13 (analytics-debat)",
+        "url": "https://sports.yahoo.com/nfl/article/5-momentous-plays-in-week-13-buffalos-fourth-down-decision-spurs-more-heated-analytics-debates-022315619.html"
+      },
+      {
+        "titel": "Bleacher Report – Josh Allen 'felt like I was in'",
+        "url": "https://bleacherreport.com/articles/25542307-josh-allen-felt-i-was-end-zone-failed-goal-line-sneak-bills-loss-patriots"
+      },
+      {
+        "titel": "NBC Boston – Late goal-line stand propels Pats to upset win",
+        "url": "https://www.nbcboston.com/news/local/live-updates-patriots-bills-score-highlights-video-analysis/4060022/"
+      },
+      {
+        "titel": "Buffalo Rumblings – Buffalo too predictable on offense",
+        "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147099/bills-at-patriots-week-13-analysis-buffalo-too-predictable-on-offense"
+      },
+      {
+        "titel": "Patriots.com – Game observations: 8 takeaways",
+        "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-upset-win-over-the-bills-in-week-13"
+      },
+      {
+        "titel": "Jammin 99.9 – Don't blame Joe Brady for trusting Josh Allen",
+        "url": "https://www.jammin999fm.com/2026/12/07/dont-blame-joe-brady-for-trusting-josh-allen-on-fourth-and-goal-in-the-bills-loss-to-the-patriots/"
+      },
+      {
+        "titel": "SI – Greg Rousseau injury update",
+        "url": "https://www.si.com/nfl/bills/onsi/greg-rousseau-injury-update-bills-star-week-14-status-question"
+      },
+      {
+        "titel": "ESPN – Bills at Patriots play-by-play",
+        "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873105"
+      },
+      {
+        "titel": "VI – Twente is tweede plek kwijt: Go Ahead wint derby met vuurwerkincident",
+        "url": "https://www.vi.nl/nieuws/twente-is-tweede-plek-kwijt-go-ahead-wint-derby-met-opmerkelijk-vuurwerkincident"
+      },
+      {
+        "titel": "VI – Frustraties lopen hoog op bij Twente: 'Ik kook van woede'",
+        "url": "https://www.vi.nl/nieuws/frustraties-lopen-hoog-op-bij-twente-ik-kook-van-woede"
+      },
+      {
+        "titel": "NOS – Twente zakt van plaats twee naar drie",
+        "url": "https://nos.nl/artikel/2642596-twente-zakt-van-plaats-twee-naar-drie-door-nederlaag-bij-go-ahead-eagles"
+      },
+      {
+        "titel": "Voetbalprimeur – FC Twente verliest knotsgek duel na stillegging",
+        "url": "https://www.voetbalprimeur.nl/nieuws/2166993/fc-twente-verliest-knotsgek-duel-van-go-ahead-eagles-na-stillegging.html"
+      },
+      {
+        "titel": "Go Ahead Eagles – Derby van het Oosten is een prooi voor Go Ahead: 3-2",
+        "url": "https://www.ga-eagles.nl/derby-van-het-oosten-is-een-prooi-voor-go-ahead-eagles-3-2/"
+      },
+      {
+        "titel": "TwenteInSite – Liveblog: hectische tweede helft",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-lijdt-na-hectische-tweede-helft-nederlaag-in-derby-tegen-go-ahead-eagles"
+      },
+      {
+        "titel": "TwenteInSite – Pröpper: 'Dat doen ze slim hier'",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/propper-wijst-naar-staking-na-nederlaag-tegen-go-ahead-dat-doen-ze-slim-hier"
+      },
+      {
+        "titel": "FCUpdate – Zerrouki haalt hard uit: 'Onacceptabel'",
+        "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/zerrouki-haalt-hard-uit-na-pijnlijke-nederlaag-fc-twente-onacceptabel"
+      },
+      {
+        "titel": "Twentefans – Oosting: 'Ik vond hem geweldig'",
+        "url": "https://www.twentefans.nl/joseph-oosting-genoot-van-zege-op-fc-twente-ik-vond-hem-geweldig/"
+      },
+      {
+        "titel": "fctwente.nl – Laatste competitiewedstrijd in de Grolsch Veste in 2026",
+        "url": "https://fctwente.nl/nieuws/nieuwsbrief-zondag-laatste-competitiewedstrijd-in-de-grolsch-veste-in-2026"
+      },
+      {
+        "titel": "Sky Sports – Man Utd 3-1 Coventry: Pochettino earns first win",
+        "url": "https://www.skysports.com/football/news/13619615/man-utd-3-1-coventry-mauricio-pochettino-earns-first-win-after-fan-protests-delay-kick-off-at-old-trafford"
+      },
+      {
+        "titel": "ESPN – One win won't stop fan protests",
+        "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington"
+      },
+      {
+        "titel": "The National – Man United player ratings v Coventry",
+        "url": "https://www.thenationalnews.com/sport/football/2026/12/06/man-united-player-ratings-v-coventry-cunha-8-fernandes-8-santos-7/"
+      },
+      {
+        "titel": "NOS – Jílek verbetert in Thialf wereldrecord 10.000 meter",
+        "url": "https://nos.nl/artikel/2642415-tsjechisch-schaatstalent-jilek-verbetert-in-thialf-wereldrecord-10-000-meter"
+      },
+      {
+        "titel": "Mee Met Oranje – Femke Kok slaat terug in Thialf",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/femke-kok-goud-500-meter-thialf-daleman-schulting/"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-05-preview.mp3",
+    "titel": "Previewshow – FC Twente tegen Go Ahead Eagles en Buffalo Bills tegen New England Patriots",
+    "omschrijving": "Twente speelt zondag om 14.30 uur in Deventer bij oud-trainer Oosting, zonder de geblesseerde Nijstad. De Bills spelen om 22.25 uur Nederlandse tijd de rematch in Foxborough tegen de Patriots met invaller-quarterback DeVito.",
+    "datum": "2026-12-05T08:00:00+01:00",
+    "links": [
+      {
+        "titel": "Voetbalkeus – Go Ahead Eagles - FC Twente: voorbeschouwing en opstellingen",
+        "url": "https://voetbalkeus.nl/wedstrijden/go-ahead-eagles-fc-twente/"
+      },
+      {
+        "titel": "bet365 Nieuws – Go Ahead Eagles - FC Twente: opstellingen, tv-gids, h2h, vorm",
+        "url": "https://news.bet365.nl/nl-nl/article/go-ahead-eagles-fc-twente-in-eredivisie-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026120214463066352"
+      },
+      {
+        "titel": "TwenteInSite – FC Twente mist vijf spelers in belangrijk uitduel tegen Go Ahead Eagles",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-belangrijk-uitduel-tegen-go-ahead-eagles"
+      },
+      {
+        "titel": "TwenteInSite – Voorbeschouwing: FC Twente treft oude bekende in Deventer",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-treft-oude-bekende-in-deventer-de-cijfers-spreken-in-het-voordeel-van-de-tukkers"
+      },
+      {
+        "titel": "TwenteInSite – Volledige omslag in vertrouwen in FC Twente",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/volledige-omslag-in-vertrouwen-in-fc-twente-vind-go-ahead-eagles-echt-favoriet"
+      },
+      {
+        "titel": "TwenteInSite – Nijstad geschorst tegen Go Ahead? Dit zeggen de KNVB-regels",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/nijstad-geschorst-tegen-go-ahead-dit-zeggen-de-knvb-regels"
+      },
+      {
+        "titel": "Twentefans – De Telegraaf komt met nieuwe details blessure Ruud Nijstad",
+        "url": "https://www.twentefans.nl/de-telegraaf-komt-met-nieuwe-details-blessure-ruud-nijstad/"
+      },
+      {
+        "titel": "Voetbal Primeur – Van den Brom wil domper achter zich laten",
+        "url": "https://www.voetbalprimeur.nl/nieuws/2166384/van-den-brom-leeft-mee-met-geblesseerde-nijstad.html"
+      },
+      {
+        "titel": "Voetbal Primeur – Van den Brom hard na deceptie FC Twente in beker",
+        "url": "https://www.voetbalprimeur.nl/nieuws/2165759/van-den-brom-baalt-en-is-hard-voor-fc-twenten-na-beveruitschakeling.html"
+      },
+      {
+        "titel": "RTV Oost – Van den Brom: 'Veel voorgesteld van beker en blessure Nijstad ziet er niet goed uit'",
+        "url": "https://www.oost.nl/sport/3723965/van-den-brom-veel-voorgesteld-van-beker-en-blessure-nijstad-ziet-er-niet-goed-uit"
+      },
+      {
+        "titel": "FCUpdate – Go Ahead Eagles presenteert Joseph Oosting als nieuwe hoofdtrainer",
+        "url": "https://www.fcupdate.nl/voetbalnieuws/2026/06/joseph-oosting-nieuwe-trainer-van-go-ahead-eagles"
+      },
+      {
+        "titel": "Ziggo – AZ - PSV, 5 december 2026",
+        "url": "https://www.ziggo.nl/entertainment/sport/voetbal/eredivisie/az-alkmaar-psv-eindhoven-05-12-2026"
+      },
+      {
+        "titel": "TSN (AP) – Patriots expecting to get Josh Allen's best when division-leading Bills visit",
+        "url": "https://www.tsn.ca/nfl/article/patriots-expecting-to-get-allens-best-when-division-leading-bills-visit-new-england/"
+      },
+      {
+        "titel": "Patriots.com – Injury report analysis: Patriots rule out three for Week 13 vs. Bills",
+        "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
+      },
+      {
+        "titel": "Buffalo Wdown – Bills vs. Patriots final Week 13 injury report",
+        "url": "https://buffalowdown.com/bills-vs-patriots-final-week-13-injury-report-christian-benford-questionable-to-play-01m8wg8vsmdj"
+      },
+      {
+        "titel": "NFL.com – Josh Allen admits he's struggling, but don't call it a funk",
+        "url": "https://nfl.com/news/bills-qb-josh-allen-funk-best-football-patriots"
+      },
+      {
+        "titel": "Yahoo Sports – Josh Allen makes admission on rematch against Patriots",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-qb-josh-allen-makes-173425129.html"
+      },
+      {
+        "titel": "Yahoo Sports – Bills vs. Patriots prediction, key matchups in rivalry rematch",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-prediction-key-080033484.html"
+      },
+      {
+        "titel": "NBC Boston – Patriots-Bills preview: why Pats' defensive front is key to an upset",
+        "url": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/bills-week-13-preview-milton-williams-tommy-devito/4059394/"
+      },
+      {
+        "titel": "Patriots.com – Expert predictions: Week 13 picks for Bills at Patriots",
+        "url": "https://www.patriots.com/news/expert-predictions-week-13-picks-for-bills-at-patriots"
+      },
+      {
+        "titel": "The Boston Globe – Tommy DeVito did exactly what was asked of him",
+        "url": "https://www.bostonglobe.com/2026/11/29/sports/tommy-devito-patriots-chargers/"
+      },
+      {
+        "titel": "Boston.com – 7 takeaways from Patriots' bounce-back win over Chargers",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/11/29/patriots-chargers-takeaways-recap-highlights-win-tommy-devito-nfl-football-rhamondre-stevenson/"
+      },
+      {
+        "titel": "NFL Schedule – Bills vs. Patriots 2026: time, TV & venue",
+        "url": "https://www.nfl-schedule.com/games/buffalo-bills-at-new-england-patriots-2026-week-13"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-03-tribunekat-v2.mp3",
+    "titel": "Aflevering 2 – Beker in Sittard, derby in Deventer en een Zweed in New York",
+    "omschrijving": "Hoe verging het Twente in de beker bij Fortuna Sittard, en wat betekent dat voor de derby bij Go Ahead Eagles? Plus de Bills richting de rematch bij de Patriots, en nieuw: atletiek met Andreas Almgren en de wielertransfers bij INEOS en FDJ.",
+    "datum": "2026-12-03T07:55:00+01:00",
+    "links": [
+      {
+        "titel": "Voetbal Primeur via Headliner – Gehavend Fortuna kegelt teleurstellend FC Twente uit KNVB Beker",
+        "url": "https://voetbal.headliner.nl/item/gehavend-fortuna-kegelt-teleurstellend-fc-twente-uit-knvb-beker-voetbalprimeur-720578"
+      },
+      {
+        "titel": "L1 via Headliner – Bekerverrassing: Fortuna Sittard schakelt FC Twente uit",
+        "url": "https://limburg.headliner.nl/item/bekerverrassing-fortuna-sittard-schakelt-fc-twente-uit-en-bereikt-achtste-finales-l1nieuws-14929"
+      },
+      {
+        "titel": "Headtopics – Pröpper: uitschakeling zwaar teleurstellend",
+        "url": "https://nl.headtopics.com/news/fortuna-sittard-verslaat-twente-na-rode-kaart-tegenstander-90396223"
+      },
+      {
+        "titel": "Archyde (o.b.v. Tubantia) – Twente knocked out of KNVB Beker",
+        "url": "https://www.archyde.com/fc-twente-knocked-out-of-knvb-beker-by-fortuna-sittard-injury-woes-mount/"
+      },
+      {
+        "titel": "Pouletips – Go Ahead Eagles - FC Twente: opstellingen en voorspelling",
+        "url": "https://pouletips.nl/eredivisie/wedstrijd/go-ahead-eagles-fc-twente/"
+      },
+      {
+        "titel": "Yahoo Sports – Bills getting healthy while Patriots have plenty of injury concerns",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-getting-healthy-while-patriots-224352910.html"
+      },
+      {
+        "titel": "WHEC – Bills travel to New England for AFC East rematch",
+        "url": "https://www.whec.com/sports-news/bills-travel-to-new-england-for-afc-east-rematch-with-patriots/"
+      },
+      {
+        "titel": "Sporza – Zweed Andreas Almgren doorbreekt Afrikaanse hegemonie in New York",
+        "url": "https://sporza.be/nl/2026/11/01/en-dat-in-zijn-eerste-marathon-zweed-andreas-almgren-doorbreekt-afrikaanse-hegemonie-in-new-york-wel-keniaanse-zege-bij-de-vrouwen~1793549170700/"
+      },
+      {
+        "titel": "TV4 – Andreas Almgren växlar upp",
+        "url": "https://www.tv4.se/artikel/7sQhB6yiH2m681PvpPIWaV/andreas-almgren-vaexlar-upp-jagar-nya-guld-och-miljonerna-pa-landsvaeg"
+      },
+      {
+        "titel": "Hurbra – Andreas Almgren slaat indoorseizoen 2027 over",
+        "url": "https://hurbra.se/andreas-almgren-inomhus-em-2027/"
+      },
+      {
+        "titel": "Sporza – Wielertransfers: Netcompany INEOS haalt Clément Champoussin",
+        "url": "https://sporza.be/nl/2026/06/23/wielertransfers-netcompany-ineos-haalt-er-nog-een-fransman-bij-met-clement-champoussin~1782211297086/"
+      },
+      {
+        "titel": "Sporza – Wielertransfers: Valentin Madouas trekt naar Cofidis",
+        "url": "https://sporza.be/nl/2026/06/23/wielertransfers-3-versterkingen-voor-alpecin-premier-tech-mikel-landa-keert-terug-naar-huis-en-valentin-madouas-trekt-naar-cofidis~1782211297086/"
+      },
+      {
+        "titel": "Sporza – Wielertransfers: Lotto-Intermarché legt Guillaume Martin vast",
+        "url": "https://sporza.be/nl/2026/06/23/wielertransfers-lotto-intermarche-legt-met-guillaume-martin-33-een-klassementsman-en-mentor-vast~1782211297086/"
+      }
+    ]
+  },
+  {
+    "bestand": "2026-12-02-tribunekat.mp3",
+    "titel": "Aflevering 1 – Twente klimt naar plek twee, Bills winnen nipt van de Chiefs",
+    "omschrijving": "FC Twente staat na de zege bij NEC tweede, twee punten achter PSV. De Bills (10-1) winnen met 13-10 van Kansas City door een field goal van 57 yards. Plus blessures, het programma en de speler en het cijfer van de week.",
+    "datum": "2026-12-02T22:00:00+01:00",
+    "links": [
+      {
+        "titel": "FCUpdate – FC Twente profiteert van misstap Ajax en klimt naar tweede plaats",
+        "url": "https://www.fcupdate.nl/voetbalnieuws/2026/11/fc-twente-profiteert-van-misstap-ajax-en-klimt-naar-tweede-plaats"
+      },
+      {
+        "titel": "Eredivisie.nl – Terugblik speelronde 11",
+        "url": "https://eredivisie.nl/nieuws/terugblik-speelronde-11/"
+      },
+      {
+        "titel": "Twente Insite – FC Twente mist vijf spelers in uitduel met NEC",
+        "url": "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-cruciaal-uitduel-met-nec"
+      },
+      {
+        "titel": "fctwente.nl – Vooruitblik beker: Iedereen kent onze ambities",
+        "url": "https://fctwente.nl/nieuws/iedereen-kent-onze-ambities-in-de-beker"
+      },
+      {
+        "titel": "NBC Sports – Bills vs. Patriots prediction",
+        "url": "https://www.nbcsports.com/nfl/news/bills-vs-patriots-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats"
+      },
+      {
+        "titel": "Yahoo Sports – Bills vs. Patriots injury update",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-injury-buffalo-161751293.html"
+      }
+    ]
+  }
 ]
