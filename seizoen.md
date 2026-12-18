@@ -14,6 +14,7 @@ Houd het compact: maximaal ongeveer 8 lopende thema's per team of sport en maxim
 5. Manchester United (eerste elftal mannen)
 6. Atletiek (Femke Bol, Lieke Klaver, Andreas Almgren)
 7. Vechtsport: grote bokspartijen; UFC met de Nederlanders en Paddy Pimblett (sinds 2026-12-12)
+8. Schaken: grote toernooien met Magnus Carlsen (sinds 2026-12-18)
 Gebruik deze volgorde voor de volgorde en de lengte van onderwerpen in een aflevering, en bij twijfel of iets groot genoeg is voor een flits (hoger op de lijst = sneller de moeite waard).
 Previewshows: Bills en Twente uitgebreid. Manchester United (sinds 2026-12-05) krijgt ook een previewshow als United morgen een officiële wedstrijd speelt, maar KORT: circa 2 tot 3 minuten (250–400 woorden), met aftraptijd in Nederlandse tijd, waar te zien (alleen als zeker), wat er op het spel staat, wie er ontbreken en drie aandachtspunten. Hoofdstuk: "## Manchester United tegen <tegenstander>". Valt het samen met Bills en/of Twente: één previewshow, United als laatste team.
 BRON BILLS: LOCKED ON BILLS (sinds 2026-12-10, wens van Tom): Tom vindt de dagelijkse podcast Locked On Bills van Joe Marino (Locked On Podcast Network) goed in diepgang maar veel te lang. Gebruik hem bij elke Bills-review, -preview en Bills-dagupdate als vaste bron: zoek met web search de afleveringen sinds de vorige Tribunekat (titel en omschrijving, via Apple Podcasts, Spotify, Audible, lockedonpodcasts.com of Marino's Substack) en neem de onderwerpen, invalshoeken, discussies en argumenten mee die Marino daar aansnijdt (bijv. de zorgen over de vorm van Josh Allen, de verwachtingen in de AFC). Noem hem als bron ("Joe Marino van Locked On Bills zegt..."). Controleer feiten zoals altijd bij andere bronnen. Tom wil de diepte van die podcast in ONZE lengte: niet langer maken, wel scherper kiezen. Een aflevering die je niet kunt vinden: geen probleem, ga gewoon door.
@@ -29,7 +30,33 @@ BOKSEN EN UFC (sinds 2026-12-12, wens van Tom):
 - Bronnen: BBC Sport, ESPN, Sky Sports, The Ring, Boxing News, BoxRec (records en scorekaarten), MMA Junkie, MMA Fighting, UFC.com, Tapology, Sherdog, NOS, De Telegraaf.
 - Schema: de officiële aankondigingen van de promotor (Matchroom, Queensberry, Top Rank, Ring/Riyadh Season) en het UFC-evenementenschema.
 
-WEDSTRIJDSCHEMA CHECKEN (sinds 2026-12-09, regel van Tom: voor ELKE sport altijd het echte schema): bepaal elke ochtend, voor review én preview, per sport uit het officiële schema wat er sinds de vorige aflevering gespeeld is en wat morgen begint. Bills: NFL-schema (sports-data tool, ESPN of nfl.com). Twente en United: ESPN-resultaten- en fixturespagina of de clubsite, ook doordeweekse Europese wedstrijden (Champions League voor United, Conference League voor Twente) en bekers. Schaatsen: ISU-kalender en KNSB/Schaatsen.nl (World Cups, NK, EK, WK, Spelen). Wielrennen: UCI-kalender of ProCyclingStats. Atletiek: World Athletics-kalender en Diamond League-programma, plus de wedstrijden waarvoor Bol, Klaver en Almgren ingeschreven staan. Boksen en UFC: promotoraankondigingen, BoxRec en het UFC-evenementenschema. Vertrouw nooit alleen op het logboek in dit bestand, op je geheugen of op 'de volgende wedstrijd' uit nieuwsberichten.
+SCHAKEN MET MAGNUS CARLSEN (sinds 2026-12-18, wens van Tom):
+- Welke toernooien: alleen GROTE toernooien waarin Carlsen meespeelt. Bijvoorbeeld:
+  - het WK rapid en blitz
+  - Tata Steel Chess in Wijk aan Zee (Masters)
+  - Norway Chess
+  - de Freestyle Chess Grand Slam
+  - de Grand Chess Tour
+  - de Esports World Cup
+  - de Schaakolympiade
+  - een WK-match of kandidatentoernooi
+  - een vergelijkbaar elitetoernooi
+  Online toernooitjes en simultaans tellen niet mee.
+- Preview: de ochtend voor de eerste ronde, 3 tot 4 minuten. Behandel:
+  - plaats, data, speeltempo en formaat
+  - de aanvangstijden in Nederlandse tijd
+  - waar te volgen, alleen als het zeker is
+  - de deelnemers en favorieten
+  - Carlsens vorm en voorgeschiedenis in het toernooi, met zijn rating
+  - Nederlanders in het veld, zoals Anish Giri en Jorden van Foreest
+  - drie aandachtspunten
+- Tijdens het toernooi: na elke speeldag een kort item in de dagupdate. Behandel Carlsens partijen (resultaat, opening, het beslissende moment in gewone taal), zijn stand in het klassement en opvallende partijen van anderen. Zet het in een eigen hoofdstuk "## Schaken: <toernooi> dag <n>" als er veel te vertellen is. Gebruik gewone taal, geen notatie voorlezen. Zeg dus niet "paard f3", maar "hij offerde zijn toren en zette de koning onder vuur".
+- Na de laatste ronde: een review van 4 tot 6 minuten met de eindstand, hoe het toernooi werd gewonnen of verloren, de sleutelpartijen, quotes en wat het betekent (rating, volgende toernooi).
+- Geen live-fragmenten, behalve hooguit één korte "LIVE: "-regel bij een beslissende winst of armageddon.
+- Bronnen: Chess.com, ChessBase, FIDE, Lichess-uitzendingen, de toernooisite, NRK en VG voor Carlsen, NOS en Schaaksite.nl voor Nederlanders. Ratings komen van FIDE (live ratings als dat zeker is).
+- Schema: de FIDE-kalender en de officiële toernooisite.
+
+WEDSTRIJDSCHEMA CHECKEN (sinds 2026-12-09, regel van Tom: voor ELKE sport altijd het echte schema): bepaal elke ochtend, voor review én preview, per sport uit het officiële schema wat er sinds de vorige aflevering gespeeld is en wat morgen begint. Bills: NFL-schema (sports-data tool, ESPN of nfl.com). Twente en United: ESPN-resultaten- en fixturespagina of de clubsite, ook doordeweekse Europese wedstrijden (Champions League voor United, Conference League voor Twente) en bekers. Schaatsen: ISU-kalender en KNSB/Schaatsen.nl (World Cups, NK, EK, WK, Spelen). Wielrennen: UCI-kalender of ProCyclingStats. Atletiek: World Athletics-kalender en Diamond League-programma, plus de wedstrijden waarvoor Bol, Klaver en Almgren ingeschreven staan. Boksen en UFC: promotoraankondigingen, BoxRec en het UFC-evenementenschema. Schaken: FIDE-kalender en toernooisite, met Carlsens deelname bevestigd. Vertrouw nooit alleen op het logboek in dit bestand, op je geheugen of op 'de volgende wedstrijd' uit nieuwsberichten.
 Review Manchester United: korter dan Twente en de Bills, circa 3 tot 5 minuten (Tom, 2026-12-08), maar wel met het hele verloop, want Tom kijkt de wedstrijden NIET. Vertel het verloop van de wedstrijd (doelpunten met minuut en hoe ze vielen, kansen, rode kaarten, wissels die iets deden), de uitblinkers en zwakke plekken, trainersquotes en het oordeel van de pers (BBC Sport, The Athletic, Manchester Evening News, ESPN), en wat het betekent voor de stand.
 
 DAGUPDATE (sinds 2026-12-08, idee van Tom; vervangt de losse flitsen): elke ochtend een korte ronde langs het nieuws over alles wat Tom volgt. Alleen onderwerpen die meerdere gezaghebbende media melden (niet elke poep en scheet; één bericht op één site is niet genoeg), zoals een officiële blessure-update van de club, een dopingzaak bij een gevolgde ploeg of renner, een transfer of contract, een trainerswissel. Per onderwerp circa 30 tot 60 seconden: wat er is, waarom het ertoe doet, en de bron. Kort en vlot; de diepte komt later in aparte diepgaande afleveringen. Sinds 2026-12-08 komt er elke ochtend hooguit één aflevering, de ochtendshow: reviews, dagupdate en previews als hoofdstukken in één aflevering, met een duidelijke spoilervrije titel. Niets te melden: geen dagupdate.
@@ -160,6 +187,11 @@ Volgt sinds 2026-12-12: grote bokspartijen, UFC met Nederlanders en Paddy Pimble
 - Paddy Pimblett: geen gevecht geboekt. Hij verwacht niet meer in 2026 te vechten; Topuria wordt genoemd voor het voorjaar (speculatie, SportBible/MMA Mania).
 - Reinier de Ridder: laatste gevecht winst op Roman Dolidze (UFC, 2026-08-22). Volgende gevecht nog checken.
 - Yousri Belgaroui: middengewicht, laatst tegen Caio Borralho (UFC 334). Volgende gevecht nog checken.
+
+## Schaken – lopende thema's
+Volgt sinds 2026-12-18: grote toernooien met Magnus Carlsen.
+- WK rapid en blitz 2026 in Istanbul, van 26 tot en met 30 december: rapid van 26 tot en met 28 december, blitz op 29 en 30 december. Carlsen is bevestigd en verdedigt beide titels (Chess.com). Preview op 26 december, de ochtend van de eerste rapidronde.
+- Tata Steel Chess 2027, Wijk aan Zee, januari 2027. Carlsens deelname aan de Masters is nog niet bevestigd, dus nog checken.
 
 ## Manchester United – lopende thema's
 Volgt sinds 2026-12-05: eerste elftal mannen (Premier League, bekers, eventueel Europa).
