@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 25.2,
+      "title": "Review Buffalo Bills: tegen de Bears"
+    },
+    {
+      "startTime": 342.1,
+      "title": "Review Buffalo Bills: de analyse"
+    },
+    {
+      "startTime": 652.21,
+      "title": "Review Buffalo Bills: wat betekent dit"
+    },
+    {
+      "startTime": 787.46,
+      "title": "Veldrijden: Van der Poel in Antwerpen"
+    },
+    {
+      "startTime": 903.39,
+      "title": "Dagupdate"
+    },
+    {
+      "startTime": 1009.73,
+      "title": "Afsluiter"
+    }
+  ]
+}

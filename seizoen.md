@@ -134,21 +134,24 @@ Status: de pass rush is beter (6 sacks bij NE), maar de zone-dekking bleek kwets
 - 2026-11-26: hield Mahomes op 174 passing yards en 0 touchdown passes.
 - 2026-12-06: 26 tegenpunten bij NE; wel 6 sacks en in de red zone 1 TD uit 4 bezoeken; vlaggen (roughing, PI) hielpen NE aan een TD.
 - 2026-12-13: 37 tegenpunten bij GB zonder Rousseau: 420 yds (6,9/play), 0 sacks, volgens één analyse slechts 6 pressures (PFF); GB (slechtste run-offense) liep 138 yds (5,3/carry), Golden 2 TD, Love 3 TD pass + 1 rush; vier TD's op rij toegestaan. Wel cruciale three-and-out (3rd-and-2) in de slotfase. Bills 5-0 dit seizoen bij 30+ tegenpunten.
+- 2026-12-19 (CHI, zonder Rousseau): 465 yds toegestaan (7,3/play), Williams 391 pass-yds (carrièrerecord, ESPN) + 24-yd TD-run, red zone CHI 3/3; wél 5 sacks (Danna, Couch, Oliver, Solomon, Walker/Parker) en zes stops op rij na 0-14. Te'Cory Couch 8 tackles, 1 sack. Pre-game Substack: Bills-D 26e in EPA/play. Marino (WGR, vooraf): zorgen over Leonhard-defense. Tweede week op rij 400+ yds.
 
 ### Strijd om de nummer 1 van de AFC
-Status: 11-2, nummer 1 van de AFC, één wedstrijd voor op Denver (10-3); KC 9-4 na verlies bij CIN. Playoffplaats nog niet zeker (CIN en CLE wonnen wk 14). AFC East: magisch getal 1 (NE 7-6). Yahoo: tweestrijd met Denver om de #1 seed, Bills in eigen hand. Resterend: vs CHI (11-2) zo 20 dec 02:20 NL, @ DEN 25 dec (kerst, Netflix), @ MIA, vs NYJ.
+Status: 12-2, KAMPIOEN AFC EAST (19 dec; eerste divisietitel onder Brady, 6e in 7 jaar; eerste AFC-ploeg zeker van playoffs, Yahoo). Beste start na 14 duels sinds 1991. Denver 10-3 (zo 20 dec @ LV 22:25 NL), KC 9-4 (ma vs NE). Yahoo: Bills hebben tiebreaker gezamenlijke tegenstanders; NFL.com: Denver 31% kans op #1. Resterend: @ DEN vr 25 dec 16:30 ET = 22:30 NL (Empower Field, Netflix; revanche voor 33-30 OT playoffverlies jan 2026), @ MIA, vs NYJ. Preview DEN op do 24 dec.
 - 2026-12-02: ongeslagen in uitwedstrijden (5-0).
 - 2026-12-06: 24-26 verlies in Foxborough; NE wint beide duels dit seizoen. Volgende: @ Green Bay (Sunday Night Football 13 dec ET = ma 14 dec 02:20 NL-tijd, Lambeau Field, week 14).
 - 2026-12-12: preview GB: Packers 7-5 (NFC #7), slechtste rushing offense (67,9 yds/wedstrijd) en lekke run-D (2x 240+ toegestaan), maar Love + Watson/Golden NFL-meeste 20+ plays (56), D 24 takeaways (gedeeld meeste), McKinney 7 INT, Parsons 3 sacks in 2 duels sinds terugkeer; DC Jonathan Gannon (two-high, vermomde dekking). Lijn BUF -2,5 (DraftKings), FPI ~60% Bills; Prisco (CBS) kiest GB 34-30. Thuisploeg won laatste 9 onderlinge duels; Bills leiden serie 9-5; laatste: BUF 27-17 (okt 2022). Allen in 2018 bij GB: 0-22 verlies, 2 INT. Volgende: vs Chicago (za 19 dec 20:20 ET = zo 20 dec 02:20 NL, Highmark Stadium; tv-zender CBS/NBC onduidelijk).
 - 2026-12-13: 40-37 winst bij GB (SNF) na 13-30 in het 3e kwart: vijf TD-drives op rij; GB-winkans piekte ~92% (ESPN). Keerpunt: LaFleur liet bij 4th-and-11 op de BUF-41 rookie Smack 59 yds trappen (kort); LaFleur: "a bad decision", "We just didn't finish." GB had 80 thuisduels op rij gewonnen bij 17+ voorsprong (laatste verlies 2003). Gereviewd in inhaalaflevering 2026-12-14.
 - 2026-12-18: preview CHI (za 19 dec 20:20 ET = zo 02:20 NL, Highmark, CBS; rond vriespunt, windstoten ~26 km/u; rode helmen). Bills winnen AFC East bij winst/gelijk of NE-verlies; 12-2-start pas 4 keer (laatst 1991). Bears 11-2, 8 zeges op rij (langst sinds 2005), 8-0 sinds Williams terug van hamstring; Williams 2528 yds, 17 TD, 7 INT; Odunze 852 yds; Swift 11 rush-TD; 27,5 ptn/wedstrijd. HC Ben Johnson: "I see a little bit of us"; DC Dennis Allen blitzt veel (~40% eerder, NGS), sinds Simmons-ruil (wk 8) op 3 na meeste pressures; Simmons 6 sacks; beste 3rd-down-D (Buffalo Rumblings). Bills 6-2 in one-score games. Lijn BUF -3 (open -3,5), totaal 56,5 (open 51,5) DraftKings; ESPN-predictor 60% Bills. Laatste duel 35-13 BUF (dec 2022); serie Bears 8-6. Marino (via Athlon): zwaarste resterende test.
+- 2026-12-19: 34-28 winst vs CHI na 0-14 (twee CHI-TD-drives); 24 punten op rij, D zes stops op rij (o.a. 4th-and-2 gestopt, Santos mist 50 yds). Bass 45-yd FG met 0:23. Bears-reeks van 8 zeges voorbij (11-3). Bears misten Kyler Gordon (warming-up) en Thieneman (hersenschudding). Gereviewd op 2026-12-20.
 
 ### Het loopspel van James Cook
-Status: Cook is het werkpaard van de aanval (seizoen 1326 yds, 13 rush-TD volgens ESPN). Eén rush-TD tegen CHI = alleen recordhouder (13 duels op rij).
+Status: Cook is het werkpaard (na CHI ca. 1441 yds (eigen optelling), 13 rush-TD). Reeks rush-TD's gestopt op 12 duels op rij (gedeeld record met Tomlinson en Riggins; ESPN).
 - 2026-11-26: 32 carries, 117 yards en de enige touchdown tegen KC.
 - 2026-12-06: 15 carries, 53 yards, 1 TD bij NE; rush success rate RB's 29,4% (op één na laagste van het seizoen, NGS); Buffalo Rumblings: aanval "voorspelbaar".
 - 2026-12-12: seizoen 256 carries, 1230 yds, 12 TD (2e NFL achter Gibbs); Bills 147,6 rushing yds/wedstrijd (2e NFL). LaFleur waarschuwt voor het Bills-loopspel.
 - 2026-12-13: 14 carries, 96 yds, 34-yd TD + 13-yd TD-catch bij GB. Rushing TD in 12 duels op rij: evenaart Tomlinson (2004) en Riggins (1983), NFL-record voor één seizoen. Kritiek (één analyse): Brady liep te weinig tegen zwakke GB-run-D, te veel TE-zware formaties.
+- 2026-12-19: 20 carries, 115 yds (48-yd run), geen rush-TD: reeks voorbij. Na de 5-yd run naar de 1 koos Brady een tush push van Allen (gestopt, daarna false start, sack, FG); Cook woedend langs de lijn, helm weggegooid (SI, Heavy, Dunne/Go Long); Dunne: Cook krijgt te weinig carries binnen de 5.
 
 ### Josh Allen en het passing game
 Status: wisselend; tegen KC een zeldzaam slechte avond.
@@ -157,21 +160,24 @@ Status: wisselend; tegen KC een zeldzaam slechte avond.
 - 2026-12-08: ESPN: "What's going on with Josh Allen?"; Orlovsky (ESPN): "not been good for five weeks"; Neil Reynolds (Sky Sports): Allen niet het probleem, krijgt te weinig hulp. Behandeld in dagupdate 2026-12-09.
 - 2026-12-12 (preview GB): seizoen 2825 yds, 16 TD, 12 INT (11 van de 12 tegen zone volgens een analyse), 403 rushing yds en 11 rushing TD. Brady nam de schuld voor de INT's op zich (play calling); Allen: "I haven't done a good enough job, especially with the turnovers this year." 
 - 2026-12-13 (bij GB): 28/34, 256 yds, 4 TD, 1 INT (McKinney, zijn NFL-hoogste 8e; INT in zeven duels op rij), 10 runs 49 yds + winnende 1-yd sneak met 0:21 (bewust eerst neergegaan op de 1: "freeway"). 240 TD-passes: clubrecord (Kelly 237). 3rd down 6/9, red zone 5/5, 0 sacks. SI: "Superman Returns"; Yahoo/Buffalo Rumblings: "Josh Allen is back". Brady: "This is who Josh is."
+- 2026-12-19 (CHI): 17/28, 296 yds (10,6 per poging), 4 TD (Moore 22 en 4 op 4th-and-3, Shakir 36, Coleman 10), 1 INT (Thieneman vlak voor rust; omstreden: Thieneman verloor bal na hoofd op gras, gehandhaafd; Monson/PFF: "just not an INT"), 2-pt-run, 7 runs 47 yds; tweede duel op rij met 4 TD-passes (ESPN). Moore 6-113-2, Shakir 5-130-1 (50-yd catch).
 
 ### Tyler Bass in de clutch
 Status: beslissende kicks, maar twee gemiste extra punten bij GB (zorgpunt richting januari).
 - 2026-11-26: field goals van 54 en 57 yards, de laatste met 4 seconden op de klok.
 - 2026-12-06: 1/1 (49 yards) bij NE.
 - 2026-12-13: twee extra punten gemist bij GB (voor rust en na de winnende TD, beide wide left), waardoor GB nog op een FG voor verlenging kon spelen; volgens Fox Sports had hij er dit seizoen pas twee gemist.
+- 2026-12-19: PAT gemist in 1e kwart (wide left; 3e in twee duels, 5e van het seizoen, Heavy/NBC), wel FG 37 en beslissende 45 yds (0:23); nog steeds beste FG% van de NFL (96,4%).
 
 ### Blessures
-Status: Alford (arm) langdurig weg; Rousseau (knie) twijfel voor CHI.
+Status: Alford (arm) op IR; Rousseau (knie) inactief tegen CHI (2e duel op rij), volgens Yahoo op weg naar terugkeer tegen DEN; Landon Jackson hersenschudding.
 - 2026-12-02 t/m 12-11 (samengevat): Rousseau (knie, opgelopen bij NE) eerst klein genoemd, daarna DNP en OUT tegen GB (bleef thuis); Coleman na disciplinaire straf terug; Torrence (enkel, walking boot) status nooit bevestigd; Dawkins en T.J. Sanders kort op het rapport.
 - 2026-12-13: bij GB CB Dee Alford (arm) uitgevallen in 3e kwart; Benford (stinger), Hooker en McGovern kort weg maar teruggekeerd. Rousseau-terugkeer tegen CHI nog onzeker.
 - 2026-12-14: Alford (slot-CB) gebroken onderarm en pols (Jordan Schultz; NBC, CBS, PFR), operatie maandag; volgens de meeste media seizoen voorbij, Alford zelf: 6-8 weken (terugkeer in playoffs denkbaar). Club nog niet officieel bevestigd. Vervanger waarschijnlijk Jordan Hancock (ook genoemd: Igbinosun, Hairston, Couch). Rousseau: maandag nog geen nieuws. Behandeld in dagupdate 2026-12-15.
 - 2026-12-15: Alford officieel op IR (min. 4 duels); DB Te'Cory Couch naar de 53-koppige selectie, CB Reese Taylor naar de oefenselectie, Kader Kohou daar ontslagen (Yahoo, SI, Yardbarker). Athlon: Hancock in de slot. Korte week: dinsdag walkthrough met geschat rapport; Rousseau (knie) LIMITED (CBS, NBC, Heavy); Capaccio (WGR): "good sign"; SI: kan uit voorzorg gespaard worden. Torrence en Bass: geen nieuws. Behandeld in dagupdate 2026-12-16. Eerste echte training woensdag.
 - 2026-12-16: woensdag (eerste echte training) Rousseau opnieuw LIMITED (Buffalo News/Fitzgerald, Yahoo, Rotowire); Rotowire: waarschijnlijk volledige training donderdag nodig om zonder status te spelen. Nieuw: Greg Gaines (kuit) volledig; Keleki Latu (duim) 2e dag DNP. Bears: Coby Bryant (knie) uit IR, limited; Swift en Large volledig; Loveland (knie), Booker (zij), Lewis, Phillips, Trapilo DNP. Behandeld in dagupdate 2026-12-17.
 - 2026-12-17/18: eindrapport CHI: Rousseau (knie) QUESTIONABLE na drie dagen limited (Yahoo, SI; mogelijk beperkte rol); Latu (duim) OUT; Gaines speelt; DJ Moore donderdag limited, daarna zonder status. Bears: Loveland, Cam Lewis, Clark Phillips, Trapilo OUT; Booker questionable; Coby Bryant waarschijnlijk niet. Behandeld in preview 2026-12-18.
+- 2026-12-19: Rousseau inactief; ook Latu, Kilgore, Skyler Bell, Bowry, T.J. Sanders inactief (SI). DL Landon Jackson in eerste CHI-drive uit met hersenschudding (ESPN, buffalobills.com), in protocol. Behandeld in review 2026-12-20.
 
 ### Coaching
 (NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11. 2026-12-17: 49ers 13-1 na 31-21 bij LAC (TNF), Purdy MVP-leider volgens ESPN; Trevor Lawrence in concussion protocol (Yahoo). Behandeld in dagupdate 2026-12-18.)
@@ -199,7 +205,7 @@ Status: wereldbeker pauzeert tot eind januari (WC5 Salt Lake City 29–31 jan, W
 Volgt sinds 2026-12-12: grote bokspartijen, UFC met Nederlanders en Paddy Pimblett.
 - Fury – Joshua (2026-12-11, Cardiff, ~74.000 toeschouwers): Joshua wint op meerderheidsbeslissing (116-112, 116-112, 114-114 Michael Alexander), vacante WBA super-titel; geen knockdowns; veel clinchen (vooral Fury), uitgefloten. CompuBox: rake stoten 158-90, jabs 71-32. Joshua 31-4, Fury 36-3-1. Joshua: Fury moet niet stoppen. Gereviewd op 2026-12-13. Volgende stappen beiden nog onbekend (Fury had vóór het gevecht gezegd begin 2027 weer te vechten). Nasleep (dagupdate 2026-12-14): Hearn wil dat jurylid Alexander nooit meer jureert (The Ring); Haye: "disgusting"; gebroken kaak bij Joshua vermoed (niet bevestigd); Fury's manager roept op tot stoppen (Yahoo); geen rematch-clausule (Sky). Geen grote bokspartij gevonden rond 26 dec–2 jan (check 16 dec). Volgende grote: Dubois (WBO) – Joseph Parker, za 30 jan 2027, Co-op Live Manchester (Queensberry, BoxRec): aftellen-hoofdstuk rond 16 jan; UFC kerstpauze tot half januari. Update (dagupdate 2026-12-15): geen gebroken kaak bij Joshua, geen röntgenfoto nodig (Sky Sports News, ESPN-bronnen; Hearn had zich vergist). WBA wijst Murat Gassiev (33, RUS, WBA 'regular', won dec 2025 van Pulev in Dubai) aan als verplichte uitdager: 45 dagen onderhandelen, gevecht binnen 9 maanden, anders dreigt titelverlies. Hearn: "a fight that doesn't really make sense"; ook Dubois en Hrgovic genoemd; Warren: Fury hoeft niet meer, rematch niet uitgesloten.
 - Joshua volgende stap (dagupdate 2026-12-18): Hearn noemt opties incl. trilogie tegen Usyk (Bloody Elbow, Max Boxing); Gassiev (verplicht WBA): 45 dagen onderhandelen, anders purse bid (65/35); Usyk nog zonder tegenstander/datum.
-- Za 19/zo 20 dec (kort vooruitblik-item in dagupdate 2026-12-19, geen 'grote' partij volgens de regel): Cacace – Nick Ball (WBA super superveergewicht, O2 Belfast, DAZN; beiden onder de limiet, Max Boxing/Fightnews) en Devin Haney (WBO, 33-0) – Liam Paro (IBF, 28-1), weltergewicht-unificatie, Chase Center San Francisco, DAZN PPV, programma 20:00 ET. Uitslag kort in dagupdate 2026-12-20.
+- Za 19/zo 20 dec (kort vooruitblik-item in dagupdate 2026-12-19, geen 'grote' partij volgens de regel): Cacace – Nick Ball (WBA super superveergewicht, O2 Belfast, DAZN; beiden onder de limiet, Max Boxing/Fightnews) en Devin Haney (WBO, 33-0) – Liam Paro (IBF, 28-1), weltergewicht-unificatie, Chase Center San Francisco, DAZN PPV, programma 20:00 ET. Uitslag: Cacace wint unaniem (116-112, 116-114, 115-113; Sky, Irish Times), wil O'Shaquie Foster. Haney – Paro: bij de show van 20 dec nog geen bevestigde uitslag (Paro in ronde 5 neer na uppercut, liveblogs Yahoo/BR); uitslag kort in dagupdate 2026-12-21.
 - Damian Pinas (geboren in Suriname, ESPN-vlag Aruba; nationaliteit Nederlands niet bevestigd): won 12 dec bij UFC 335 met KO in ronde 1 van Ewert (4e finish in 2026). Checken of hij als Nederlander telt.
 - Paddy Pimblett: geen gevecht geboekt. Hij verwacht niet meer in 2026 te vechten; Topuria wordt genoemd voor het voorjaar (speculatie, SportBible/MMA Mania).
 - Reinier de Ridder: laatste gevecht winst op Roman Dolidze (UFC, 2026-08-22). Volgende gevecht nog checken.
@@ -241,7 +247,9 @@ Status: nog te vullen bij de eerste aflevering met atletieknieuws (plannen en pr
 Volgt: transfers, groot en breaking nieuws, en vanaf de start van het seizoen de koersen. Extra aandacht voor FDJ en INEOS.
 
 ### Mathieu van der Poel – crossseizoen 2026/27
-Status: programma (bekendgemaakt 12 dec; Sporza, DH, Escape Collective): WB Antwerpen za 19 dec, WB Koksijde zo 20 dec, WB Gavere 26 dec, WB Zonhoven 3 jan, Hamme 23 jan (onbevestigd), WB Hoogerheide 24 jan, WK Oostende eind jan (9e titel mogelijk). Ook Van Aert start in Antwerpen (eerste duel; Sporza: zes duels in totaal); Nys, Del Grosso aan de start. Volgens In de Leiderstrui ongeslagen in de cross sinds jan 2024; won Antwerpen 2025 met lekke band. Antwerpen: mannen 15:10, Eurosport 1/HBO Max (In de Leiderstrui). Behandeld in dagupdate 2026-12-19; verslag Antwerpen op 2026-12-20.
+Status: programma (bekendgemaakt 12 dec; Sporza, DH, Escape Collective): WB Antwerpen za 19 dec, WB Koksijde zo 20 dec, WB Gavere 26 dec, WB Zonhoven 3 jan, Hamme 23 jan (onbevestigd), WB Hoogerheide 24 jan, WK Oostende eind jan (9e titel mogelijk). Ook Van Aert start in Antwerpen (eerste duel; Sporza: zes duels in totaal); Nys, Del Grosso aan de start. Volgens In de Leiderstrui ongeslagen in de cross sinds jan 2024; won Antwerpen 2025 met lekke band. Antwerpen: mannen 15:10, Eurosport 1/HBO Max (In de Leiderstrui). Behandeld in dagupdate 2026-12-19.
+- 2026-12-19: WB Antwerpen: Van der Poel wint solo (weg in ronde 2; 9e zege in Antwerpen; 56:02), Del Grosso +1:33, Van Aert +1:37 (5e startrij, val in zand, fietswissel; "Ik heb afgezien, maar ik hoop de kloof met Mathieu te verkleinen"), Vanthourenhout 4e, Kuypers 5e. MvdP: "wat te veel fouten" in het begin (WielerFlits), "kon heel makkelijk mijn tempo volhouden" (NOS). Nys niet aan de start (Lidl-Trek-stage). Behandeld 2026-12-20.
+- 2026-12-20: WB Koksijde, MvdP en Van Aert aan de start, mannen 15:10 (Eurosport 1/HBO Max). Verslag op 2026-12-21.
 
 ### Transfers en ploegen voor 2027
 Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverzicht: in Markel Beloki, Clément Champoussin, Michael Valgren (Harold Tejada niet meer: zie hieronder); uit Filippo Ganna (naar Lidl-Trek).
@@ -255,6 +263,7 @@ FDJ (Groupama-FDJ): in Ludovico Crescioli, Giovanni Lonardi; uit Valentin Madoua
 ### Picnic PostNL zonder WorldTour-licentie
 Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwen); ploeg noemt het "een schok" en gaat direct in beroep bij het CAS (Cyclingnews, WielerFlits). Eén bron noemt ook 2028 (onbevestigd). Behandeld in dagupdate 2026-12-12.
 - 2026-12-15/16: CAS-uitspraak mogelijk pas eind januari; ploeg mag geen nieuwe informatie aandragen (WielerFlits, CyclingFlash). Behandeld in dagupdate 2026-12-16.
+- 2026-12-18: CAS tegen Cyclingnews: nog geen beroep ingediend (deadline 1 jan); ProTeam-inschrijvingstermijn verstreken (Cyclingnews, Escape Collective). Behandeld in dagupdate 2026-12-20.
 
 ## Uitslagenlogboek
 
@@ -271,9 +280,9 @@ Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwe
 - 2026-12-10 AGF – Twente 1-0 (Conference League speeldag 5; Emmery 71'). Twente 12e met 9 pt.
 - 2026-12-17 Twente – Kairat Almaty 1-0 (Conference League speeldag 6; Kurowski 12'). Twente 8e met 12 pt: direct naar de achtste finales.
 
-### Buffalo Bills (stand 11-2)
+### Buffalo Bills (stand 12-2)
 - Wk1 @ HOU 36-31 W · Wk2 vs DET 41-31 W · Wk3 vs LAC 24-16 W · Wk4 vs NE 26-29 L · Wk5 @ LA 37-34 W · Wk6 @ LV 33-30 W
-- vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving) · @ NE 24-26 L · @ GB 40-37 W (SNF; Allen 1-yd TD 0:21)
+- vs BAL 36-10 W · @ MIN 23-6 W · @ NYJ 31-12 W · vs MIA 26-9 W · vs KC 13-10 W (Thanksgiving) · @ NE 24-26 L · @ GB 40-37 W (SNF; Allen 1-yd TD 0:21) · vs CHI 34-28 W (wk 15, za 19 dec; AFC East binnen)
 
 ### Manchester United
 - 2026-12-02 Newcastle – Man Utd 2-1 (PL)
@@ -289,13 +298,14 @@ Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwe
 - 2026-12-11 WC4 Stavanger dag 1: 500 m V 1. Kok 37,58, 2. Daleman 37,81, 3. Schulting 37,97; 500 m M 1. Stolz 34,42 (BR), 2. Diniz 34,74; 1500 m V 1. Wiklund 1.54,44 (BR), 2. Beune; 1500 m M 1. Ning 1.44,66 (BR), 4. Nuis
 
 ### Vechtsport
+- 2026-12-19 Belfast: Cacace wint van Ball op punten (unaniem), WBA superveergewicht
 - 2026-12-11 Cardiff: Joshua wint van Fury op meerderheidsbeslissing (116-112, 116-112, 114-114), WBA super zwaargewicht
 
 ### Atletiek
 - 2026-11-01 New York City Marathon: 1. Andreas Almgren (2:06:01, debuut)
 
 ### Wielrennen
-(nog leeg; grote uitslagen vanaf de start van het seizoen)
+- 2026-12-19 WB veldrijden Antwerpen: 1. Van der Poel, 2. Del Grosso +1:33, 3. Van Aert +1:37
 
 ## Afgesloten thema's
 - KNVB Beker 2026/27: Twente in de 2e ronde uitgeschakeld door Fortuna Sittard (1-0, 2 dec).
