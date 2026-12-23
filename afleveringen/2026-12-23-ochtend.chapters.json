@@ -1,0 +1,37 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 25.92,
+      "title": "Dagupdate: Bills en de nummer één van de AFC"
+    },
+    {
+      "startTime": 133.02,
+      "title": "Dagupdate: de blessures richting Denver"
+    },
+    {
+      "startTime": 227.68,
+      "title": "Dagupdate: veldrijden in Hofstade"
+    },
+    {
+      "startTime": 294.21,
+      "title": "Dagupdate: schaatsen"
+    },
+    {
+      "startTime": 364.28,
+      "title": "Dagupdate: FC Twente"
+    },
+    {
+      "startTime": 415.51,
+      "title": "Dagupdate: Manchester United"
+    },
+    {
+      "startTime": 476.96,
+      "title": "Afsluiter"
+    }
+  ]
+}
