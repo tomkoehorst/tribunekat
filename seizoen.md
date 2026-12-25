@@ -190,9 +190,11 @@ Status: Alford (arm) op IR; Rousseau (knie) inactief tegen CHI (2e duel op rij),
 - 2026-12-20/21: Brady: Rousseau "close", hoop op kerst (Heavy e.a., niet officieel); Landon Jackson in protocol. Behandeld in dagupdate 2026-12-21.
 - 2026-12-22 (di, walkthrough, geschat rapport richting DEN): Rousseau (knie) LIMITED; Landon Jackson (hersenschudding), Gaines (enkel, nieuw) en Latu (duim) DNP. DT Zane Durant (rookie, nek) 21-dagen-venster open vanaf ma 21 dec (limited of full, bronnen oneens). Broncos: RT McGlinchey (hoge enkelverstuiking) limited, vervanger Palczewski; LB Singleton en EDGE Cooper (enkel) DNP; Skinner en Uwazurike questionable (ESPN). Behandeld in dagupdate 2026-12-23.
 - 2026-12-23 (wo): Rousseau opnieuw LIMITED, zelf 'optimistic' (ma); Jackson, Gaines, Latu DNP. DEN: Singleton en Cooper (enkel) DNP, McGlinchey limited; virus: D.J. Jones, Roach, Onyedim DNP, Skinner en Uwazurike terug (ESPN, SI). Definitieve statussen do 24 dec. Behandeld in preview 2026-12-24.
+- 2026-12-24 (do, eindrapport DEN): Rousseau (knie) QUESTIONABLE, game-time decision (Brady, WGR); Gaines (enkel) op IR, rest regulier seizoen weg; Landon Jackson, Durant (nek, nog op IR) en Latu OUT; CB Tre'Davious White en DL Mathis opgeroepen van de practice squad (buffalobills.com). DEN: Singleton (enkel geopereerd, op zijn vroegst terug in playoffs) en Cooper OUT; Roach (ziek) en McGlinchey (do volledig getraind) questionable. Inactives vr ~21:00 NL. Behandeld in dagupdate 2026-12-25.
 
 ### Coaching
 (NFL breed, 2026-12-07: Chargers (1-11) ontsloegen OC Mike McDaniel; Shane Day interim; Herbert NFL-hoogste 13 INT's. Behandeld in dagupdate 2026-12-11. 2026-12-17: 49ers 13-1 na 31-21 bij LAC (TNF), Purdy MVP-leider volgens ESPN; Trevor Lawrence in concussion protocol (Yahoo). Behandeld in dagupdate 2026-12-18.)
+(2026-12-24: Texans 17-13 bij Eagles, TD Stroud-Harrison Jr. met 0:46. Behandeld in dagupdate 2026-12-25.)
 Status: Joe Brady is sinds 27 jan 2026 head coach (opvolger van McDermott), Pete Carmichael Jr. OC. Onder vuur na de 4th-and-goal-keuze bij NE (NBC Sports Boston: "incredibly stupid"; Yahoo-analytics: verdedigbaar).
 
 ## Schaatsen – lopende thema's
@@ -228,6 +230,7 @@ Volgt sinds 2026-12-12: grote bokspartijen, UFC met Nederlanders en Paddy Pimble
 ## Schaken – lopende thema's
 Volgt sinds 2026-12-18: grote toernooien met Magnus Carlsen.
 - WK rapid en blitz 2026 in Istanbul, van 26 tot en met 30 december: rapid van 26 tot en met 28 december, blitz op 29 en 30 december. Carlsen is bevestigd en verdedigt beide titels (Chess.com). Preview op 26 december, de ochtend van de eerste rapidronde. Rapid 13 ronden 15+10 (26-28 dec), blitz 19 ronden Zwitsers + knock-out top 4 (29-30 dec); WOW Istanbul; ronden dag 1 vanaf 12:00 NL (14:00 Istanbul), latere dagen 12:00 NL (één bron). Van Foreest op blitzlijst; Giri genoemd (niet bevestigd). Carlsen 2804 in decemberlijst (-19 na forfaits Budapest, Chess.com). Stream niet bevestigd.
+  - 2026-12-25: GEPREVIEWD (dus niet nogmaals op 26 dec). Dagelijks vanaf 12:00 NL; FIDE YouTube (één gids). Carlsen 1e geplaatst (rapid 2792, blitz 2867), jaagt op 7e rapid- en 10e blitztitel; 2025 Doha: rapid 10,5/13, blitzfinale gewonnen van Abdusattorov. Vorm: Budapest nov (Total Chess) forfaits tegen Artemiev, FIDE verwees naar ethische commissie (geen uitspraak gevonden); Londen Super Rapid 5-6 dec 9/10, gedeeld 1e met Vachier-Lagrave en Nihal. Rivalen: Erigaisi (2x derde in 2025), Abdusattorov, Caruana, Praggnanandhaa, Nepomniachtchi, Aronian. Giri rapid bevestigd (Liquipedia, FIDE), Van Foreest alleen blitz (Liquipedia). Aandachtspunten: eerste dag, tienpuntengrens, humeur. Dagelijks item vanaf 27 dec, review 31 dec.
 - Tata Steel Chess 2027, Wijk aan Zee, 15 t/m 31 januari 2027: Carlsen staat NIET op de gevonden Masters-lijsten (The Week in Chess, Chess.com; niet bij de toernooisite gecheckt). Wel Giri, Van Foreest, Abdusattorov, Sindarov, Gukesh, Keymer e.a. Behandeld in dagupdate 2026-12-24.
 
 ## Manchester United – lopende thema's
@@ -270,6 +273,7 @@ Status: programma (bekendgemaakt 12 dec; Sporza, DH, Escape Collective): WB Antw
 - 2026-12-20: WB Koksijde: MvdP wint solo (1:01:12; vroeg weg bij Del Grosso; 6e zege Koksijde, 26e cross op rij ongeslagen (NOS), 53e WB-zege), Van Aert 2e +0:49 (vanaf 5e startrij, Wyseure viel in laatste ronde), Wyseure 3e, Del Grosso 4e, Kuypers 5e. MvdP: "Was niet vlekkeloos, maar ik ben tevreden" (Sporza). Van Aert 13e in WB-stand, 2e startrij in Gavere. Behandeld 2026-12-21.
 - Volgende: WB Gavere za 26 dec, mannen 15:10 (Sporza, Cyclocross24); Van Aert ook; ook Nys (Sporza: eerste clash van de drie); NL-tv niet bevestigd. Van Aert daarna Diegem 30/12, Baal 1/1 (WielerVerhaal).
 - 2026-12-22: X2O Hofstade (zonder MvdP en Van Aert): 1. Kuypers solo (57:25), 2. Nieuwenhuis +0:12, 3. Vanthourenhout (nieuwe leider X2O); Nys 10e +1:03, reeks van zes zeges voorbij. Behandeld in dagupdate 2026-12-23.
+- 2026-12-23: X2O Loenhout (zonder MvdP en Van Aert): 1. Nieuwenhuis solo (59:02), 2. Michels +0:09, 3. Kuypers +0:16, 5. Nys +0:34. Vooruitblik Gavere (za 26 dec, mannen 15:10, Eurosport 1/HBO Max volgens Ziggo en In de Leiderstrui): Van Aert 2e startrij, geen zand, veel klimwerk; MvdP hoopt op modder, jaagt op 27e crosszege op rij. Behandeld in dagupdate 2026-12-25.
 
 ### Transfers en ploegen voor 2027
 Status: INEOS rijdt in 2027 als Netcompany INEOS. Volgens Sporza's transferoverzicht: in Markel Beloki, Clément Champoussin, Michael Valgren (Harold Tejada niet meer: zie hieronder); uit Filippo Ganna (naar Lidl-Trek).
@@ -332,6 +336,7 @@ Status: UCI weigerde op 11 dec de WorldTour-licentie voor 2027 (mannen en vrouwe
 - 2026-12-19 WB veldrijden Antwerpen: 1. Van der Poel, 2. Del Grosso +1:33, 3. Van Aert +1:37
 - 2026-12-20 WB veldrijden Koksijde: 1. Van der Poel, 2. Van Aert +0:49, 3. Wyseure +1:03
 - 2026-12-22 X2O Hofstade: 1. Kuypers, 2. Nieuwenhuis +0:12, 3. Vanthourenhout, 10. Nys
+- 2026-12-23 X2O Loenhout: 1. Nieuwenhuis, 2. Michels +0:09, 3. Kuypers +0:16, 5. Nys
 
 ## Afgesloten thema's
 - KNVB Beker 2026/27: Twente in de 2e ronde uitgeschakeld door Fortuna Sittard (1-0, 2 dec).
