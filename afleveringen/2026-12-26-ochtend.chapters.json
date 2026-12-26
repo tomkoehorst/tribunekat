@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 28.04,
+      "title": "Review Bills: op bezoek in Denver"
+    },
+    {
+      "startTime": 304.73,
+      "title": "Review Bills: de analyse"
+    },
+    {
+      "startTime": 553.48,
+      "title": "Review Bills: wat betekent dit"
+    },
+    {
+      "startTime": 648.91,
+      "title": "Dagupdate"
+    },
+    {
+      "startTime": 785.84,
+      "title": "Preview schaatsen: NK allround en sprint in Thialf"
+    },
+    {
+      "startTime": 851.21,
+      "title": "Preview schaatsen: favorieten en aandachtspunten"
+    },
+    {
+      "startTime": 1042.91,
+      "title": "Preview Manchester United tegen Nottingham Forest"
+    },
+    {
+      "startTime": 1176.7,
+      "title": "Afsluiter"
+    }
+  ]
+}

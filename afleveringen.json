@@ -1,5 +1,105 @@
 [
   {
+    "bestand": "2026-12-26-ochtend.mp3",
+    "titel": "Za 26 dec – Review: Bills in Denver · Dagupdate · Preview: NK allround en sprint, United tegen Nottingham Forest",
+    "omschrijving": "Hoe verliep de kerstavond van de Bills in Denver, en wat betekent dat voor de race om de nummer één van de AFC? Plus een korte nieuwsronde met Gavere, Istanbul en Twente, en de vooruitblik op het NK schaatsen in Thialf en United tegen Forest.",
+    "datum": "2026-12-26T05:51:12+01:00",
+    "links": [
+      {
+        "titel": "ESPN/AP – Bills 24-20 Broncos, wedstrijdverslag",
+        "url": "https://www.espn.com/nfl/recap?gameId=401873142"
+      },
+      {
+        "titel": "ESPN – Bills en Broncos op eerste kerstdag",
+        "url": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed"
+      },
+      {
+        "titel": "Yahoo Sports – Week 16 analysis: Buffalo's defense",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-broncos-week-16-analysis-015755677.html"
+      },
+      {
+        "titel": "Yahoo Sports – Bills report card",
+        "url": "https://sports.yahoo.com/nfl/articles/bills-report-card-buffalo-one-024307736.html"
+      },
+      {
+        "titel": "Buffalo Rumblings – Bills stock report",
+        "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/148676/buffalo-bills-stock-report-in-huge-road-win-at-denver-broncos"
+      },
+      {
+        "titel": "Yahoo Sports – Terry McAulay over de vlag",
+        "url": "https://sports.yahoo.com/nfl/articles/embarrassing-don-t-see-anything-021817304.html"
+      },
+      {
+        "titel": "CBS Sports – Broncos vs. Bills live",
+        "url": "https://www.cbssports.com/nfl/news/broncos-vs-bills-live-updates-score-highlights-christmas/live/"
+      },
+      {
+        "titel": "Athlon – Broncos takeaways: red zone",
+        "url": "https://athlonsports.com/nfl/broncos-takeaways-bills-loss-week-16-red-zone"
+      },
+      {
+        "titel": "Fox Sports – NFL playoff picture",
+        "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16"
+      },
+      {
+        "titel": "WielerFlits – Voorbeschouwing Wereldbeker Gavere",
+        "url": "https://www.wielerflits.be/nieuws/voorbeschouwing-wereldbeker-gavere-2026-van-der-poel-en-van-aert-kleuren-beste-deelnemersveld-van-de-winter/"
+      },
+      {
+        "titel": "In de Leiderstrui – Modder in Gavere",
+        "url": "https://www.indeleiderstrui.nl/veldrijden/wereldbeker-veldrijden-gavere-2026-van-der-poel-en-van-aert-krijgen-modderige-kerst-voorgeschoteld"
+      },
+      {
+        "titel": "FIDE – Istanbul prepares",
+        "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
+      },
+      {
+        "titel": "VoetbalPrimeur – Ten Hag en de wintermarkt",
+        "url": "https://www.voetbalprimeur.nl/nieuws/2167853/ten-hag-wil-fc-twente-mogelijk-versterken-met-verdediger.html"
+      },
+      {
+        "titel": "FootballTransfers – Gastón Ávila",
+        "url": "https://www.footballtransfers.com/nl/transfernieuws/nl-eredivisie/2026/12/fc-twente-moet-komst-van-gaston-avila-bestuderen"
+      },
+      {
+        "titel": "Sherdog – Paul vs. Doumbé",
+        "url": "https://www.sherdog.com/news/news/Cedric-Doumbe-knocks-out-Jake-Paul-in-sixth-round-of-Dubai-main-event-204111"
+      },
+      {
+        "titel": "Mee met Oranje – Loting en starttijden NK, zondag",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/nk-allround-sprint-schaatsen-loting-zondag-27-december-2026/"
+      },
+      {
+        "titel": "Schaatsen.nl – Loting OK NK",
+        "url": "https://www.schaatsen.nl/nieuws/loting-ok-nk-de-boo-aast-op-sprintmacht-bij-rentree-tegen-wennemars/"
+      },
+      {
+        "titel": "Schaatsen.nl – Wat moet je weten over het NK",
+        "url": "https://www.schaatsen.nl/nieuws/wat-moet-je-weten-over-het-ok-nk-sprint-en-allround/"
+      },
+      {
+        "titel": "Mee met Oranje – Voorspelling Marianne Timmer",
+        "url": "https://www.meemetoranje.nl/schaatsen/nieuws/marianne-timmer-suzanne-schulting-voorspelling-nk-sprint/"
+      },
+      {
+        "titel": "RTV Noord – Chris Huizinga onzeker",
+        "url": "https://www.rtvnoord.nl/sport/1461395/nk-deelname-chris-huizinga-onzeker-na-val-van-fiets"
+      },
+      {
+        "titel": "The Analyst (Opta) – Man Utd vs Nottingham Forest",
+        "url": "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026"
+      },
+      {
+        "titel": "beIN Sports – Lammens over het duel met Forest",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/forest-clash-most-important-game-of-our-lives-says-man-utds-lammens-2026-12-25"
+      },
+      {
+        "titel": "Goal – Man Utd vs Nottingham Forest",
+        "url": "https://www.goal.com/en-gb/news/manchester-united-nottingham-forest-watch-live-tv/blt80f9d5df19692836"
+      }
+    ]
+  },
+  {
     "bestand": "2026-12-25-ochtend.mp3",
     "titel": "Vr 25 dec – Dagupdate: blessurerapport Bills en Broncos, veldrijden richting Gavere · Preview: WK rapid en blitz met Carlsen",
     "omschrijving": "Wie halen de kerstavond in Denver, en wat verandert het definitieve blessurerapport aan het plan van de Bills? Plus de cross in Loenhout, de grote afspraak in Gavere en de vooruitblik op het WK rapid en blitz in Istanbul: wie kan Magnus Carlsen van zijn titels afhouden?",
