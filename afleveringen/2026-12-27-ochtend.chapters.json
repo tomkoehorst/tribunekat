@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 27.16,
+      "title": "Veldrijden: Gavere"
+    },
+    {
+      "startTime": 236.82,
+      "title": "Dagupdate"
+    },
+    {
+      "startTime": 516.92,
+      "title": "Schaken: WK rapid dag 1"
+    },
+    {
+      "startTime": 679.22,
+      "title": "Afsluiter"
+    }
+  ]
+}
