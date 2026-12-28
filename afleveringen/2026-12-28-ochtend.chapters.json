@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 33.72,
+      "title": "Review NK schaatsen: de sprint"
+    },
+    {
+      "startTime": 268.67,
+      "title": "Review NK schaatsen: allround"
+    },
+    {
+      "startTime": 402.9,
+      "title": "Review Manchester United: Old Trafford tegen Forest"
+    },
+    {
+      "startTime": 669.22,
+      "title": "Dagupdate"
+    },
+    {
+      "startTime": 896.61,
+      "title": "Schaken: WK rapid dag 2"
+    },
+    {
+      "startTime": 1041.63,
+      "title": "Seizoensthema"
+    },
+    {
+      "startTime": 1125.28,
+      "title": "Speler en cijfer van de week"
+    },
+    {
+      "startTime": 1161.22,
+      "title": "Weekagenda"
+    },
+    {
+      "startTime": 1280.58,
+      "title": "Afsluiter"
+    }
+  ]
+}
