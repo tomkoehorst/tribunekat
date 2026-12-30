@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 36.44,
+      "title": "Dagupdate: de Bills"
+    },
+    {
+      "startTime": 210.24,
+      "title": "Dagupdate: wielrennen"
+    },
+    {
+      "startTime": 391.07,
+      "title": "Dagupdate: schaatsen"
+    },
+    {
+      "startTime": 488.97,
+      "title": "Dagupdate: United en boksen"
+    },
+    {
+      "startTime": 576.41,
+      "title": "Schaken: WK blitz dag 1"
+    },
+    {
+      "startTime": 809.56,
+      "title": "Afsluiter"
+    }
+  ]
+}
