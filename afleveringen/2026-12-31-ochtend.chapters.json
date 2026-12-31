@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 35.88,
+      "title": "Review Manchester United: thuis tegen Sunderland"
+    },
+    {
+      "startTime": 299.33,
+      "title": "Review WK blitz: de slotdag in Istanbul"
+    },
+    {
+      "startTime": 629.57,
+      "title": "Dagupdate: de Bills"
+    },
+    {
+      "startTime": 788.98,
+      "title": "Dagupdate: veldrijden"
+    },
+    {
+      "startTime": 886.61,
+      "title": "Dagupdate: Twente"
+    },
+    {
+      "startTime": 947.22,
+      "title": "Afsluiter"
+    }
+  ]
+}
