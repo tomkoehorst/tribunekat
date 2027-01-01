@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 27.04,
+      "title": "Dagupdate: de Bills"
+    },
+    {
+      "startTime": 167.88,
+      "title": "Dagupdate: Van der Poel in Baal"
+    },
+    {
+      "startTime": 250.92,
+      "title": "Dagupdate: schaken"
+    },
+    {
+      "startTime": 336.02,
+      "title": "Dagupdate: voetbal en Pimblett"
+    },
+    {
+      "startTime": 430.48,
+      "title": "Afsluiter"
+    }
+  ]
+}
